@@ -43,4 +43,12 @@ reports the principal's own decision, a rewrite of history weighed
 against a path that names nothing but the handle the repository
 already carries. Opened 2026-12-04.
 
+2026-12-06: THR.0210, the guard rail of the public boundary,
+closed into this thread. Carried here from it: the rule that
+`projects/forge` carries no content of a subject project, a
+process fact being admissible and content not, verified by
+reading; its sketch of a sweep for the values of `CLAUDE.local.md`
+over what is saved is the scan this thread proposes at filing,
+widened to every public output. Open now: as above, and that rule.
+
 <!-- Shape: templates/thread.md -->

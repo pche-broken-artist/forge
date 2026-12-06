@@ -1,5 +1,5 @@
 ---
-version: 7.35
+version: 7.36
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1783,8 +1783,13 @@ position that already stands elsewhere.
   session may read and the paths it may not, hold for its own tools
   and not for a shell; and every command of a shell that is not a
   script of the forge puts a prompt to the principal, which a release
-  of 7.34 showed nine times over. That a hook enforces it as POS.1200
-  enforces the door of git stays open. Decided 2026-12-06.
+  of 7.34 showed nine times over. A hook holds it for the session's
+  own shell as POS.1200 holds the door of git: what is not a script of
+  the forge, a reading of git or the tests is refused with the tool to
+  use instead; the removing, moving and copying of a file, which no
+  tool of the harness does, and code run from the working folder, the
+  drawing code of a picture today (THR.1120), are put to the
+  principal. Decided 2026-12-06.
 - **POS.1900 The engine's working folder.** `tmp/` at the engine's
   root is the one working folder of the forge: the packets, envelopes
   and profiles of runs on another engine (`tmp/research/<run>/`), the

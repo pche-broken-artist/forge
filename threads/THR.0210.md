@@ -4,7 +4,7 @@ concerns: intent
 origin: challenges/2026-08-29-challenge-cto.md
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 A guard rail for the public boundary. The rewrite before
@@ -68,6 +68,14 @@ at run time and scans every page of the documentation for them
 of a history or a thread no scan exists; there the contracts' one
 sentence holds. The rule on content and the check that owns it stay
 as parked.
+
+2026-12-06, closed: continued in THR.1000, which holds what must
+not reach the public engine and how it is kept out, the scan at
+filing among it. Carried there as open: the rule that
+`projects/forge` carries no content of a subject project, only
+process facts, and where it stands; content being judged by a
+reader and not by a list of terms, the scan of instance values
+does not settle it.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

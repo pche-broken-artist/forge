@@ -65,6 +65,11 @@ are: layer for the chain, operating layer for the files that
 operate, instance, kind of project, core. Next: the boundary between
 the AI engine and the framework.
 
+2026-12-06: the working names Forge of Proof and Forge of Form
+name two derivations of THR.0420, the version for test analysts and
+the product framework with its prototype; what they are is that
+thread's, what they are called this one's.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

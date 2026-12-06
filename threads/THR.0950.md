@@ -41,4 +41,10 @@ rather than the tracking of people; and who leads the conversation
 is a question of a single principal with a long list as well. Opened
 2026-11-26.
 
+2026-12-06: THR.0090, multi-principal use, closed into this
+thread. Carried here from it as one shape the decision must bear:
+an assignment handed to a colleague's instance as his brief, how it
+is seeded, how the IDs continue and where the essence lens finds a
+parent. Open now: as above, with that case.
+
 <!-- Shape: templates/thread.md -->

@@ -46,6 +46,11 @@ everything comes in through the door for user artefacts.
 (0.1), one-way and conditional as said above; the brief carries
 nothing of the derivations themselves, which stay this thread's.
 
+2026-12-06: two of the derivations here carry working names in
+THR.0850, which owns them: Forge of Proof for the version for test
+analysts, Forge of Form for the product framework with its
+prototype. What each derivation is stays this thread's.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

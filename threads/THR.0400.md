@@ -120,6 +120,27 @@ principal expects it will not work the first time; not taken up
 today. THR.1100, opened the same day on this matter, was closed as a
 duplicate of this thread.
 
+2026-12-06: a case the hook must know: the drawing code of a
+recipe's `png` (SOL.0940) is written by the renderer into `tmp/`
+and run by the session as `python tmp/<file>.py`, which is not a
+script of the forge in POS.2220's sense; today it asks, being
+uncommitted (`hook-scripts.py`), and a hook that lets only
+`python scripts/...` through would refuse it. Whether POS.2220
+names it as an exception is settled with the hook.
+
+2026-12-06, evening: the hard half for the session's own shell is
+built, `scripts/hook-shell.py` (POS.2220 at 7.36, SOL.1090). The case
+that brought it: the same day, with the rule in the always-loaded
+text, Claude chained a script of the forge with `grep`, `ls` and
+`tail` four times in one conversation and each put a prompt to the
+principal. Tried live: `ls threads` denied with the pointer to Glob
+and no prompt, a script of the forge run. The case of the drawing
+code, above, is settled for now: `python tmp/<file>.py` is asked, not
+refused, and whether the code is written anew at all is THR.1120's.
+Open now: the ask on `rm`, `mv`, `cp` and `mkdir`, the principal's
+own command from the prompt and an agent with a shell, none tried;
+the ask on a write through Write and Edit, as before.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

@@ -1,5 +1,5 @@
 ---
-version: 0.99
+version: 0.100
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -1165,10 +1165,11 @@ boundary kept by hand or an order of work.
 - **SOL.0940 A picture in the format its recipe names.** The format
   of a picture is the principal's choice, recipe by recipe: mermaid
   inside the Markdown render, or `png`. A recipe whose Format names
-  `png` renders a picture: the renderer of `/render` draws it itself
-  with Pillow, the library `scripts/md2video.py` already needs, its
-  drawing code written into `tmp/` and left there, the recipe the one
-  source of the picture. The picture lands beside the render as
+  `png` renders a picture: the renderer of `/render`, which has no
+  shell (POS.2220), writes the drawing code with Pillow, the library
+  `scripts/md2video.py` already needs, into `tmp/`, and the session
+  runs it; the code is left there, the recipe the one source of the
+  picture. The picture lands beside the render as
   `renders/<recipe>.png`; the Markdown render carries the provenance
   and a link to the picture, nothing else, so that the ledger reads it
   as any render and GitHub shows the picture. The picture is drawn anew
@@ -1212,8 +1213,8 @@ boundary kept by hand or an order of work.
   `.docx` or a Word template `.dotx`/`.dotm`, typically a document
   of a library project); without it pandoc's built-in styles apply,
   no default reference and no bare-name lookup. The page is A4 by
-  default. Mermaid diagrams land in the document as blocks of code
-  (TBC.0010). `--engine claude`, the engine of `/publish`, makes the
+  default. Mermaid diagrams land in the document as blocks of code;
+  a picture is a recipe's `png` (SOL.0940). `--engine claude`, the engine of `/publish`, makes the
   designed document through headless Claude Code and the official
   docx skill, the reference document as the template it starts from,
   the recipe named by path (`--recipe`), the model chosen by `--model`,
@@ -1621,6 +1622,33 @@ boundary kept by hand or an order of work.
   search set aside, the judgement Claude's, not yet judged by him.
   Where: `.claude/settings.json`, `scripts/hook-scripts.py`,
   `tests/test_hook_scripts.py`, `tests/test_claude_folder.py`.
+- **SOL.1090 The shell kept to the scripts.** A third `PreToolUse`
+  hook on the Bash and the PowerShell tool, `scripts/hook-shell.py`,
+  registered after `hook-git.py` and `hook-scripts.py`. It splits a
+  command as the hook of git does, the splitter shared in
+  `scripts/forge_shell.py`, and judges every simple command: nothing
+  for `python scripts/<name>.py`, a call of git, `cd` to one folder
+  and `python -m pytest`, which stay the harness's and the other two
+  hooks'; ask for `rm`, `rmdir`, `mv`, `cp` and `mkdir`, and for
+  `python tmp/<name>.py`, a file directly in the working folder, the
+  drawing code of SOL.0940, until THR.1120 settles it; deny for
+  everything else, and whatever the program for a redirection to or
+  from a file, a heredoc and a command substitution, `2>&1` and a
+  redirection to /dev/null excepted. A deny names the rule and the
+  tool or the script to use instead. It never answers allow, so that
+  the answers of the other two hooks stand. Its cases are
+  `tests/test_hook_shell.py`. Tried live 2026-12-06: a listing denied
+  without a prompt, a script run, the changed settings taken without a
+  restart. Not tried: the ask, the principal's own command from the
+  prompt, an agent with a shell. Not covered: a write through Write
+  and Edit (THR.0400). Realises: POS.2220. Choice: a list of what
+  passes against a list of what is refused, which leaks by every
+  program not on it; deny for what is not known against ask, so that
+  the principal is not asked for what a tool does, the price that a
+  command nothing of the forge does is run by the principal himself.
+  Where: `scripts/hook-shell.py`, `scripts/forge_shell.py`,
+  `scripts/hook-git.py`, `.claude/settings.json`,
+  `tests/test_hook_shell.py`.
 - **SOL.0530 Save and release.** `/release` runs its checks (SOL.0330),
   settles their findings, renders the README and the release notes
   unconditionally, with no staleness test, and ends by running `/save`
@@ -2341,10 +2369,6 @@ boundary kept by hand or an order of work.
   `.gitignore`, `.gitattributes`.
 
 ## Open
-- **TBC.0010** (owner: principal; blocker: no) Mermaid diagrams in a
-  Word file: rendering them to pictures needs `mermaid-cli`, a further
-  dependency not decided on (THR.0370; Waiting on principal in the
-  ledger). Closed by: the principal's decision on the dependency.
 - **TBC.0020** (owner: principal; blocker: no) Which check keeps this
   design true against what realises it; POS.1420 wants one and none
   exists. With it, how a layer is told to have fallen behind the intent

@@ -105,6 +105,10 @@ skeletons of the critic and the challenger do not ask for. Open as
 before: the one table of rules for how each type is created, and the
 types other than an artefact of the chain and a reviewer.
 
+2026-12-06: the one table is also the list THR.0300 needs of every
+type a user can create at his own place; that thread cites it and
+no longer carries it.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

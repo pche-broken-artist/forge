@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: medium
-status: open
+status: closed
 ---
 
 The course of the teaching videos. Today
@@ -38,6 +38,17 @@ animated SVG, GitLab Pages, the documentation as a web.
 2026-11-17: the documentation run filed the gap between SOL.0660 and
 the screenplay genre as FND.4950, parked until this thread is taken
 up (the decision of that day); it closes with the thread's write.
+
+2026-12-06, closed: the course is done and no further video is
+planned, the principal's word of this day. What was built since
+2026-10-24, the section and the name of a video from its recipe's
+Format (`md2video.py --section`, `--name`), the player page grouped
+by section, the order from the recipe's `output:`, is not yet what
+POS.1540 and SOL.0660 say; they are brought to it in the round on
+POS.1540 taken up with THR.0980, which settles FND.4950 with it.
+The four ideas not taken up, asciicast, an animated SVG, GitLab
+Pages and the documentation as a web, are dropped; one that returns
+is a thread of its own citing this one.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

@@ -4,7 +4,7 @@ concerns: intent
 origin: Claude's synthesis
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 `/recipe` and `/forge`: one dispatcher or two.
@@ -17,6 +17,10 @@ the brief: one mechanism would unify the language question and
 "composed from the skeleton"; against it stands that `/forge` is
 the door of the chain. Opened 2026-09-28 from
 `00-brief-elicitation.md`.
+
+2026-12-06, closed: dropped, the principal's word of this day.
+`/forge` and `/recipe` stay two dispatchers as they are; nothing is
+carried elsewhere.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

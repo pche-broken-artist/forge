@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 Multi-principal use. Current working assumption: a second
@@ -21,6 +21,14 @@ Several people on one project is answered by the brief
 clones, each in his own instance. Open stays the genuine
 multi-principal chain: the assignment handed to a colleague's instance
 as his brief.
+
+2026-12-06, closed: continued in THR.0950, which holds whether the
+forge stays the instrument of one head or takes in the work of
+several. Carried there as open: the genuine multi-principal chain,
+an assignment handed to a colleague's instance as his brief, how it
+is seeded, how the IDs continue and where the essence lens finds a
+parent (CHL.0140, POS.0700). Several people on one project stays
+answered by the brief `collaboration` (POS.1560 to POS.1750).
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

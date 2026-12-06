@@ -1104,3 +1104,19 @@ word `<file> | changed | state: by hand`.
 - 2026-12-06 | 7.35 | PCHe | THR.1100 | created
 - 2026-12-06 | 7.35 | PCHe | THR.1030 | closed | settled by POS.2220: the research agent is .claude/agents/researcher.md without a shell, /research step 5 starts it, its brief says it runs no command and installs nothing
 - 2026-12-06 | 7.35 | PCHe | THR.1100 | closed | a duplicate of THR.0400, the gate in front of the tools, open on the same matter; continued there
+- 2026-12-06 | 7.35 | PCHe | THR.1110 | created
+- 2026-12-06 | 7.35 | PCHe | THR.1010 | closed | the release 7.34 ran through and made its GitHub release itself; the prompts of its renders settled by THR.1030, the hook on the session's shell left to THR.0400
+- 2026-12-06 | 7.35 | PCHe | THR.0190 | closed | continued in THR.0230, which carries its findings; the blocking mark of THR.0230 dropped with it
+- 2026-12-06 | 7.35 | PCHe | THR.0910 | closed | dropped, the cut output ruled out by POS.2220; nothing built
+- 2026-12-06 | 7.35 | PCHe | THR.0660 | closed | the course done, no further video planned; POS.1540 and SOL.0660 brought to what is built in the round of THR.0980, FND.4950 with it
+- 2026-12-06 | 7.35 | PCHe | THR.0200 | closed | continued in THR.0790; the exemplar project and its tutorial dropped by the principal's word
+- 2026-12-06 | 7.35 | PCHe | THR.0210 | closed | continued in THR.1000, the rule on the content of subject projects carried there
+- 2026-12-06 | 7.35 | PCHe | THR.0090 | closed | continued in THR.0950, the multi-principal chain carried there
+- 2026-12-06 | 7.35 | PCHe | THR.0170 | closed | dropped, the brief engine-split worked as a draft without a branch document
+- 2026-12-06 | 7.35 | PCHe | THR.0250 | closed | dropped, the essence manager served by the lens essence, the expander a name only
+- 2026-12-06 | 7.35 | PCHe | THR.0610 | closed | settled, POS.1360 asks the mandatory statement of the BRD alone and the intent carries its horizon in Growth path
+- 2026-12-06 | 7.35 | PCHe | THR.0370 | closed | dropped, mermaid-cli not taken; TBC.0010 of the solution design closed with it
+- 2026-12-06 | 7.35 | PCHe | THR.0460 | closed | dropped, /forge and /recipe stay two dispatchers
+- 2026-12-06 | 7.35 | PCHe | THR.0430 | closed | dropped, the session seen live by /cost and the status line
+- 2026-12-06 | 7.35 | PCHe | THR.1120 | created
+- 2026-12-06 | 7.36 | PCHe | POS.2220 | changed | the rule stood in the always-loaded text since the morning and was broken four times in one conversation the same day, each time a script of the forge chained with a search of a file; the hook built and tried live, code run from the working folder asked until THR.1120 settles it (THR.0400) | Was: That a hook enforces it as POS.1200 enforces the door of git stays open.

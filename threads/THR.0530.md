@@ -85,6 +85,17 @@ waits with it. Claude's thought, not judged and not verified: a
 template that carried its structure in a form a program can read
 would let the script read the template itself.
 
+2026-12-06: the setting aside of 2026-11-17 ends by the principal's
+word of this day: the next step is an analysis of whether the work
+is divided rightly between the scripts and the model. Claude's
+proposal of its reach, not judged: every step the model does today
+and every step a script does, read both ways, whether the model does
+work the files fully determine, and whether a script carries a rule
+that stands in a template and should be read from there; the
+principal's stance of 2026-11-17, a script a supplement to a check
+and never its full replacement, stays the measure. Nothing decided
+yet beyond that the analysis is made.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

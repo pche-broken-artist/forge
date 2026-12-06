@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 Two suggested functions: an expander and an essence
@@ -17,6 +17,13 @@ the critic (POS.0410) is that mechanism applied to every adjacent pair
 of the chain; whether an end-to-end distillation is a further thing or
 the same lens run brief-to-last-layer is open. The expander has a name
 only. Parked until more detail arrives. Opened 2026-09-03.
+
+2026-12-06, closed: dropped. The essence manager is served by the
+critic lens `essence` (POS.0410); a comparison of the brief with the
+last layer is that lens run over the ends of the chain, should it
+be wanted, and nothing of its own. The expander never had more than
+its name, and no detail arrived in three months. Either one that
+returns with substance is a new thread citing this one.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

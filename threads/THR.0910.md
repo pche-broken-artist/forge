@@ -4,7 +4,7 @@ concerns: solution-design
 origin: Claude's synthesis
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 The forge's scripts do not handle an output that is cut. When whoever
@@ -25,5 +25,14 @@ script run to its end, so that no script stops halfway for a reader
 that went away, with a test that cuts the output. Closed when the
 handling is built and tested, or the matter is dropped. Opened
 2026-11-18.
+
+2026-12-06, closed: dropped. Since POS.2220 (2026-12-06) neither
+Claude nor an agent of the forge cuts a script's output: a shell
+runs a script of the forge or reads git, a pipe among what it does
+not, so the case of 2026-11-18 is a breach of that rule and not a
+fault of the script. What remains is the principal's own pipe in a
+terminal, an ugly end of a script that only reads and no harm.
+Nothing is built; should a script that writes be found cut, a new
+thread cites this one.
 
 <!-- Shape: templates/thread.md -->

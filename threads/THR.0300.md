@@ -70,6 +70,13 @@ Open beside the points above: whether a user's modifications are a
 level of their own or a part of the split; the field treats them as
 a level of their own on the same mechanism.
 
+2026-12-06: the point "one place lists every type that can be
+created", carried here from the brief on 2026-11-16, is the one
+table of rules of THR.0480 and is that thread's alone; this thread
+asks where a user's own instances lie and how the rosters read
+them, and cites that table. Open now: as on 2026-11-16 without that
+point.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

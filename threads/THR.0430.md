@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 The measurement of a session. The command that
@@ -25,6 +25,13 @@ a lower bound. Open: where the figures live, whether the sum is
 per session or cumulative, a sum per project, and the research of
 the transcript format before any script. Opened 2026-09-27 at the
 principal's direction; narrowed 2026-10-11.
+
+2026-12-06, closed: dropped. A session is seen while it runs,
+its cost by Claude Code's `/cost`, its model, context, cache and
+rate limits by the forge's status line (POS.2090); a stored sum of
+time and tokens per user was not wanted in two months, and would
+rest on the undocumented shape of the transcript and give a lower
+bound only. One wanted later is a new thread citing this one.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

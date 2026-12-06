@@ -4,7 +4,7 @@ concerns: intent
 origin: Claude's synthesis
 owner: PCHe
 priority: low
-status: open
+status: closed
 ---
 
 Mermaid diagrams in Word. `scripts/md2docx.py`
@@ -26,6 +26,12 @@ from the ledger into a thread. Opened 2026-09-14.
 the design of the document: it is the `claude` engine of
 `md2docx.py` behind `/publish` (POS.0590, SOL.0440). Mermaid in
 the plain file stands as it was.
+
+2026-12-06, closed: dropped, the principal's word of this day:
+`mermaid-cli` is not taken as a dependency. Mermaid stays code in
+the plain Word file; a picture wanted in a document is a recipe's
+`png` (SOL.0940), and the designed document is `/publish`'s.
+TBC.0010 of the solution design closes with it.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

@@ -67,4 +67,11 @@ them; this one file was placed on the principal's word and settles
 none. Claude's view, his own: the trial speaks for a comparison of
 its own beside the synthesis, made once the reports are registered.
 
+2026-12-06: carried here from THR.0740, where they stood since
+2026-10-25, two parts of the Later of the brief `research`:
+divergent probes as agents of their own (an adjacent field, a named
+dissent, the new or contested), and a pass over what the agents
+opened and did not use. Open now: the five points above and these
+two.
+
 <!-- Shape: templates/thread.md -->

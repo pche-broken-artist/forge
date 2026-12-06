@@ -91,6 +91,14 @@ Windows; the `.mailmap` done 2026-11-03. Open: the README more
 human, the threads as issues, the two GitHub templates, the
 homepage field.
 
+2026-12-06: THR.0200, the public face, closed into this thread,
+its exemplar project dropped. Carried here from it: a place where
+the About and the topics of the repository are held for good, their
+wording in THR.0200; a troubleshooting page once there is material.
+Open now: the README more human, the threads as issues, the
+templates of an issue and of a pull request, the homepage field,
+and those two.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

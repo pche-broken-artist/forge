@@ -24,4 +24,9 @@ one sentence in POS.1540 citing POS.1910 is enough, and no listing.
 The thread closes when the intent says it, or when the principal
 decides it need not. Opened 2026-11-30.
 
+2026-12-06: taken up as one round on POS.1540 and SOL.0660, which
+also brings them to the course as built (THR.0660, closed this
+day) and settles FND.4950; to be worked after the walkthrough of
+the threads of this day.
+
 <!-- Shape: templates/thread.md -->

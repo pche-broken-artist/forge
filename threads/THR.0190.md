@@ -4,7 +4,7 @@ concerns: intent
 origin: research/2026-08-29-claude-code-packaging.md
 owner: PCHe
 priority: medium
-status: open
+status: closed
 ---
 
 A plugin as a later distribution layer. Claude Code
@@ -37,6 +37,15 @@ its own.
 recorded here largely fall once CLAUDE.md stays in the engine and
 a framework is a package of instances; for the brief
 `engine-split`.
+
+2026-12-06, closed: continued in THR.0230, as that thread said on
+2026-09-26 it would be at the birth of the brief `engine-split`
+(2026-11-13), which this thread outlived by an oversight. Nothing
+was decided here. What it found, a plugin carrying no CLAUDE.md, a
+bootstrap skill by a SessionStart hook, `@import` carrying
+CLAUDE.md alone, stands in THR.0230 among the ways the engine
+reaches a framework; the plugin as a step of the forge's growth
+stands in THR.0850.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

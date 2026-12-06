@@ -4,7 +4,7 @@ concerns: intent, solution-design
 origin: the principal
 owner: PCHe
 priority: high
-status: open
+status: closed
 ---
 
 `/release --auto` needs no permission beyond its one proposition. In
@@ -123,5 +123,18 @@ passing. Open now: the merge into `main`, then the release 7.34 by
 `/release forge --auto`, which closes the thread if it runs from the
 tests to its one proposition with no prompt and makes its release on
 GitHub itself.
+
+2026-12-06, closed: the release 7.34 ran by `/release forge --auto`
+from `main` and made its release on GitHub itself, `v7.34`
+published that day with its body from the release notes (read
+through the GitHub API on 2026-12-06). The run was not free of
+prompts: the two renders ran as `general-purpose` agents and put
+nine commands of a shell to the principal. That cause lies outside
+this thread's matter and is settled by THR.1030, closed, where
+`/render` and `/research` start agents without a shell; the hook on
+the session's own shell stays with THR.0400. What was decided
+stands in the intent 7.34 (POS.1100, POS.1200, POS.2060, POS.2140)
+and the solution design 0.99 (SOL.0510, SOL.0520, SOL.0530,
+SOL.0460, SOL.0900, SOL.0950, SOL.1000, SOL.1080).
 
 <!-- Shape: templates/thread.md -->

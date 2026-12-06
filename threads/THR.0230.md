@@ -4,7 +4,6 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: high
-blocks: the plugin (THR.0190)
 status: open
 ---
 

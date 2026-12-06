@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: medium
-status: open
+status: closed
 ---
 
 The public face: an exemplar project for the README — the
@@ -34,6 +34,18 @@ issue and of a pull request, are not written; `CONTRIBUTING.md` is
 neither: a tutorial with a worked example, once this exemplar exists,
 and a troubleshooting page, once there is material for it
 (2026-10-10, FND.1350). Opened 2026-08-29.
+
+2026-12-06, closed: continued in THR.0790, which carries the
+public face as a whole. The exemplar project is dropped, the
+principal's word of this day: it has no future as a task and comes,
+if ever, of itself; the tutorial with a worked example, deferred by
+the brief `documentation` until it exists, goes with it. Since this
+thread was last written the code of conduct and the security policy
+stand at the engine's root; the templates of an issue and of a pull
+request do not. Carried to THR.0790 as open: a place where the
+About and the topics are held for good, their wording of 2026-10-04
+standing above; the templates; a troubleshooting page once there is
+material for it.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
