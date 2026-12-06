@@ -97,4 +97,19 @@ have neither tag nor release, v7.13 and v7 a release without an
 announcement. Open now: the round on the intent that carries this
 (POS.1100, POS.2060), the solution design, then the build.
 
+2026-12-06, later: built on branch `thr-1010` and tested, 434 tests
+passing, then written into the intent 7.34 on the principal's word
+(POS.1100, POS.1200, POS.2060, and POS.2140 new). Beyond the walk the
+build gained: the release summary written by Claude, drafted in the
+one proposition and opening the body on GitHub; `/pull` fetching
+every tag, since git follows a tag only with commits it downloads;
+`hook-scripts.py`, by which a script runs without asking only as
+committed; and a test that `.claude/` holds no code. A trial on the
+principal's machine alone, not the forge's: the PowerShell tool
+denied in his `.claude/settings.local.json`, to be judged after a few
+sessions by the refusals and the troubles of Git Bash in the
+transcripts. Open now: the solution design; the thread closes when a
+`--auto` release runs from the tests to its one proposition with no
+prompt and makes its release on GitHub itself.
+
 <!-- Shape: templates/thread.md -->

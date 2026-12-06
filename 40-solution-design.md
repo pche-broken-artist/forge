@@ -1,5 +1,5 @@
 ---
-version: 0.98
+version: 0.99
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -54,6 +54,8 @@ Git, the conversion of documents and the hook are scripts. The
 scripts are the door to a write of git; reading git is open, and the
 hook holds the line between the two, putting the few commands that
 finish the step of a conflict to the principal (SOL.0520, SOL.0840).
+The forge's scripts run without a prompt, and a second hook lets a
+script run so only as git has it committed (SOL.1080).
 
 Every file has a way of merging and the forge tells git which
 (SOL.0730): composed text and the record files merge as text, a
@@ -75,8 +77,9 @@ inputs and writes the provenance; `/publish` makes the designed file
 from the render as it lies on disk. Persistence: `/save` runs the
 check `light`, unless `--quick`, and commits and pushes through `forge-save`; `/release`
 runs its checks, settles them, regenerates the README and the release
-notes and then saves with the release message and tag. The release writes the state render
-(SOL.0530).
+notes and then saves with the release message and the tag of its
+version; the engine's release ends with its release on GitHub
+(SOL.1000). The release writes the state render (SOL.0530).
 
 Deliberately not designed here: the wording and the steps of each
 command, definition, contract, template and script, which are that
@@ -129,14 +132,18 @@ boundary kept by hand or an order of work.
   principal's rules, worded in `scripts/hook-walkthrough.py`. The line
   on the forge's scripts carries the pointer to their index,
   `.claude/reference/scripts.md`, to be read where it is not in the
-  conversation yet, before anything else is done (SOL.1050). The hook's
+  conversation yet, before anything else is done (SOL.1050). The line
+  on git says that git goes through the Bash tool alone, never
+  PowerShell, read directly and written through the scripts (SOL.0520,
+  2026-12-06). The hook's
   command is anchored at the project root: `.claude/settings.json`
   invokes it in exec form, `python` with
   `${CLAUDE_PROJECT_DIR}/scripts/hook-walkthrough.py` as its one
   argument. A relative path is resolved against the session's working
   directory, not the engine root; the placeholder always names the root
   the session started in, and the exec form hands the path to the
-  program without a shell. Realises: POS.1170, POS.0850, POS.2100.
+  program without a shell. Realises: POS.1170, POS.0850, POS.2100,
+  POS.1200.
   Choice: a hook
   that repeats the rule against trusting text loaded once; the cost is
   that a hook is context and not enforcement. The gate that would
@@ -496,7 +503,8 @@ boundary kept by hand or an order of work.
   differently every time; the cost is one more script. Decided
   2026-10-11. Where: `.claude/skills/history/SKILL.md`,
   `scripts/forge-history.py`, `scripts/docs_map.py`.
-- **SOL.1000 An issue or a discussion taken up.** `/github [number]
+- **SOL.1000 An issue or a discussion taken up, and the release of the
+  engine posted.** `/github [number]
   [slug]`, `.claude/skills/github/SKILL.md`: bare, what waits on
   GitHub as SOL.0910 prints it; with a number, the item read and, each
   on the principal's word, registered as a source through `/ingest`, a
@@ -525,15 +533,42 @@ boundary kept by hand or an order of work.
   with GitHub stood in for by a function of the test and, for the
   foreign origin, on the fixture; the posting itself was run against
   the stand-in alone. Built 2026-11-26 before the positions
-  (POS.1780). Realises: POS.2060, POS.1070, POS.1460. Choice: a
-  script of two operations against raw `gh` composed anew each time,
+  (POS.1780). `release <tag>` makes the release on GitHub of
+  `v<version>`: its title the tag and what the release brings, read
+  from the subject of the release commit or given by `--title`; its
+  body the text of `-F`, the summary for people, above the sections of
+  `RELEASE-NOTES.md` of that version and of every version above the
+  release before; with `--announce` a discussion in Announcements,
+  linked to it. The tag must stand on the origin already, set by the
+  save; `--target <commit>` alone lets GitHub make it, for a release
+  made up late. The release is marked the latest only where no later
+  version has a release commit; `--dry-run` prints what would be made.
+  Whatever the script posts, a reply and a release alike, has the
+  lines of every paragraph, list item and quoted paragraph joined first
+  (`joined`), since GitHub keeps every line break and the forge's prose
+  is wrapped; code, tables, headings and hard breaks stay. The write
+  through gh's REST API is `forge_repos.gh_rest_send`. What calls `gh`
+  alone serves GitHub and is the forge's development, what calls `git`
+  serves any remote and is the framework's
+  (`.claude/reference/development.md`, GitHub). Built 2026-12-06
+  (THR.1010), tested with GitHub stood in for. Realises: POS.2060,
+  POS.1070, POS.1460, POS.1100. Choice: a
+  script of three operations against raw `gh` composed anew each time,
   and against a permission rule for `gh`, which cannot tell a reading
   from a deletion; the price is one more script and `gh` needed for
   it. No address as an argument, so that nothing reaches a repository
   not cloned here. Closing left out, the price an issue closed by
-  hand on GitHub. Where: `.claude/skills/github/SKILL.md`,
+  hand on GitHub. The release in the same script as the reply, one
+  door to GitHub (POS.2060); the rule of not wrapping in the script
+  against a sentence in `CLAUDE.md`, so that no post hangs on its
+  being remembered; both the principal's word of 2026-12-06. A summary
+  written by Claude above the notes against the notes alone, which say
+  in no sentence what a user has to do, the judgement Claude's, agreed
+  by the principal. Where: `.claude/skills/github/SKILL.md`,
   `scripts/forge-github.py`, `scripts/forge_repos.py`,
-  `tests/test_forge_github.py`, `.claude/reference/commands.md`.
+  `tests/test_forge_github.py`, `.claude/reference/commands.md`,
+  `.claude/reference/development.md`,
+  `.claude/skills/release/SKILL.md`.
 
 ### The documents of a project
 - **SOL.0200 The history log.** A record is written as a list item, in
@@ -816,13 +851,20 @@ boundary kept by hand or an order of work.
   own; `--dry-run` prints what would be written, the form the
   reflection before a write shows. One record per call. The handle is
   read by `forge_docs.instance_author`, which `forge-migrate` shares.
+  A long field comes from a file, `--was-file`, `--reason-file` and
+  `--decision-file`, the lines of a paragraph joined by a space and
+  the paragraphs of `Was` divided by `<br>`; a field given both ways,
+  or a file that is missing, is refused (2026-12-06, THR.1010).
   Tested on a copy of the fixture (`tests/test_forge_record.py`).
   Realises: POS.0310, POS.0120, POS.1050. Choice: a script against
   conduct, since an editor that can place a line anywhere misplaced
   records often enough to be noticed; the editor not denied on these
   files for now, the script the rule, a hook a later step if conduct
   still fails; one record per call against a batch, the cost being many
-  calls in a large round. Where: `scripts/forge-record.py`,
+  calls in a large round; a long field read from a file against
+  `--was "$(cat ...)"`, a command inside a command, which the harness
+  puts to the principal at every record whatever the allow rules say,
+  the judgement Claude's, agreed by the principal. Where: `scripts/forge-record.py`,
   `scripts/forge_docs.py`, `tests/test_forge_record.py`, `CLAUDE.md`
   (Versioning & status).
 - **SOL.0960 The skill of threads.** `/thread [text | THR.NNNN]
@@ -1287,6 +1329,21 @@ boundary kept by hand or an order of work.
   file records, the command files as the run's own report in
   `reviews/`, in the check contract's shape with FND numbers, read by
   the ledger as any check's report and settled by walkthrough.
+  The agents' reports are files beside the tasks, so that the run's
+  report is made from them and not from a session that may no longer
+  hold them: the planner writes `tmp/docs-tasks/reports/planner.md`,
+  named in its prompt by the command, every writer the file its task
+  names, and `docs-state.py --reports` prints them, the planner's
+  first. `docs-state.py` says in its summary how many writers go on
+  the faster model and how many on the session model, by the entries'
+  `made`. `docs-check.py --tasks` writes the failures of a page at the
+  end of its task as a paragraph opening `Regeneration:`, so that the
+  second writer is told what failed; a page whose task carries that
+  paragraph already has failed twice and is named to be left out.
+  Built 2026-12-06 (THR.1010); the place of a report given in the
+  prompt and the task and not in the agents' definitions, so that no
+  page is regenerated by a change of the generator (above), the
+  judgement Claude's, not yet judged by the principal.
   Realises: POS.1450, POS.1080, POS.0930. Choice: a command of its own
   against `/render`: a page has no recipe to iterate, the map is
   generated. The index named `README.md` against `index.md`: GitHub
@@ -1437,7 +1494,13 @@ boundary kept by hand or an order of work.
   state against the origin is one function of `forge_repos.py`, which
   status and pull share. `forge-pull` prints where it moved from and to
   and the subjects of the commits between, so that the releases crossed
-  can be read off. Not built (THR.0900): the function checks its fetch
+  can be read off. After the pull it fetches every tag of the origin
+  (`forge_repos.fetch_tags`, `git fetch --tags`) and prints the tags
+  that came: git brings a tag along only with the commits it
+  downloads, so a tag set on GitHub on a commit the clone has already,
+  a release made up late, never arrived. A tag the clone has is never
+  moved; a fetch that fails is said in a line and the pull stands.
+  Built 2026-12-06 (THR.1010). Not built (THR.0900): the function checks its fetch
   and says a state only of an origin it reached. Where git could not
   reach the origin it returns `unreachable` with the first line of git's
   error; where the origin was reached and has no such branch,
@@ -1453,8 +1516,12 @@ boundary kept by hand or an order of work.
   of `forge-status` (SOL.0530, SOL.0460, SOL.0420). Tested on the
   fixture with an origin on a path that does not exist and with a branch
   the origin does not have. Realises: POS.0550, POS.1060, POS.1110,
-  POS.0940, POS.1490. Choice: scripts as the only door to a write
-  against git typed by the model; of what is not built, `forge-status`
+  POS.0940, POS.1490, POS.1100. Choice: scripts as the only door to a
+  write against git typed by the model; every tag fetched by the pull
+  against the following of a tag with its commits, which misses the
+  tag of a commit already there, and without `--force`, which would
+  move a tag of the clone, the way the judgement Claude's, the fetch
+  of the tags the principal's word of 2026-12-06; of what is not built, `forge-status`
   ending green on `unreachable`, a state reported being no failure of
   the report, against the non-zero exit the issue proposed, and the two
   states told apart by asking the origin against reading the text of
@@ -1468,8 +1535,8 @@ boundary kept by hand or an order of work.
   `.claude/settings.json` block sensitive paths (`~/.ssh`, `~/.aws`),
   and web access is approved per domain on first use. The line between
   reading git and writing it is a `PreToolUse` hook of the forge's own,
-  `scripts/hook-git.py`, registered in the same file on the Bash tool
-  and started in exec form like the per-prompt hook (SOL.0030): it
+  `scripts/hook-git.py`, registered in the same file on the Bash and
+  the PowerShell tool and started in exec form like the per-prompt hook (SOL.0030): it
   splits the command at the shell's separators, cuts out heredoc bodies
   as text, finds every call of git past its global options and answers
   allow for a reading verb with reading flags, ask for the commands that
@@ -1494,9 +1561,13 @@ boundary kept by hand or an order of work.
   permission mode (tried 2026-10-21, THR.0400; seen 2026-10-23 at
   R6.01). Its cases are `tests/test_hook_git.py` (SOL.0900), run by
   `/test` and in CI at every push; `--judge` prints the verdict of one
-  command. The PowerShell tool stays closed to git whole,
-  `PowerShell(git *)` under `permissions.deny`, so that there is one
-  parser and one door. In the same file `attribution.commit` is empty
+  command. On the PowerShell tool every command that calls git, a
+  reading among them, is denied with the way to go, git through the
+  Bash tool, so that there is one parser and one door and the refusal
+  names the next try; the deny rule `PowerShell(git *)` it replaced
+  named none (2026-12-06, THR.1010). Whoever wants the PowerShell tool
+  gone denies it in his own `.claude/settings.local.json`
+  (`.claude/reference/development.md`, GitHub). In the same file `attribution.commit` is empty
   and `attribution.sessionUrl` is false, so Claude Code adds and
   proposes no `Co-Authored-By` or `Claude-Session` trailer. Realises:
   POS.0550, POS.1200, POS.1090, POS.1930. Choice: the permission system
@@ -1507,18 +1578,60 @@ boundary kept by hand or an order of work.
   `git -C . push` passes it, a deny rule cannot be carved by an allow
   rule and is not overridden by a hook, and two walls with one hole read
   worse than one; the cost is a parser of the shell that is a heuristic,
-  so what it cannot read it denies. Where: `.claude/settings.json`,
-  `scripts/hook-git.py`.
+  so what it cannot read it denies; on PowerShell the branch of the
+  hook against the deny rule, whose refusal left the next try to
+  guess. Where: `.claude/settings.json`, `scripts/hook-git.py`,
+  `.claude/reference/development.md`.
+- **SOL.1080 What runs without asking.** The shared
+  `.claude/settings.json` allows `Bash(python scripts/*)` and
+  `PowerShell(python scripts/*)`, so that a release run through and
+  every other command of the forge draw no prompt of the harness for a
+  script the forge defines, for whoever works with the forge. What the
+  rule trusts is held by a second `PreToolUse` hook beside the git
+  hook, `scripts/hook-scripts.py`, in the same entry and the same exec
+  form. It reads the command into words as a POSIX shell would, a
+  backslash taken as a separator of a path on the PowerShell tool,
+  finds every call of python whose script is given as `scripts/...`
+  past python's own options, and answers ask where the script resolves
+  outside the engine's `scripts/` folder or git does not have it as
+  committed, untracked or differing from the last commit, staged or
+  not (`git ls-files --error-unmatch`, `git diff --quiet HEAD`); a
+  command it cannot read that names `scripts/` is asked as well, and
+  anything else is left to the harness. `tests/test_claude_folder.py`
+  holds the folder `.claude/` to text and settings: only `.md` and
+  `.json` files, `settings.local.json` left out as the user's own; no
+  command run from a text, the `` !` `` of a skill; no front-matter key
+  beyond those the forge uses; no agent with the Bash or the
+  PowerShell tool; in `settings.json` only the keys the forge sets,
+  the two allow rules and no other, every hook `python
+  ${CLAUDE_PROJECT_DIR}/scripts/hook-*.py` naming a file that exists.
+  Tried live on 2026-12-06: a changed script and a path out of the
+  folder were put to the principal. Built 2026-12-06 (THR.1010).
+  Realises: POS.2140, POS.1100. Choice: the trust in what git has as
+  committed against a list of hashes kept in a file, one more file to
+  keep and to review, and against no allow rule, the prompts the
+  release of 7.30 drew; ask against deny for a script not seen, since
+  a script being changed is the forge's own daily work; the cost, a
+  changed script asked at every run until it is saved. The test a
+  tripwire, not a wall: a change from outside can rewrite the test as
+  well, and an instruction written as prose is caught by reading alone
+  (POS.2140). What the folder may hold listed, against a search for
+  what it must not, which is never complete. The rule agreed with the
+  principal on 2026-12-06; the mechanism, the list of hashes and the
+  search set aside, the judgement Claude's, not yet judged by him.
+  Where: `.claude/settings.json`, `scripts/hook-scripts.py`,
+  `tests/test_hook_scripts.py`, `tests/test_claude_folder.py`.
 - **SOL.0530 Save and release.** `/release` runs its checks (SOL.0330),
   settles their findings, renders the README and the release notes
   unconditionally, with no staleness test, and ends by running `/save`
-  with the release message and tag: not a second procedure. After its
+  with the release message and the tag of its version: not a second
+  procedure. After its
   push a save says how what GitHub ran on the commit ended, and a
   release does not start from a failing head but on the principal's
   word (SOL.1010, POS.2070). The order
   inside every release, by hand or with `--auto`, is the tests of the
   engine, checks, documentation, README and release notes, state render,
-  save: the README reads the documentation's index, so the documentation
+  save, and for the engine the release on GitHub: the README reads the documentation's index, so the documentation
   comes first. It never
   regenerates the documentation: it reports the age of the index against
   the intent's version and offers `/document` (POS.1450), the detail the
@@ -1543,11 +1656,41 @@ boundary kept by hand or an order of work.
   repository and, where it resolves none, reports it with the command to
   set one and commits nothing until it is. A bare `/save` saves every
   repository with changes; with two windows open the slug narrows it to
-  the one the window works in (POS.1700). Realises: POS.1100, POS.0570,
-  POS.0730, POS.0810, POS.1070, POS.1710, POS.1650, POS.1700. Choice: two commands against one,
+  the one the window works in (POS.1700). Every release is tagged
+  `v<intent version>`, a major alike, told by the zero after the dot
+  (`v8.0`); a library, without a version, has none. The scan of a
+  render stops the release only on a hit the released version did not
+  carry, read by `docs-check.py --file <render> --since <ref>`, the ref
+  the tag of the last release or, where the clone lacks it, the last
+  commit whose subject opens `release `: a hit is new where its rule
+  and the text of its line are not among the hits at the ref, as many
+  times as they stand there, the line numbers free to move. With
+  `--auto` what can be asked is asked at the start in one message,
+  whether the documentation runs and, at a major, that it is one, with
+  what POS.0300 asks a major to pass; then one stop before the save, a
+  proposition carrying what the release fixed on its own, what changed
+  in the regenerated files, the message, the tag and, for the engine,
+  the summary of the release on GitHub, drafted by Claude for the
+  people who use the forge; after the principal's word it runs alone:
+  the tag, the push, the wait for the run on GitHub (`forge-ci.py
+  forge --wait`) and, once that passed, the release on GitHub with its
+  announcement (SOL.1000). A failed run stops it before the release on
+  GitHub, which then waits for the principal's word. Built 2026-12-06
+  (THR.1010). Realises: POS.1100, POS.0570,
+  POS.0730, POS.0810, POS.1070, POS.1710, POS.1650, POS.1700,
+  POS.2060. Choice: two commands against one,
   alternatives REJ.0160 and REJ.0170; the cost is a README stale between
-  releases, visibly. Where: `.claude/skills/save/SKILL.md`,
-  `.claude/skills/release/SKILL.md`, `scripts/forge-save.py`.
+  releases, visibly. The tag at every release against the tag at an
+  approved major alone, so that a release on GitHub has a tag to hang
+  on; a major told by its number against a tag of its own; the stop at
+  the tag of a major dropped and the major asked at the start, so that
+  after the one proposition nothing waits; the principal's word of
+  2026-12-06. The scan since a ref matched by text against by line
+  number, which moves with every edit above it, the judgement Claude's.
+  Where: `.claude/skills/save/SKILL.md`,
+  `.claude/skills/release/SKILL.md`, `scripts/forge-save.py`,
+  `scripts/docs-check.py`, `scripts/forge-ci.py`,
+  `scripts/forge-github.py`.
 - **SOL.0990 The commit message.** A message is a subject, a blank
   line and a body. The subject is one clause in the imperative,
   opening in lower case and without a full stop, of at most about 72
@@ -1927,7 +2070,7 @@ boundary kept by hand or an order of work.
   and forge-history, `forge_check.py` (a finding and its report, the
   keys and comments a template owns) for forge-check; `forge_repos.py`
   is shared by the scripts of the brief `collaboration` too (SOL.0510).
-  The two hooks are Python scripts too, started by `python` from
+  The three hooks are Python scripts too, started by `python` from
   `.claude/settings.json`. Realises: POS.0830. Choice:
   Python against PowerShell 7, the principal's decision of 2026-10-02 on
   the feedback of the forge's users; `python` as the one command name
@@ -2035,7 +2178,13 @@ boundary kept by hand or an order of work.
   through the recipe (SOL.0510, SOL.0680); `test_forge_check_light.py`, the
   fixture conforming and
   two planted defects found; `test_conversions.py`, md2pptx, md2docx
-  and doc2md failing on an empty PATH naming their tool. CI is
+  and doc2md failing on an empty PATH naming their tool;
+  `test_hook_scripts.py`, the cases of the hook on scripts and its run
+  in a throwaway engine, and `test_claude_folder.py`, the folder
+  `.claude/` held to text and settings (SOL.1080);
+  `test_docs_check.py` and `test_docs_state_reports.py`, the scan
+  since a ref, the failures written into the tasks, the reports and
+  the count by model (SOL.0460). CI is
   `.github/workflows/tests.yml`: at every push and pull request,
   Linux and Windows, Python 3.8 and the newest stable, `3.x`, resolved
   by `setup-python` at each run; the images are `ubuntu-latest` and

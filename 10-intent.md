@@ -1,5 +1,5 @@
 ---
-version: 7.33
+version: 7.34
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1745,11 +1745,33 @@ position that already stands elsewhere.
   refused, not merely discouraged; reading git stays open; the few
   commands that finish the step of a conflict (POS.1710) are put to the
   principal and run on his yes, in every permission mode; what the wall
-  cannot read, it refuses. The rule binds the forge, not the principal:
+  cannot read, it refuses. git runs through one shell of Claude's, the
+  one the forge has on every system: in the other, PowerShell on
+  Windows, any git is refused with the way to go instead, so that one
+  shell is the same experience everywhere and a refusal never leaves
+  the next try to guess. The rule binds the forge, not the principal:
   his own git from the shell is his. Claude Code adds or proposes no
   `Co-Authored-By` or `Claude-Session` trailer: the commit message is
   the one the principal confirmed, word for word. Present shape
-  2026-10-23 (brief `collaboration` 0.9).
+  2026-12-06 (THR.1010).
+- **POS.2140 What runs without asking is what has been seen.** The
+  forge's own scripts run without a prompt of the harness, for whoever
+  works with the forge, since a release run through or a working round
+  drew the principal into prompts for commands the forge itself
+  defines. The trust is in content that has been seen: a script runs
+  without asking only where it lies in the engine's `scripts/` folder
+  as the last commit has it; a script that is new, changed or outside
+  the folder is put to the principal first. The folder Claude Code reads
+  its skills, agents and settings from holds text and settings alone,
+  no code, no command run from a text, no hooks, tools or permissions
+  brought by a skill or an agent beyond what the forge knows; a test
+  says when that is broken, a tripwire for the review of a change from
+  outside, not a wall, since such a change can rewrite the test as well
+  and an instruction written as prose is caught by reading alone. Why:
+  an allowance on a folder trusts whatever lands in it, and Claude can
+  write there; a skill slipped into a repository through a pull request
+  runs on the next session of whoever pulls it. Decided 2026-12-06
+  (THR.1010).
 - **POS.1900 The engine's working folder.** `tmp/` at the engine's
   root is the one working folder of the forge: the packets, envelopes
   and profiles of runs on another engine (`tmp/research/<run>/`), the
@@ -1781,32 +1803,37 @@ position that already stands elsewhere.
   the condition of a release; the save it ends with runs without the
   `light` check, which the release ran already. A release makes the
   README from the documentation as the release leaves it; the
-  documentation is offered on the principal's word in a release by hand and, with `--auto`, asked
-  once before anything runs, the default yes. `/release --auto` runs the
-  whole release through, since a release done step by step was the
-  forge's biggest chore: the checks and their agents without asking, the
-  documentation on the one question it asks before anything runs, the
-  renders and the save with the drafted message; it stops only where a
-  thing is serious, a repository behind, diverged or unreachable, a
-  red run at the origin's head (POS.2070), a
+  documentation is offered on the principal's word in a release by
+  hand and, with `--auto`, asked at the start, the default yes.
+  `/release --auto` runs the whole release through, since a release
+  done step by step was the forge's biggest chore: what can be asked is
+  asked at the start, before anything runs, the documentation and, at a
+  major, that it is one; then the checks and their agents without
+  asking, the documentation, the renders and the save with the drafted
+  message; it stops only where a thing is serious, a repository behind,
+  diverged or unreachable, a red run at the origin's head (POS.2070), a
   finding that would change a position or a rule, a new instance fact
-  in a render,
-  and always at the tag of a major, which is a deliberate act; `critique
-  essence` is not run. With `--auto` the release stops once more, before
-  the save: one proposition carrying what it fixed on its own, one line
-  each, what materially changed in the regenerated files and the drafted
-  message; the push on the principal's word, so that the records say
-  truly that he decided what was fixed and the one reading a release
-  needs is kept (CHL.0700). What is autonomous and what stops is the
-  release skill's. `/release` runs on `main` only and refuses elsewhere,
+  in a render; `critique essence` is not run. With `--auto` the release
+  stops once more, before the save: one proposition carrying what it
+  fixed on its own, one line each, what materially changed in the
+  regenerated files, the drafted message, the tag and, for the engine,
+  the summary of its release on GitHub; on the principal's word it runs
+  to its end alone, the tag, the push, the wait for what GitHub runs on
+  the pushed commit and the release there (POS.2060), and nothing after
+  his word asks again, so that the records say truly that he decided
+  what was fixed and the one reading a release needs is kept
+  (CHL.0700). What is autonomous and what stops is the release skill's. `/release` runs on `main` only and refuses elsewhere,
   naming the branch: its checks, with their walkthrough (POS.0570); the
   README and release notes from the settled sources (POS.0730, POS.1000,
-  POS.0810); the release commit "release <intent version>" and, at an
-  approved major, the tag `v<major>`. The release number is the intent's
-  version (POS.0730). Any other tag on request, `/save --tag` or
-  `/release --tag`, on a branch as well. Only the major's tag has a
-  fixed name, so `/check` and the release notes can rely on it: an
-  integer is a released major, anything else a snapshot. Why two: the
+  POS.0810); the release commit "release <intent version>" and the tag
+  `v<intent version>`, at every release, a major alike (`v8.0`), so
+  that every release can be found by its tag, the comparison with the
+  release before and the release on GitHub among what hangs on it. The release number is
+  the intent's version (POS.0730). Any other tag on request, `/save
+  --tag` or `/release --tag`, on a branch as well. The release's tag
+  has a fixed name, so `/check` and the release notes can rely on it:
+  a version with a zero after the dot is a released major, any other a
+  release between, and a tag of another name a snapshot. Why two: the
   renders cost minutes and tokens beyond reason at every save, and the
   two-speed save had existed in practice for weeks; with the renders at
   the release only, the README on `main` is current at every release and
@@ -1814,7 +1841,7 @@ position that already stands elsewhere.
   REJ.0170). A release of the engine runs the tests (POS.1930); a red
   test stops it; where they cannot run it says so and goes on only on
   the principal's word. A save never runs them: every push runs them in CI
-  (POS.1960). Present shape 2026-11-18 (brief `tests`, THR.0900).
+  (POS.1960). Present shape 2026-12-06 (THR.1010).
 - **POS.2050 A commit message is a subject and a body.** The subject
   says the one thing the commit does, a short clause in the imperative
   that stands whole wherever commits are listed; whatever else the
@@ -2524,8 +2551,8 @@ position that already stands elsewhere.
   the morning it arrives costs nothing, the same contribution seen after
   a week of one's own rounds costs renumbered items, re-dated versions
   and a conflict at the merge (THR.0790). Present shape 2026-11-26.
-- **POS.2060 What a visitor wrote on GitHub is taken up through one
-  command.** `/github <number>` reads one issue or discussion of a
+- **POS.2060 What a visitor wrote on GitHub is taken up, and a release
+  of the engine is posted, through one door.** `/github <number>` reads one issue or discussion of a
   repository's origin with its comments and says what it asks. On the
   principal's word it is registered as a source in the growing bundle
   of the project the repository belongs to, the engine's in the
@@ -2534,14 +2561,29 @@ position that already stands elsewhere.
   Claude drafts it, the principal sees the text whole, and it goes
   out on his word, one reply one word (POS.1460), under the login he
   is signed in with; the forge keeps no credential (POS.0950). On
-  GitHub the forge reads and posts that one comment and nothing else:
+  GitHub the forge reads and posts that one comment and, below, the
+  release of the engine, and nothing else:
   it edits, closes and deletes nothing, closing an issue stays the
   principal's own act there, and a pull request is merged with git
-  (POS.1490). It reaches no repository but one cloned here. Why: an
+  (POS.1490). It reaches no repository but one cloned here. The same
+  door makes the release of the engine on GitHub, the one other thing
+  it posts: at every release of the engine (POS.1100), after the push
+  and its run on GitHub, a release on the release's tag, its body a
+  summary in plain speech for the people who use the forge, which the
+  principal saw in the release's one proposition, and the sections of
+  the release notes since the release before, announced in the
+  Discussions. Text posted to GitHub is not hard-wrapped, since GitHub
+  keeps a line break inside a paragraph: the door joins the lines of
+  what it posts, so that the rule is kept by the one thing that posts.
+  Whatever calls GitHub alone, as against git, which serves any remote,
+  is a matter of the forge's development, not of the framework. Why: an
   issue was read, registered and answered by hand each time, the way
-  composed anew, which POS.1070 forbids; and an act that leaves the
-  forge is safe to run without the principal watching each command
-  only through a door that can do nothing else. Decided 2026-11-26.
+  composed anew, which POS.1070 forbids; a release left no trace on
+  GitHub but its commit, and the releases made there by hand were made
+  seldom and went up broken into short lines; and an act that leaves
+  the forge is safe to run without the principal watching each command
+  only through a door that can do nothing else. Present shape
+  2026-12-06 (THR.1010).
 - **POS.2070 What GitHub runs on a commit is read, never assumed.** A
   push starts runs the forge does not see end: the tests in CI
   (POS.1960), a deployment, whatever a repository has set up. The forge
