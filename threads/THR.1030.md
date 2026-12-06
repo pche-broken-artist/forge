@@ -5,7 +5,7 @@ origin: the principal
 owner: PCHe
 priority: high
 blocks: every run of `/research`
-status: open
+status: closed
 ---
 
 The isolated agent that `/research` starts can run a shell, and on
@@ -39,5 +39,18 @@ agent runs and the agent file, the skill and the tests follow.
 Neighbour: THR.0940, on what the research command lacks otherwise.
 Until it is settled Claude starts no research agent. Opened
 2026-12-05.
+
+2026-12-06, closed: settled on the principal's word after the release
+of 7.34, where two agents started as `general-purpose` ran a shell
+nine times. POS.2220 of the intent says that every agent of the forge
+is given the tools its job needs and no shell. The research agent is
+`.claude/agents/researcher.md` (Read, Glob, Grep, WebSearch,
+WebFetch), named so beside `renderer` rather than `research-agent`;
+`/research` step 5 starts it in place of `general-purpose`; the
+agent's brief carries the sentence proposed here, that the agent runs
+no command and installs nothing and lists a source it cannot read as
+not opened. `/render` starts `.claude/agents/renderer.md` the same
+way. A hook that enforces the rule on the session's own shell is
+THR.0400's.
 
 <!-- Shape: templates/thread.md -->

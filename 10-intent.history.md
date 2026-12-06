@@ -1100,3 +1100,7 @@ word `<file> | changed | state: by hand`.
 - 2026-12-06 | 7.34 | PCHe | FND.5580 | closed | resolved: the settings entry of .claude/reference/repository-layout.md names the three hooks (walkthrough, git, scripts), the allow rules of python scripts/* (POS.2140), the two denies and the attribution, the deny of the other shell dropped, as .claude/settings.json is
 - 2026-12-06 | 7.34 | PCHe | FND.5590 | closed | resolved: .claude/skills/github/SKILL.md says this command reads and posts one comment and that the release of the engine on GitHub is /release's, as POS.2060 has it
 - 2026-12-06 | 7.34 | PCHe | FND.5600 | closed | resolved: recipes/readme.md 0.85 names the hooks without a count in its portability line; the README takes it at this release's render
+- 2026-12-06 | 7.35 | PCHe | POS.2220 | created
+- 2026-12-06 | 7.35 | PCHe | THR.1100 | created
+- 2026-12-06 | 7.35 | PCHe | THR.1030 | closed | settled by POS.2220: the research agent is .claude/agents/researcher.md without a shell, /research step 5 starts it, its brief says it runs no command and installs nothing
+- 2026-12-06 | 7.35 | PCHe | THR.1100 | closed | a duplicate of THR.0400, the gate in front of the tools, open on the same matter; continued there

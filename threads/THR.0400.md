@@ -100,6 +100,26 @@ that writes a file is told from one that reads, which is a heuristic,
 and what Claude Code offers for it today, to be looked up and not
 assumed.
 
+2026-12-06: the case again, and the rule now written. In the release
+of 7.34 the two renders ran as `general-purpose` agents and put nine
+commands of a shell to the principal, `cd` with loops, `sed` and a
+Python heredoc that wrote `RELEASE-NOTES.md`. POS.2220 of the intent
+(7.35) and CLAUDE.md, prime directive 10, now say that Claude and
+every agent read with Read, Glob and Grep and write with Write and
+Edit, a shell running a script of the forge or reading git alone,
+since the harness's limits hold for its own tools and not for a
+shell. The soft half for the agents is done: `/render` starts
+`renderer` and `/research` starts `researcher`, neither with a shell
+(THR.1030, closed). Open here, the hard half for the session's own
+shell: a PreToolUse hook on the Bash and the PowerShell tool that
+lets through `python scripts/...` and the reading of git and refuses
+everything else with a pointer to Read, Glob, Grep, Write or Edit,
+with tests, beside `hook-git.py` and `hook-scripts.py`; `pandoc` and
+`markitdown` fall under it as commands that are not scripts. The
+principal expects it will not work the first time; not taken up
+today. THR.1100, opened the same day on this matter, was closed as a
+duplicate of this thread.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

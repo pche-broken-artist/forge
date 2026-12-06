@@ -1,5 +1,5 @@
 ---
-version: 7.34
+version: 7.35
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1772,6 +1772,19 @@ position that already stands elsewhere.
   write there; a skill slipped into a repository through a pull request
   runs on the next session of whoever pulls it. Decided 2026-12-06
   (THR.1010).
+- **POS.2220 Files through the harness's own tools, a shell for the
+  forge's scripts alone.** Claude and every agent of the forge read a
+  file with Read, Glob and Grep and write one with Write and Edit; a
+  shell runs a script of the forge or reads git, and never reads,
+  searches or writes a file in their place, a pipe, a loop or a
+  heredoc among it. An agent the forge runs is given the tools its job
+  needs and no shell, so that the rule holds by what it can do, not by
+  what it is told. Why: the limits of the harness, the folders a
+  session may read and the paths it may not, hold for its own tools
+  and not for a shell; and every command of a shell that is not a
+  script of the forge puts a prompt to the principal, which a release
+  of 7.34 showed nine times over. That a hook enforces it as POS.1200
+  enforces the door of git stays open. Decided 2026-12-06.
 - **POS.1900 The engine's working folder.** `tmp/` at the engine's
   root is the one working folder of the forge: the packets, envelopes
   and profiles of runs on another engine (`tmp/research/<run>/`), the
