@@ -947,3 +947,15 @@ verdict on the whole ID, the rest a `changed` record of the history
   and the use of the subscription's limits it already shows. The answer
   stands in discussion #20.
 - **Date:** 2026-11-29
+
+## DEC.0580 — The hard wrap of the forge project's prose parked until pull request #2 is settled
+- **Decision:** FND.5610 (prose lines past the hard wrap in the intent,
+  the solution design, two recipes, the four work specifications and
+  THR.0230) is parked in the release of 7.34. The re-wrap is done in one
+  round once pull request #2 of the forge project is merged or closed.
+- **Reason:** Re-wrapping the intent and the solution design would bump
+  the intent and collide with the open pull request #2 (intent 7.35,
+  design 0.99, 40 files), both in its text and in its version number.
+  The principal's word of 2026-12-06 during the release.
+- **Verdict:** FND.5610 parked
+- **Date:** 2026-12-06

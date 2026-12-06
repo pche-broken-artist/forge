@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.84
+version: 0.85
 output: /README.md
 ---
 
@@ -54,7 +54,7 @@ shape only. -->
 - Portability is said as the inputs say it (POS.0830, POS.1960):
   developed on Windows; the tests run in CI on Linux and Windows at
   every push, said in one sentence where the engine's shape is told,
-  no badge; the conversions and the two hooks are written to run
+  no badge; the conversions and the hooks are written to run
   unchanged on Linux and macOS, never said as having run there; macOS
   never said as having run.
 - Tone: plain, direct, no marketing. UK English. No long dash
