@@ -112,4 +112,16 @@ transcripts. Open now: the solution design; the thread closes when a
 `--auto` release runs from the tests to its one proposition with no
 prompt and makes its release on GitHub itself.
 
+2026-12-06, last: the solution design brought to 0.99 on the
+principal's word, handed over to Claude (SOL.0510, SOL.0520,
+SOL.0530, SOL.1000, SOL.0460, SOL.0950, SOL.0900, SOL.1080 new), the
+choices Claude made marked at their items. Saved on the branch
+`thr-1010`; its first run on GitHub failed on Python 3.8,
+`Path.write_text` taking no `newline` before 3.10, mended in
+`docs-check.py`, `docs-state.py` and `docs-index.py`, the run then
+passing. Open now: the merge into `main`, then the release 7.34 by
+`/release forge --auto`, which closes the thread if it runs from the
+tests to its one proposition with no prompt and makes its release on
+GitHub itself.
+
 <!-- Shape: templates/thread.md -->
