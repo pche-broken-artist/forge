@@ -60,4 +60,41 @@ proposed; the script is left as it is, since its dry run writes
 script, the GitHub release with its announcement, and the sentence on
 text posted to GitHub.
 
+2026-12-06: walked with the principal and agreed, nothing of it built
+yet. The line: what calls `git` serves any remote and is the
+framework's, what calls `gh` serves GitHub alone and is the
+development's (`.claude/reference/development.md`). It holds for what
+is new: the sentences of `/save`, `/release`, `/pull`, `/forge` and
+`/thread` that call a script of the `gh` side stay where they are,
+being places of a call, POS.1970 and POS.2070 unchanged, and
+development.md gains a paragraph naming the scripts that call `gh`.
+Every release is tagged `v<version>`, a major alike (`v8.0`), and the
+engine's is announced: a GitHub release with its announcement in
+Discussions, its body the sections of `RELEASE-NOTES.md` since the
+release before. `--auto` asks at the start whatever can be asked
+there, the documentation and at a major that it is one, stops once
+before the save as today, and after the principal's word runs to the
+end alone: the tag, the push, the wait for CI, the GitHub release; the
+stop at the tag of a major goes. The GitHub release is a new
+subcommand `release` of `scripts/forge-github.py`, and the script
+joins the lines of every paragraph and list item of what it posts, a
+reply and a release alike, so that the rule of not wrapping lives in
+the script and development.md cites it; no sentence in CLAUDE.md, and
+POS.2060 widens by the release. Five steps get a script or a guard:
+`docs-check.py --file --since <ref>`; `docs-check.py --tasks`, writing
+the failures into the tasks, in place of the `docs-state.py` proposed
+above; the reports of the planner and the writers written to files
+beside the tasks and printed by one command, a change of both agents
+and their contract, since at 7.33 they were dug out of the session's
+transcript; the count of pages by model in the summary of
+`docs-state.py`, where it is not there already; git through the Bash
+tool, said in the per-prompt line and by a branch of `hook-git.py` on
+the PowerShell tool, whose refusal today names no way. Made up on
+GitHub by the new script, each write on the principal's word: 7.33
+with tag, release and announcement, 7.26 with tag and release and no
+announcement, nothing older. Read on GitHub that day: 7.26 and 7.33
+have neither tag nor release, v7.13 and v7 a release without an
+announcement. Open now: the round on the intent that carries this
+(POS.1100, POS.2060), the solution design, then the build.
+
 <!-- Shape: templates/thread.md -->

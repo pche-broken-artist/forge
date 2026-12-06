@@ -1092,3 +1092,4 @@ word `<file> | changed | state: by hand`.
 - 2026-12-06 | 7.33 | PCHe | FND.5490 | closed | resolved: the description of .claude/skills/research/SKILL.md says quick or deep, one note or a bundle of notes with a synthesis, a second model family where --engine names one, as its body, the table of commands, POS.1860 and POS.1870 do
 - 2026-12-06 | 7.33 | PCHe | FND.5500 | closed | resolved: in SOL.0670 and SOL.0800 of the solution design 0.98 the sentence that stood after Where is moved up into the description, wording unchanged, and Where closes each item
 - 2026-12-06 | 7.33 | PCHe | THR.0240 | closed | the thread closes with the release of 7.33; what it decided stands in POS.2110, POS.2120, POS.2130, SOL.1060 and SOL.1070
+- 2026-12-06 | 7.33 | PCHe | FND.5570 | closed | resolved: the closed record of FND.5500 stands also in the history of the solution design, whose version 0.98 settled it; the record in the intent's history stays, the log being append-only
