@@ -1318,3 +1318,7 @@ word `<file> | changed | state: by hand`.
 - 2026-12-12 | 7.38 | PCHe | THR.1080 | changed | the integrator's word at the merge of pull request #2: the rounds of PFL adopted as the forge's with the merge; the owner PCHe; the rule itself, the merge as the adoption, left open for a round of its own | Was: owner: PFL
 - 2026-12-12 | 7.38 | PCHe | THR.1090 | changed | the owner PCHe at the merge of pull request #2: the definition of the SAD is the forge's with it; a contributor's answer comes as a pull request | Was: owner: PFL
 - 2026-12-12 | 7.38 | PCHe | THR.1130 | created
+- 2026-12-12 | 7.38 | PCHe | the operating layer | changed | the SAD's definition cites POS.2230 after the renumbering at the merge of pull request #2; check-sad keeps the line that names the template (POS.2030), cites CLAUDE.md, Document chain, and is wrapped | Was: POS.2140 in three places of states/sad.md; no template comment; (CLAUDE.md, Ledger)
+- 2026-12-12 | 7.38 | PCHe | THR.1140 | created
+- 2026-12-12 | 7.38 | PCHe | FND.5650 | closed | resolved: the library is cloned alongside in the integrator's instance and the Dependencies path exists; verified by the light check of 2026-12-12
+- 2026-12-12 | 7.38 | PCHe | FND.5660 | closed | resolved: the library is cloned alongside in the integrator's instance and the Dependencies path exists; verified by the light check of 2026-12-12

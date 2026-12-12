@@ -998,3 +998,14 @@ verdict on the whole ID, the rest a `changed` record of the history
   word the challenge itself named as enough.
 - **Verdict:** CHL.0820 rejected
 - **Date:** 2026-11-13
+
+## DEC.0620 — FND.5810 waits for the thread on a citation in a closed thread
+- **Decision:** FND.5810 (the ledger reports the closed thread THR.1070
+  touched by a later commit) is parked. The citation corrected in
+  THR.1070 at the merge of pull request #2 stays as corrected.
+- **Reason:** The correction keeps the citation from pointing at another
+  item; whether POS.0220's exception takes a closed thread's citation,
+  and what the ledger's report then leaves out, is THR.1140's to settle.
+  The principal's word of 2026-12-12.
+- **Verdict:** FND.5810 parked until THR.1140 is settled
+- **Date:** 2026-12-12
