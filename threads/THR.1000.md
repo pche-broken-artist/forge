@@ -51,4 +51,17 @@ reading; its sketch of a sweep for the values of `CLAUDE.local.md`
 over what is saved is the scan this thread proposes at filing,
 widened to every public output. Open now: as above, and that rule.
 
+2026-12-12: THR.1060 of pull request #2 closed into this thread.
+Carried here from it: the places a contributor found on 2026-11-11,
+the slug of a private library as a dependency of the BRD brief, in
+its history, its two research notes of 2026-10-13 and the research
+index; a challenge of 2026-10-17; the light check reports of October;
+`renders/state.md`; the ledger archive; the history archives of the
+intent and of the executive pitch recipe; and his question why
+`scripts/docs-check.py` did not catch them. Not carried: its sentence
+that nothing of this project goes to a public remote until settled,
+which the integrator did not say; the project is public. The places
+are his finding, not verified here. Open now: as above, with these
+places.
+
 <!-- Shape: templates/thread.md -->
