@@ -1,5 +1,5 @@
 ---
-version: 0.1
+version: 0.2
 status: draft
 project: forge
 file: work/conduct-measure.md
@@ -17,10 +17,12 @@ each time, and the row of every measurement stands beside the rows
 before it.
 
 ## Inputs
-- sources/engine-split/conduct-baseline.md: the first measurement, of 2026-11-16, and the way of counting
+- sources/engine-split/conduct-baseline.md: the first measurement, of
+  2026-11-16, and the way of counting
 - 00-brief-engine-split.md: the section The plan, what keeps it safe
 - threads/THR.0240.md
-- the session logs of Claude Code on the principal's machine, outside the project and never copied into it
+- the session logs of Claude Code on the principal's machine, outside
+  the project and never copied into it
 
 ## Method
 A row is one period of the principal's messages on one model. A
@@ -47,12 +49,23 @@ The rules of the table:
 - What limits a measurement stands under the table, by its day.
 
 ## Assumptions
-- **ASM.0400** Where the counts of an earlier measurement cannot be repeated from the logs of the day, the periods are compared inside the logs of that day and not against the earlier figures; chosen against scaling one to the other.
-- **ASM.0410** A text the principal pastes from another session counts as a message of his, as it did in the baseline; chosen against sieving it out, which would change the way of counting between rows.
-- **ASM.0420** After the baseline only the model of the sessions is counted; a second model gets rows when sessions run on it.
+- **ASM.0400** Where the counts of an earlier measurement cannot be
+  repeated from the logs of the day, the periods are compared inside
+  the logs of that day and not against the earlier figures; chosen
+  against scaling one to the other.
+- **ASM.0410** A text the principal pastes from another session counts
+  as a message of his, as it did in the baseline; chosen against
+  sieving it out, which would change the way of counting between
+  rows.
+- **ASM.0420** After the baseline only the model of the sessions is
+  counted; a second model gets rows when sessions run on it.
 
 ## Open
-- **TBC.0400** (owner: PCHe) Where the script and its list of words live: they stand in the engine's working folder, outside git, and the list is the principal's own words of displeasure, which a public repository may not be the place for. Closed by: his word on a place, or that the working folder is enough.
+- **TBC.0400** (owner: PCHe) Where the script and its list of words
+  live: they stand in the engine's working folder, outside git, and
+  the list is the principal's own words of displeasure, which a
+  public repository may not be the place for. Closed by: his word on
+  a place, or that the working folder is enough.
 
 ## Making
 Claude runs `tmp/conduct-logs/logs_rate.py` of the engine's working

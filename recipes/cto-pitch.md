@@ -2,7 +2,7 @@
 project: forge
 purpose: A short public pitch of Forge of Thought to a CTO or head of engineering
 audience: technical leadership arriving at the repository - a CTO, a head of engineering or architecture, a peer of the author who does not know him
-version: 0.6
+version: 0.7
 ---
 
 # Recipe — CTO pitch (public)
@@ -63,7 +63,8 @@ version: 0.6
   facts of the author: today the chain runs from the brief and the
   intent to an assignment and a solution design; a BRD layer is next
   and not built yet; a modified variant of the forge for test
-  analysts and UX/UI is at the plan stage. No dates and no "within days": a public document ages. Then
+  analysts and UX/UI is at the plan stage. No dates and no "within
+  days": a public document ages. Then
   one short bullet: user extensions - one's own reviewer, say a
   challenger, kept and developed in one's personal repository (the
   intent's THR.0300) - are what has to be finished before a wider

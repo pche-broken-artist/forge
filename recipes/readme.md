@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.86
+version: 0.87
 output: /README.md
 ---
 
@@ -231,7 +231,8 @@ shape only. -->
   `/forge intent`, then the one-off act in the reader's own terminal
   at the engine root, `git -C projects/my-idea init -b main`, with
   the comment that Claude writes nothing into git itself, the init
-  and a remote being the reader's one-off act, then `/save`, with the comment that a save that commits
+  and a remote being the reader's one-off act, then `/save`, with the
+  comment that a save that commits
   nothing names its cause (no repository, or no git identity for the
   host) and `docs/start/first-result.md` says what to do;
   **Bringing an existing project** — `/import-project <project url>`
@@ -301,7 +302,8 @@ shape only. -->
   evaluator, each opening with the video to watch first (the user:
   how a brief is born; the extender: a new artefact; the evaluator:
   a challenger; each as a "watch" link with its anchor) and then
-  where to begin reading as a relative link into `docs/`. Then one sentence giving the version the documentation
+  where to begin reading as a relative link into `docs/`. Then one
+  sentence giving the version the documentation
   was generated for and the date, taken from the index's own version
   line, and that the index says it too. Then every section of the
   documentation the index carries, one bullet each in the index's

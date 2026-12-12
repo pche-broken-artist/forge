@@ -93,3 +93,4 @@ word `<file> | changed | state: by hand`.
 - 2026-12-06 | 0.85 | PFL | the file | changed | a version given twice at the merge of main at 7.33: 0.84 of PFL (the two 0.83 joined) and 0.84 of PCHe (every section of the documentation named), both kept, joined as 0.85
 - 2026-12-12 | 0.86 | PCHe | the file | changed | a version given twice at the merge of pull request #2: 0.85 of PFL (the SAD in the pinned diagram) and 0.85 of PCHe (the hooks named without a count), both kept, joined as 0.86
 - 2026-12-12 | 0.86 | PCHe | FND.5790 | closed | resolved: the SAD in the pinned diagram (recipe 0.81); restated after the merge of pull request #2 with the number it has now (POS.0220)
+- 2026-12-12 | 0.87 | PCHe | Instructions | changed | two prose lines past the hard wrap re-wrapped at about 72 columns, the wording unchanged (FND.5610, DEC.0580)

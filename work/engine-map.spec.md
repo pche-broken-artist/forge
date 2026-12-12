@@ -1,5 +1,5 @@
 ---
-version: 0.12
+version: 0.13
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -19,13 +19,23 @@ verdict on the row beside it, and a summary of how much of CLAUDE.md
 would go where.
 
 ## Inputs
-- CLAUDE.md of the engine, as it stands at each update; the first making read its 920 lines at commit e0deca3
-- the engine's tree as it stands at each update: `.claude/skills/`, `.claude/agents/`, `.claude/reference/`, `.claude/settings.json`, `scripts/`, `templates/`, `tests/`, the files of the root
-- 00-brief-engine-split.md: the sections The plan, The boundary, The parts and their names
-- research/2026-11-07-engine-and-forge-framework-by-file.md (which file is which layer's)
-- 10-intent.md and 40-solution-design.md: the titles of the positions and of the parts, for the origin of a row
+- CLAUDE.md of the engine, as it stands at each update; the first
+  making read its 920 lines at commit e0deca3
+- the engine's tree as it stands at each update: `.claude/skills/`,
+  `.claude/agents/`, `.claude/reference/`, `.claude/settings.json`,
+  `scripts/`, `templates/`, `tests/`, the files of the root
+- 00-brief-engine-split.md: the sections The plan, The boundary, The
+  parts and their names
+- research/2026-11-07-engine-and-forge-framework-by-file.md (which
+  file is which layer's)
+- 10-intent.md and 40-solution-design.md: the titles of the positions
+  and of the parts, for the origin of a row
 - threads/THR.0240.md (what the first try at the cut said and left undecided)
-- the verification of step 1 of 2026-11-16: six isolated read-only agents on the session model, one per group of sections of CLAUDE.md, each piece checked against its proposed owner and against whoever cites or reads it; their reports are not kept, the file carries what they found
+- the verification of step 1 of 2026-11-16: six isolated read-only
+  agents on the session model, one per group of sections of CLAUDE.md,
+  each piece checked against its proposed owner and against whoever
+  cites or reads it; their reports are not kept, the file carries what
+  they found
 
 ## Method
 The unit is a row: one smallest meaningful piece of what the forge
@@ -156,19 +166,59 @@ row, and what follows from the verdicts is written where it belongs,
 the brief `engine-split` first.
 
 ## Assumptions
-- **ASM.0200** The file is in Czech, its addresses (files, sections, IDs, commands) as they are, chosen by Claude for a working tool the principal reads row by row; against English, the language of the project, in which a row could be quoted into the brief without translation and the file would read like the rest of a public repository.
-- **ASM.0210** Where one piece ends and the next begins is Claude's cut of a first version: the repository layout is taken block by block, the table of commands and the table of kinds as one row each, the table of prefixes by layer.
-- **ASM.0220** Where the inputs disagree on a layer, the row follows the brief or Claude's reading, says so in its impact and carries medium or low certainty: the walkthrough and the working methods (the brief gives the shape of the conversation to the AI engine, the research of 2026-11-07 the methods to the framework), the threads, the recipe genres, the critic's contract.
-- **ASM.0230** A rule loaded with its kind of file and every hook named as a candidate are untried here: a row that names one proposes a place and does not claim the mechanism works (the trial of rules loaded on demand: TBC.0200).
-- **ASM.0240** The second place a piece is said in and the origin of a piece are filled from what CLAUDE.md itself cites and from what the reading showed, never from a search of every file: an empty cell does not say the piece is stated once or has no position. The counts of mentions of the chain in three scripts are those of the research of 2026-11-07, not counted again.
-- **ASM.0250** The first try at the cut of 2026-11-14 (THR.0240; its drafts in the engine's working folder, outside git, nothing in them agreed) was read; a row that follows it or departs from it says so in its impact as the earlier draft.
-- **ASM.0260** The layer of the rows outside the areas read on 2026-11-15, conduct and the reviewers, was filled by the earlier rule, mechanism against instance, and has not been read again by the boundary of the brief 0.5.
-- **ASM.0280** The verification read `.claude/`, `templates/`, `scripts/`, `tests/` and the recipes of the forge's own project, and ran nothing: a reader in the documentation map, in the intent or in another project is not in the evidence, and what the agents say of code they read and did not run.
-- **ASM.0290** A clean strike holds while the other lines of CLAUDE.md it rests on stay; the evidence names them, and a later step that moves those lines judges the piece again.
-- **ASM.0300** Four pieces the agents found a clean strike, whose wording stands nowhere else (117, 145, 157, 171), are entered as the owner to be completed first, by the rule that the documentation loses nothing; Claude's judgement, said in their evidence, chosen against the agents' verdict as it came.
+- **ASM.0200** The file is in Czech, its addresses (files, sections,
+  IDs, commands) as they are, chosen by Claude for a working tool the
+  principal reads row by row; against English, the language of the
+  project, in which a row could be quoted into the brief without
+  translation and the file would read like the rest of a public
+  repository.
+- **ASM.0210** Where one piece ends and the next begins is Claude's cut
+  of a first version: the repository layout is taken block by block,
+  the table of commands and the table of kinds as one row each, the
+  table of prefixes by layer.
+- **ASM.0220** Where the inputs disagree on a layer, the row follows
+  the brief or Claude's reading, says so in its impact and carries
+  medium or low certainty: the walkthrough and the working methods
+  (the brief gives the shape of the conversation to the AI engine, the
+  research of 2026-11-07 the methods to the framework), the threads,
+  the recipe genres, the critic's contract.
+- **ASM.0230** A rule loaded with its kind of file and every hook named
+  as a candidate are untried here: a row that names one proposes a
+  place and does not claim the mechanism works (the trial of rules
+  loaded on demand: TBC.0200).
+- **ASM.0240** The second place a piece is said in and the origin of a
+  piece are filled from what CLAUDE.md itself cites and from what the
+  reading showed, never from a search of every file: an empty cell
+  does not say the piece is stated once or has no position. The counts
+  of mentions of the chain in three scripts are those of the research
+  of 2026-11-07, not counted again.
+- **ASM.0250** The first try at the cut of 2026-11-14 (THR.0240; its
+  drafts in the engine's working folder, outside git, nothing in them
+  agreed) was read; a row that follows it or departs from it says so
+  in its impact as the earlier draft.
+- **ASM.0260** The layer of the rows outside the areas read on
+  2026-11-15, conduct and the reviewers, was filled by the earlier
+  rule, mechanism against instance, and has not been read again by the
+  boundary of the brief 0.5.
+- **ASM.0280** The verification read `.claude/`, `templates/`,
+  `scripts/`, `tests/` and the recipes of the forge's own project, and
+  ran nothing: a reader in the documentation map, in the intent or in
+  another project is not in the evidence, and what the agents say of
+  code they read and did not run.
+- **ASM.0290** A clean strike holds while the other lines of CLAUDE.md
+  it rests on stay; the evidence names them, and a later step that
+  moves those lines judges the piece again.
+- **ASM.0300** Four pieces the agents found a clean strike, whose
+  wording stands nowhere else (117, 145, 157, 171), are entered as the
+  owner to be completed first, by the rule that the documentation
+  loses nothing; Claude's judgement, said in their evidence, chosen
+  against the agents' verdict as it came.
 
 ## Open
-- **TBC.0300** (owner: PCHe) The first version is to be judged: whether the unit is right, which columns are missing or not needed, and the language of the file (ASM.0200, ASM.0210). Closed by: the principal's look at the file and the write of this specification that follows.
+- **TBC.0300** (owner: PCHe) The first version is to be judged: whether
+  the unit is right, which columns are missing or not needed, and the
+  language of the file (ASM.0200, ASM.0210). Closed by: the principal's
+  look at the file and the write of this specification that follows.
 
 ## Making
 Claude makes `work/engine-map.xlsx`, one workbook of five sheets, in

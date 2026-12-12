@@ -440,3 +440,4 @@ word `<file> | changed | state: by hand`.
 - 2026-12-12 | 0.102 | PCHe | SOL.1100 | changed | renumbered at the merge of pull request #2: SOL.1080 was taken on main by an item of the integrator's (POS.0220, POS.1790) | Was: SOL.1080
 - 2026-12-12 | 0.102 | PCHe | SOL.1100 | changed | brought to what happened: the kind was tried on a first SAD on real work on 2026-11-25 (THR.1080); the principal's word at the merge of pull request #2 | Was: not yet tried on real work.
 - 2026-12-12 | 0.102 | PCHe | FND.5800 | closed | resolved: the ledger's DEF_RE widened to a named item, its test (SOL.1100, design 0.65); restated after the merge of pull request #2 with the numbers it has now (POS.0220)
+- 2026-12-12 | 0.103 | PCHe | 40-solution-design.md | changed | the prose lines past the hard wrap re-wrapped at about 72 columns, the wording unchanged (FND.5610, DEC.0580)

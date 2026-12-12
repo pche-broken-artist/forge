@@ -1,5 +1,5 @@
 ---
-version: 7.38
+version: 7.39
 status: draft
 project: forge
 audience: principal + Claude only
@@ -881,7 +881,8 @@ position that already stands elsewhere.
   holds what is designed, and why, against what, at what price, and how
   the parts fit. It is to be
   kept true against what realises it by a check (TBC.0020 of the
-  solution design). When it is complete is its definition's. Decided 2026-10-03.
+  solution design). When it is complete is its definition's. Decided
+  2026-10-03.
 - **POS.1520 A work product.** A project may make outputs that are
   neither artefacts nor renders: any result of Claude's work the
   principal asked for, a model, an analysis, a worked task, in whatever
@@ -1365,8 +1366,9 @@ position that already stands elsewhere.
   `.claude/skills/forge/states/`, one definition each; they are
   listed nowhere else. The map is state of the project that owns the
   documentation and is never shown to the documentation's reader; the
-  pages and the index are what he reads (POS.1450). Every versioned kind keeps its history in an
-  append-only companion `<file>.history.md` (POS.0310); an integer version is
+  pages and the index are what he reads (POS.1450). Every versioned
+  kind keeps its history in an append-only companion
+  `<file>.history.md` (POS.0310); an integer version is
   approved, and a recipe never is. A functional binary — a `.potx`
   template, a graphic — is a source (POS.1040), so a library's assets
   fall under resources without a kind of their own; a library carries
@@ -1648,7 +1650,8 @@ position that already stands elsewhere.
   reads as `rejected` wherever it survives, the immutable reviews and
   the decision records keep the word they were written with.
 - **POS.0450** An artefact is best challenged before the next layer is
-  first derived from it — the intent before the first assignment, a BRD before the solution design — while accepted challenges are
+  first derived from it — the intent before the first assignment, a
+  BRD before the solution design — while accepted challenges are
   still cheap to absorb. Whether it runs again later — after a draft,
   before approval — is left to the judgement of whoever is running the
   process; no rule prescribes it.
@@ -1896,7 +1899,8 @@ position that already stands elsewhere.
   and profiles of runs on another engine (`tmp/research/<run>/`), the
   tasks of a documentation run, a check's report before it is filed,
   a dry ledger, the manifest of a migration. The folder exists on
-  every clone; its contents never enter git. Nothing in it is a source of truth:
+  every clone; its contents never enter git. Nothing in it is a
+  source of truth:
   no check, no ledger and no history reads from it, and a run is
   kept for inspection and deleted by hand, never by a script.
   Decided 2026-10-24 (brief `research`).
@@ -1941,13 +1945,15 @@ position that already stands elsewhere.
   the pushed commit and the release there (POS.2060), and nothing after
   his word asks again, so that the records say truly that he decided
   what was fixed and the one reading a release needs is kept
-  (CHL.0700). What is autonomous and what stops is the release skill's. `/release` runs on `main` only and refuses elsewhere,
+  (CHL.0700). What is autonomous and what stops is the release
+  skill's. `/release` runs on `main` only and refuses elsewhere,
   naming the branch: its checks, with their walkthrough (POS.0570); the
   README and release notes from the settled sources (POS.0730, POS.1000,
   POS.0810); the release commit "release <intent version>" and the tag
   `v<intent version>`, at every release, a major alike (`v8.0`), so
   that every release can be found by its tag, the comparison with the
-  release before and the release on GitHub among what hangs on it. The release number is
+  release before and the release on GitHub among what hangs on it.
+  The release number is
   the intent's version (POS.0730). Any other tag on request, `/save
   --tag` or `/release --tag`, on a branch as well. The release's tag
   has a fixed name, so `/check` and the release notes can rely on it:
@@ -2039,7 +2045,8 @@ position that already stands elsewhere.
   replayed (THR.0820). The way of the derived files needs a registration
   on each machine, once for every repository of it, and the status
   report says when it is missing, because an unregistered clone silently
-  falls back to a conflict. The renders of a release, the documentation, the state
+  falls back to a conflict. The renders of a release, the
+  documentation, the state
   render and the published files are made only on main; two branches
   making the same one conflict on the server and are settled by making
   it again. The server merges with no attribute of the forge's: two
@@ -2504,7 +2511,8 @@ position that already stands elsewhere.
   commits or regenerates — `/save`, `/release`, `/pull`, `/spinoff`,
   `/setup`, `/new-project`, `/new-artefact`, `/new-reviewer`,
   `/import-project`, `/ingest`, `/render`, `/publish`, `/document`,
-  `/migrate` — starts on the principal's word and never on Claude's judgement: the principal
+  `/migrate` — starts on the principal's word and never on Claude's
+  judgement: the principal
   invokes it by slash, or asks in words and Claude invokes the skill
   itself, never its steps replayed by hand; the guard is conduct, Step
   by step (POS.1460), and the wall on git (POS.1200). The harness field
@@ -2566,7 +2574,8 @@ position that already stands elsewhere.
   POS.1870). Present shape 2026-11-10.
 - **POS.1190 The forge explains itself from its own definitions.** `/man
   [command|method|[--deep] question]`, alias `/manual`, is the forge's
-  manual — a reader, never a text of its own (POS.1070). Named after the Unix manual,
+  manual — a reader, never a text of its own (POS.1070). Named after
+  the Unix manual,
   `/help` being a built-in of Claude Code. A need said in free words,
   `/man <question>`, is answered with the way the forge has for it:
   read from the documentation and the definitions in the run, never
@@ -2752,8 +2761,10 @@ position that already stands elsewhere.
 
 ### Growth path
 - **POS.0700** The principal intends to keep extending the engine
-  downward: thoughts are forged as far as he needs them taken. The BRD layer exists (POS.1800); integration is
-  intended; a strategy layer is possible if it proves to make sense. Which layers are added, and in
+  downward: thoughts are forged as far as he needs them taken. The
+  BRD layer exists (POS.1800); integration is
+  intended; a strategy layer is possible if it proves to make sense.
+  Which layers are added, and in
   what order, is open — possibly all of these, possibly none yet.
   Nothing is approved for construction: the mechanics of a layer
   (commands, agents, reviewer calibration) are designed when that layer
@@ -3121,9 +3132,11 @@ position that already stands elsewhere.
   and so lands in the file git itself reads, wherever HOME puts it: the
   forge names no path to that file, and an identity stanza points to its
   file by a path relative to it, since a user may keep his profile
-  anywhere and the global file moves with HOME (THR.0720). On a machine whose home differs by
+  anywhere and the global file moves with HOME (THR.0720). On a
+  machine whose home differs by
   place, `/setup` runs once in each. That configuration is the one thing
-  `/setup` changes outside the engine, on the user's word. Named `/setup`, not `/init`: Claude Code's built-in
+  `/setup` changes outside the engine, on the user's word. Named
+  `/setup`, not `/init`: Claude Code's built-in
   `/init` generates a CLAUDE.md, and the collision would send a newcomer
   to exactly the wrong action at the most sensitive moment. Decided
   2026-09-01.

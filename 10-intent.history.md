@@ -1322,3 +1322,8 @@ word `<file> | changed | state: by hand`.
 - 2026-12-12 | 7.38 | PCHe | THR.1140 | created
 - 2026-12-12 | 7.38 | PCHe | FND.5650 | closed | resolved: the library is cloned alongside in the integrator's instance and the Dependencies path exists; verified by the light check of 2026-12-12
 - 2026-12-12 | 7.38 | PCHe | FND.5660 | closed | resolved: the library is cloned alongside in the integrator's instance and the Dependencies path exists; verified by the light check of 2026-12-12
+- 2026-12-12 | 7.39 | PCHe | 10-intent.md | changed | the prose lines past the hard wrap re-wrapped at about 72 columns, the wording unchanged (FND.5610, DEC.0580)
+- 2026-12-12 | 7.39 | PCHe | THR.0230 | changed | one prose line past the hard wrap re-wrapped, the wording unchanged (FND.5610)
+- 2026-12-12 | 7.39 | PCHe | FND.5610 | closed | resolved: the prose lines re-wrapped at about 72 columns, wording unchanged, in the intent 7.39, the design 0.103, the recipes readme 0.87 and cto-pitch 0.7, the four work specifications and THR.0230; the parking of DEC.0580 ended with the merge of pull request #2
+- 2026-12-12 | 7.39 | PCHe | FND.5640 | closed | resolved: FND.5610, which DEC.0580 parked without a condition in its Verdict, is closed, so no parked line is left to carry one
+- 2026-12-12 | 7.39 | PCHe | FND.5820 | closed | resolved: the state of each of the four work files restated by a state record after the re-wrap of its specification, on the principal's word of 2026-12-12 that a re-wrap with the wording unchanged leaves a made file as it was

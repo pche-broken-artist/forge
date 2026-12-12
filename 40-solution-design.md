@@ -1,5 +1,5 @@
 ---
-version: 0.102
+version: 0.103
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -75,7 +75,8 @@ settled by walkthrough and written in one round. A render: `/render`
 generates the Markdown in an isolated subagent from a recipe and its
 inputs and writes the provenance; `/publish` makes the designed file
 from the render as it lies on disk. Persistence: `/save` runs the
-check `light`, unless `--quick`, and commits and pushes through `forge-save`; `/release`
+check `light`, unless `--quick`, and commits and pushes through
+`forge-save`; `/release`
 runs its checks, settles them, regenerates the README and the release
 notes and then saves with the release message and the tag of its
 version; the engine's release ends with its release on GitHub
@@ -84,7 +85,8 @@ version; the engine's release ends with its release on GitHub
 Deliberately not designed here: the wording and the steps of each
 command, definition, contract, template and script, which are that
 file's; how an artefact is found, which is its definition's; anything
-beyond the files the forge makes. No part answers POS.0600, POS.0780, POS.0980, POS.1380 and POS.1780: they state a name, a direction, a
+beyond the files the forge makes. No part answers POS.0600, POS.0780,
+POS.0980, POS.1380 and POS.1780: they state a name, a direction, a
 boundary kept by hand or an order of work.
 
 ## Parts
@@ -336,7 +338,8 @@ boundary kept by hand or an order of work.
   `docs/articles/behind-the-forge.md`.
 - **SOL.0150 The first run.** `/setup` fills `CLAUDE.local.md` from its
   template and creates `.claude/settings.local.json` with the session
-  model, and offers the forge's status line once (SOL.1030). It closes with the git identity: it asks for the hosts the user
+  model, and offers the forge's status line once (SOL.1030). It closes
+  with the git identity: it asks for the hosts the user
   pushes to and a name and an e-mail for each, and offers to write them
   through `scripts/forge-config.py`: per host `--identity`, the two
   `includeIf` stanzas written by `git config --global` into the file git
@@ -351,7 +354,8 @@ boundary kept by hand or an order of work.
   hand. The user's global git configuration is the one thing `/setup`
   changes outside the engine, and only through the script. It also
   registers the merge driver `ours` and the git settings it needs through the
-  same script (SOL.0740), and writes `author: <handle>` into `CLAUDE.local.md`, the
+  same script (SOL.0740), and writes `author: <handle>` into
+  `CLAUDE.local.md`, the
   author of every record he decides (templates/history.md). On an
   instance made before the `Author` line existed `/setup` offers the
   lines the template has and the file lacks, written on the user's word,
@@ -808,7 +812,8 @@ boundary kept by hand or an order of work.
   record carrying the version without raising it. Realises: POS.1610,
   POS.1630. Choice: records in the existing histories and a field in the
   decisions against new kinds of record or a file per item: fewer
-  conventions, the same information. Built 2026-10-19 in the first release (the cutover plan, R1.05, R1.17).
+  conventions, the same information. Built 2026-10-19 in the first
+  release (the cutover plan, R1.05, R1.17).
   Where: `templates/history.md`, `templates/index.md`,
   `templates/decisions.md`, `.claude/skills/forge/states/intent.md`,
   `.claude/skills/walkthrough/SKILL.md`,
@@ -826,7 +831,8 @@ boundary kept by hand or an order of work.
   and the documentation run takes the previous map from git through
   `forge_repos` (`git show`). CLAUDE.md, Versioning & status, names the
   fields that stay. Realises: POS.1570. Choice: no real alternative once
-  the fields are the certain conflict. Built 2026-10-19 in the first release (the cutover plan, R1.04, R1.11).
+  the fields are the certain conflict. Built 2026-10-19 in the first
+  release (the cutover plan, R1.04, R1.11).
   Where: `CLAUDE.md` (Versioning & status), `templates/intent.md`,
   `templates/brief.md`, `templates/assignment.md`,
   `templates/solution-design.md`, `templates/recipe.md` and the genre
@@ -894,7 +900,8 @@ boundary kept by hand or an order of work.
   calls in a large round; a long field read from a file against
   `--was "$(cat ...)"`, a command inside a command, which the harness
   puts to the principal at every record whatever the allow rules say,
-  the judgement Claude's, agreed by the principal. Where: `scripts/forge-record.py`,
+  the judgement Claude's, agreed by the principal. Where:
+  `scripts/forge-record.py`,
   `scripts/forge_docs.py`, `tests/test_forge_record.py`, `CLAUDE.md`
   (Versioning & status).
 - **SOL.0960 The skill of threads.** `/thread [text | THR.NNNN]
@@ -962,7 +969,8 @@ boundary kept by hand or an order of work.
   two or three
   (`docs_map.py`, `forge-ledger.py`, `forge-check.py`, `forge_check.py`,
   `forge_docs.py`, `forge-history.py`). Built 2026-11-02 from the brief
-  `user-stories` before the positions (POS.1780). Realises: POS.1990, POS.2000, POS.2010, POS.2020, POS.0220,
+  `user-stories` before the positions (POS.1780). Realises: POS.1990,
+  POS.2000, POS.2010, POS.2020, POS.0220,
   POS.0230. Choice: a check and no persona of its own against a persona,
   since what a persona would hunt in stories the business-analyst
   persona hunts in the BRD above them; the cost is that the substance of
@@ -996,7 +1004,8 @@ boundary kept by hand or an order of work.
   architect persona challenges the choices a SAD only cites, and on the
   first SAD on real work nothing tried its inventory, its categories or
   the principles it answers to (POS.2190); no lens of its own, the
-  essence lens hunting its drift; the check `check-sad`, decided on the first SAD on real
+  essence lens hunting its drift; the check `check-sad`, decided on the
+  first SAD on real
   work, where every mechanical slip of the draft was found by hand and
   the light check saw none (THR.1070). The impact as
   a genre against a recipe each project composes, so that the first view
@@ -1168,7 +1177,8 @@ boundary kept by hand or an order of work.
   synthesis. Realises: POS.1890, POS.1870. Choice: resolving the URL
   against a count of agreeing sources (REJ.0460), the one mitigation
   with a measured effect; shared URLs and sentences as the measure of
-  independence against trusting the place of the run; a 403 never a failure, since a site that blocks
+  independence against trusting the place of the run; a 403 never a
+  failure, since a site that blocks
   bots is the normal case. Built 2026-10-24. Where:
   `scripts/forge-cite.py`.
 
@@ -1237,7 +1247,8 @@ boundary kept by hand or an order of work.
   at every render, as a Markdown render is written anew; `/publish` has
   no part, there is no designed step. The width of the picture stands
   in the recipe's Format; the height follows the content. Further
-  formats may be added beside these two. Realises: POS.0590. Choice: the renderer draws,
+  formats may be added beside these two. Realises: POS.0590. Choice:
+  the renderer draws,
   against a description format of the engine's own drawn by a script
   and against SVG converted through resvg-py, each a format or a
   library more. Where: `.claude/skills/render/SKILL.md`,
@@ -1275,7 +1286,8 @@ boundary kept by hand or an order of work.
   of a library project); without it pandoc's built-in styles apply,
   no default reference and no bare-name lookup. The page is A4 by
   default. Mermaid diagrams land in the document as blocks of code;
-  a picture is a recipe's `png` (SOL.0940). `--engine claude`, the engine of `/publish`, makes the
+  a picture is a recipe's `png` (SOL.0940). `--engine claude`, the
+  engine of `/publish`, makes the
   designed document through headless Claude Code and the official
   docx skill, the reference document as the template it starts from,
   the recipe named by path (`--recipe`), the model chosen by `--model`,
@@ -1562,7 +1574,8 @@ boundary kept by hand or an order of work.
   downloads, so a tag set on GitHub on a commit the clone has already,
   a release made up late, never arrived. A tag the clone has is never
   moved; a fetch that fails is said in a line and the pull stands.
-  Built 2026-12-06 (THR.1010). Not built (THR.0900): the function checks its fetch
+  Built 2026-12-06 (THR.1010). Not built (THR.0900): the function
+  checks its fetch
   and says a state only of an origin it reached. Where git could not
   reach the origin it returns `unreachable` with the first line of git's
   error; where the origin was reached and has no such branch,
@@ -1583,7 +1596,8 @@ boundary kept by hand or an order of work.
   against the following of a tag with its commits, which misses the
   tag of a commit already there, and without `--force`, which would
   move a tag of the clone, the way the judgement Claude's, the fetch
-  of the tags the principal's word of 2026-12-06; of what is not built, `forge-status`
+  of the tags the principal's word of 2026-12-06; of what is not built,
+  `forge-status`
   ending green on `unreachable`, a state reported being no failure of
   the report, against the non-zero exit the issue proposed, and the two
   states told apart by asking the origin against reading the text of
@@ -1598,7 +1612,8 @@ boundary kept by hand or an order of work.
   and web access is approved per domain on first use. The line between
   reading git and writing it is a `PreToolUse` hook of the forge's own,
   `scripts/hook-git.py`, registered in the same file on the Bash and
-  the PowerShell tool and started in exec form like the per-prompt hook (SOL.0030): it
+  the PowerShell tool and started in exec form like the per-prompt hook
+  (SOL.0030): it
   splits the command at the shell's separators, cuts out heredoc bodies
   as text, finds every call of git past its global options and answers
   allow for a reading verb with reading flags, ask for the commands that
@@ -1629,7 +1644,8 @@ boundary kept by hand or an order of work.
   names the next try; the deny rule `PowerShell(git *)` it replaced
   named none (2026-12-06, THR.1010). Whoever wants the PowerShell tool
   gone denies it in his own `.claude/settings.local.json`
-  (`.claude/reference/development.md`, GitHub). In the same file `attribution.commit` is empty
+  (`.claude/reference/development.md`, GitHub). In the same file
+  `attribution.commit` is empty
   and `attribution.sessionUrl` is false, so Claude Code adds and
   proposes no `Co-Authored-By` or `Claude-Session` trailer. Realises:
   POS.0550, POS.1200, POS.1090, POS.1930. Choice: the permission system
@@ -1720,7 +1736,8 @@ boundary kept by hand or an order of work.
   word (SOL.1010, POS.2070). The order
   inside every release, by hand or with `--auto`, is the tests of the
   engine, checks, documentation, README and release notes, state render,
-  save, and for the engine the release on GitHub: the README reads the documentation's index, so the documentation
+  save, and for the engine the release on GitHub: the README reads the
+  documentation's index, so the documentation
   comes first. It never
   regenerates the documentation: it reports the age of the index against
   the intent's version and offers `/document` (POS.1450), the detail the
@@ -1734,7 +1751,8 @@ boundary kept by hand or an order of work.
   check cannot build the ledger, and says so, since the save is what
   does not lose work; a rebase that conflicts is left standing by
   `forge-save` for the step of a conflict, and a standing rebase or
-  merge is refused before anything is staged (SOL.0840); `/release` refuses a repository that is behind or
+  merge is refused before anything is staged (SOL.0840); `/release`
+  refuses a repository that is behind or
   diverged, as do `/document` (SOL.0460) and `/publish` (SOL.0420),
   since `merge=ours` turns round in the rebase of the save (POS.1710).
   The renders come after the check and its walkthrough, not before: a
@@ -1945,7 +1963,8 @@ boundary kept by hand or an order of work.
   a reset and a forced push or a revert, on a protected main a
   maintainer's, and always the engine and every project together, since
   the engine refuses the old shape once released (CHL.0420). Realises:
-  POS.1740, POS.0940, POS.0820. Choice: one script and one command against the hand
+  POS.1740, POS.0940, POS.0820. Choice: one script and one command
+  against the hand
   migration of POS.0940, since every clone must come out the same; marks
   against an engine version in the project, which POS.0940 refuses.
   Built 2026-10-19 in the first release (the cutover plan, R1.13, R1.19,
@@ -2013,7 +2032,8 @@ boundary kept by hand or an order of work.
   opened to Claude whole, which would leave the commit message, the
   rebase before the push and the check before a save to text; no driver
   and no `merge=union` for the record files (REJ.0340, REJ.0280). Built
-  2026-10-23 (the cutover plan, R6.01 to R6.03). Where: `scripts/forge-save.py`,
+  2026-10-23 (the cutover plan, R6.01 to R6.03). Where:
+  `scripts/forge-save.py`,
   `scripts/forge_repos.py`, `scripts/forge-status.py`,
   `scripts/hook-git.py`, `.claude/skills/walkthrough/SKILL.md`,
   `.claude/skills/save/SKILL.md`.

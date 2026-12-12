@@ -1,5 +1,5 @@
 ---
-version: 0.1
+version: 0.2
 status: draft
 project: forge
 file: work/ways-scoring.md
@@ -16,8 +16,10 @@ develops. The file shows, for the day of the scoring, each way with
 its score on every measure and its sum.
 
 ## Inputs
-- 00-brief-engine-split.md: the section The ways the base could reach a layer (what each way is)
-- research/2026-11-14-anvil-carrying-layers/00-plan.md with its notes (the facts the first scoring rests on)
+- 00-brief-engine-split.md: the section The ways the base could reach
+  a layer (what each way is)
+- research/2026-11-14-anvil-carrying-layers/00-plan.md with its notes
+  (the facts the first scoring rests on)
 - sources/engine-split/ (the measurements made as the work goes on)
 
 ## Method
@@ -81,10 +83,19 @@ by it.
   loading and a marketplace.
 
 ## Assumptions
-- **ASM.0100** The way "one repository, the rules of a kind loaded only in its projects" is scored 4 on Function, not 5, because it rests on loading documented by the vendor and not yet tried here; whether rules loaded so reach the reviewers is unproven.
+- **ASM.0100** The way "one repository, the rules of a kind loaded
+  only in its projects" is scored 4 on Function, not 5, because it
+  rests on loading documented by the vendor and not yet tried here;
+  whether rules loaded so reach the reviewers is unproven.
 
 ## Open
-- **TBC.0200** (owner: PCHe) Four trials in the tool can move scores: whether an agent of one package preloads the contract skill of another and by which name; whether a plugin directory in the repository serves the base's scripts to project skills on Windows; whether a user's untracked file in the clone stops the pull; whether rules of a kind loaded on demand reach session and reviewers. Closed by: each trial run and its result recorded here.
+- **TBC.0200** (owner: PCHe) Four trials in the tool can move scores:
+  whether an agent of one package preloads the contract skill of
+  another and by which name; whether a plugin directory in the
+  repository serves the base's scripts to project skills on Windows;
+  whether a user's untracked file in the clone stops the pull; whether
+  rules of a kind loaded on demand reach session and reviewers.
+  Closed by: each trial run and its result recorded here.
 
 ## Making
 Claude makes `work/ways-scoring.md` in English from the Method and

@@ -42,3 +42,5 @@ word `<file> | changed | state: by hand`.
 - 2026-11-14 | 0.1 | PCHe | work/ways-scoring.spec.md | created
 - 2026-11-14 | 0.1 | PCHe | ASM.0100, TBC.0200 | created
 - 2026-11-14 | 0.1 | PCHe | work/ways-scoring.md | changed | state: current; made 2026-11-14 from 00-brief-engine-split.md v0.3, research/2026-11-14-anvil-carrying-layers/00-plan.md, sources/engine-split/ (the baseline of 2026-11-14)
+- 2026-12-12 | 0.2 | PCHe | Inputs, Assumptions, Open | changed | the entries written on one line each re-wrapped at about 72 columns, the wording unchanged and the file as it lies (FND.5610, DEC.0580)
+- 2026-12-12 | 0.2 | PCHe | work/ways-scoring.md | changed | state: current; made 2026-11-14 from 00-brief-engine-split.md v0.3, research/2026-11-14-anvil-carrying-layers/00-plan.md, sources/engine-split/ (the baseline of 2026-11-14)
