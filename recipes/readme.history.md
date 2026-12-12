@@ -94,3 +94,5 @@ word `<file> | changed | state: by hand`.
 - 2026-12-12 | 0.86 | PCHe | the file | changed | a version given twice at the merge of pull request #2: 0.85 of PFL (the SAD in the pinned diagram) and 0.85 of PCHe (the hooks named without a count), both kept, joined as 0.86
 - 2026-12-12 | 0.86 | PCHe | FND.5790 | closed | resolved: the SAD in the pinned diagram (recipe 0.81); restated after the merge of pull request #2 with the number it has now (POS.0220)
 - 2026-12-12 | 0.87 | PCHe | Instructions | changed | two prose lines past the hard wrap re-wrapped at about 72 columns, the wording unchanged (FND.5610, DEC.0580)
+- 2026-12-12 | 0.88 | PCHe | Instructions, Template | changed | the checks named beside the challenger personas and the critic lenses in the ontological sentence, in both places (FND.5770) | Was: isolated agents — challenger personas and critic lenses —
+- 2026-12-12 | 0.88 | PCHe | FND.5770 | closed | resolved: the ontological sentence names the checks in the Instructions and in the Template (recipe 0.88); the README says so from its next render

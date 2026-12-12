@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.87
+version: 0.88
 output: /README.md
 ---
 
@@ -106,8 +106,8 @@ shape only. -->
   whenever the thinking moves, never written by hand twice. The
   closing paragraph carries the ontological sentence saying what the
   forge technically is — a git repository: slash commands and
-  isolated agents — challenger personas and critic lenses — for
-  Claude Code, templates, and the conventions binding them — and
+  isolated agents — challenger personas, critic lenses and checks —
+  for Claude Code, templates, and the conventions binding them — and
   states where the chain currently ends as a fact, never as the
   goal. The masthead presents the forge as a place where thoughts
   are forged (POS.0620). No conventions in the masthead.
@@ -436,9 +436,9 @@ extension of a thinking human, the principal; what it does; the
 principle as bridge — then the three bold-led bullets (It thinks
 with you / It keeps the work consistent / It carries the tedious
 work); closing paragraph with the ontological sentence (a git
-repository: slash commands, isolated agents — challenger personas
-and critic lenses — templates, conventions), where the chain ends
-today as fact — no mention of who the current principal is>
+repository: slash commands, isolated agents — challenger personas,
+critic lenses and checks — templates, conventions), where the chain
+ends today as fact — no mention of who the current principal is>
 
 <the fixed "Short on time?" paragraph with the two links to the CTO
 and the CEO note, exactly as the instruction gives it>
