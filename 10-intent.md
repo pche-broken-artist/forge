@@ -1,5 +1,5 @@
 ---
-version: 7.36
+version: 7.37
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2570,8 +2570,13 @@ position that already stands elsewhere.
   a week of one's own rounds costs renumbered items, re-dated versions
   and a conflict at the merge (THR.0790). Present shape 2026-11-26.
 - **POS.2060 What a visitor wrote on GitHub is taken up, and a release
-  of the engine is posted, through one door.** `/github <number>` reads one issue or discussion of a
-  repository's origin with its comments and says what it asks. On the
+  of the engine is posted, through one door.** `/github <number>`
+  reads one issue, discussion or pull request of a repository's
+  origin with its comments and says what it asks; of a pull request
+  it also brings the change here, the commits of its head under a ref
+  that is no branch, so that the change is read with git, and says
+  how it stands against the base as it stands here and which pull
+  request of another repository its text names. On the
   principal's word it is registered as a source in the growing bundle
   of the project the repository belongs to, the engine's in the
   forge's own project (POS.0180), a thread is opened from it
@@ -2582,8 +2587,10 @@ position that already stands elsewhere.
   GitHub the forge reads and posts that one comment and, below, the
   release of the engine, and nothing else:
   it edits, closes and deletes nothing, closing an issue stays the
-  principal's own act there, and a pull request is merged with git
-  (POS.1490). It reaches no repository but one cloned here. The same
+  principal's own act there, and it merges nothing: a pull request is
+  read and answered through this door and merged with git by the
+  integrator (POS.1490). It reaches no repository but one cloned
+  here. The same
   door makes the release of the engine on GitHub, the one other thing
   it posts: at every release of the engine (POS.1100), after the push
   and its run on GitHub, a release on the release's tag, its body a
@@ -2596,12 +2603,14 @@ position that already stands elsewhere.
   Whatever calls GitHub alone, as against git, which serves any remote,
   is a matter of the forge's development, not of the framework. Why: an
   issue was read, registered and answered by hand each time, the way
-  composed anew, which POS.1070 forbids; a release left no trace on
+  composed anew, which POS.1070 forbids; a pull request was read
+  twice by commands composed anew while the map offered this door for
+  it; a release left no trace on
   GitHub but its commit, and the releases made there by hand were made
   seldom and went up broken into short lines; and an act that leaves
   the forge is safe to run without the principal watching each command
   only through a door that can do nothing else. Present shape
-  2026-12-06 (THR.1010).
+  2026-12-12 (THR.1110).
 - **POS.2070 What GitHub runs on a commit is read, never assumed.** A
   push starts runs the forge does not see end: the tests in CI
   (POS.1960), a deployment, whatever a repository has set up. The forge

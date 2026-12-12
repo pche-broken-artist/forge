@@ -1,5 +1,5 @@
 ---
-version: 0.100
+version: 0.101
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -503,15 +503,16 @@ boundary kept by hand or an order of work.
   differently every time; the cost is one more script. Decided
   2026-10-11. Where: `.claude/skills/history/SKILL.md`,
   `scripts/forge-history.py`, `scripts/docs_map.py`.
-- **SOL.1000 An issue or a discussion taken up, and the release of the
-  engine posted.** `/github [number]
+- **SOL.1000 An issue, a discussion or a pull request taken up, and
+  the release of the engine posted.** `/github [number]
   [slug]`, `.claude/skills/github/SKILL.md`: bare, what waits on
   GitHub as SOL.0910 prints it; with a number, the item read and, each
   on the principal's word, registered as a source through `/ingest`, a
   thread opened through `/thread`, a reply posted. Reading and posting
   are `scripts/forge-github.py`, on the origin of the engine or, with
   `--project`, of a project; it takes no address. `read <number>`
-  asks for a discussion first and then for an issue and prints the
+  asks for a discussion first, then for an issue, then for a pull
+  request, and prints the
   item in the shape of a file of the bundle `sources/github-issues/`:
   a heading with the kind, the number and the title; Source, Author,
   Opened, a discussion's Category, the State at download with the
@@ -520,13 +521,33 @@ boundary kept by hand or an order of work.
   <login>, <day> <time> UTC`, a reply to it under `### Reply by`;
   `-o` writes a new file and refuses one that exists. The comments
   are read page by page; a comment with more replies than one request
-  returns is refused, never a cut file. `reply <number> -F <file>`
+  returns is refused, never a cut file. A pull request is printed in
+  the same shape with what it changes: under Opened its Branch, Head
+  and Changes and what GitHub says of merging it and of its checks;
+  after the text `## Commits` and `## Files`, the first hundred of
+  each with a line for the rest; the reviews among the comments in
+  the order written, `## Review by <login>, <day> <time> UTC:
+  <state>`, what a review says at a line under `### On
+  <path>:<line>`; more reviews, or comments of one review, than one
+  request returns are refused. The change itself is git's to read:
+  `read` fetches the head from the origin into
+  `refs/pull/<number>/head`, no branch and nothing checked out, and
+  prints below the item, never into the file of `-o`, the ref and
+  its commit, the commits it has of its own and those of the base it
+  lacks, whether a merge into the base as it stands here would be
+  clean or which files would conflict, tried in memory by `git
+  merge-tree`, the two commands of git that read it, and each pull
+  request or issue of another repository the text names, with the
+  command that reads it where that repository is cloned here. A head
+  that could not be fetched or a git too old for the trial is said
+  in a line and the item printed all the same. `reply <number> -F
+  <file>`
   posts the text of the file as one comment under gh's login and
   prints its address; `--dry-run` prints the target, the login and
   the text and posts nothing; an answer without the address of a
   comment is said as not posted. It refuses an origin that is not on
-  GitHub before gh is looked for, a number that is neither kind, a
-  pull request among them, and whatever gh could not do, in gh's
+  GitHub before gh is looked for, a number that is none of the
+  three, and whatever gh could not do, in gh's
   words. `forge_repos.github_origin` is the one reading of a GitHub
   address and `forge_repos.gh_graphql` the one request through gh,
   handed over as JSON on standard input; SOL.0910 uses both. Tested
@@ -551,7 +572,10 @@ boundary kept by hand or an order of work.
   alone serves GitHub and is the forge's development, what calls `git`
   serves any remote and is the framework's
   (`.claude/reference/development.md`, GitHub). Built 2026-12-06
-  (THR.1010), tested with GitHub stood in for. Realises: POS.2060,
+  (THR.1010), tested with GitHub stood in for. The reading of a pull
+  request built 2026-12-12 (THR.1110), tested with GitHub stood in
+  for and the fetch and the trial merge on the fixture's repository,
+  and run on the two pull requests that waited. Realises: POS.2060,
   POS.1070, POS.1460, POS.1100. Choice: a
   script of three operations against raw `gh` composed anew each time,
   and against a permission rule for `gh`, which cannot tell a reading
@@ -564,7 +588,13 @@ boundary kept by hand or an order of work.
   being remembered; both the principal's word of 2026-12-06. A summary
   written by Claude above the notes against the notes alone, which say
   in no sentence what a user has to do, the judgement Claude's, agreed
-  by the principal. Where: `.claude/skills/github/SKILL.md`,
+  by the principal. The head of a pull request fetched into a ref
+  against its diff printed through `gh`: git then reads the change
+  without a limit of length and can try the merge, the price that
+  `read` writes into git, the commits and one ref that is no branch;
+  the trial against the base as it stands here against the origin's,
+  since the integrator merges on his own clone. Where:
+  `.claude/skills/github/SKILL.md`,
   `scripts/forge-github.py`, `scripts/forge_repos.py`,
   `tests/test_forge_github.py`, `.claude/reference/commands.md`,
   `.claude/reference/development.md`,

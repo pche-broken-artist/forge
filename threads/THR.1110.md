@@ -4,7 +4,7 @@ concerns: intent, solution-design
 origin: the principal
 owner: PCHe
 priority: medium
-status: open
+status: closed
 ---
 
 `/github` reads a pull request as well. Today it does not:
@@ -30,5 +30,21 @@ merge request's branch reaches the integrator's clone; how the
 merge is started there stays that finding's. Closed when a pull
 request is read through `/github` and the map's offer holds.
 Opened 2026-12-06.
+
+2026-12-12: closed. `/github <number>` reads a pull request:
+`scripts/forge-github.py read` finds it after a discussion and an
+issue, prints it with its commits, files, reviews and comments,
+fetches its head into `refs/pull/<number>/head`, says how it stands
+against the base here with a merge tried in memory, and names the
+pull request of another repository its text names; `reply` posts to
+it as to an issue; the merge stays git's and the integrator's. Both
+pull requests of 2026-12-06 were read through it. What was decided
+stands in POS.2060 (intent 7.37) and SOL.1000 (design 0.101), the
+skill `/github` and the header of the script. Of the parked FND.3580
+(DEC.0390) the first half, how a merge request's branch reaches the
+integrator's clone, is answered for GitHub by that fetch; how the
+merge is started there stays that finding's. How a pull request is
+judged, whether to take it and what to finish first, has no
+procedure and was no part of this thread.
 
 <!-- Shape: templates/thread.md -->
