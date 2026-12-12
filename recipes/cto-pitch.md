@@ -2,7 +2,7 @@
 project: forge
 purpose: A short public pitch of Forge of Thought to a CTO or head of engineering
 audience: technical leadership arriving at the repository - a CTO, a head of engineering or architecture, a peer of the author who does not know him
-version: 0.7
+version: 0.8
 ---
 
 # Recipe — CTO pitch (public)
@@ -10,6 +10,8 @@ version: 0.7
 ## Inputs
 - projects/forge/10-intent.md
 - CLAUDE.md
+- .claude/skills/forge/states/   # the definitions of the artefacts:
+                                 # how far the chain runs today
 
 ## Instructions
 - The render is a short document the reader reads alone: about one
@@ -59,11 +61,11 @@ version: 0.7
   (block 4) ten to twenty, and the end game is about fifty people
   who will use it daily as their main tool - stated as what is to
   come, never as a state. No other numbers.
-- Nothing hidden. Block 4 states the status in three steps, as
-  facts of the author: today the chain runs from the brief and the
-  intent to an assignment and a solution design; a BRD layer is next
-  and not built yet; a modified variant of the forge for test
-  analysts and UX/UI is at the plan stage. No dates and no "within
+- Nothing hidden. Block 4 states the status in two steps: what the
+  chain carries today, read from the listing of the definitions of
+  the artefacts, each named by what it is and never by a file name;
+  then, as a fact of the author, a modified variant of the forge for
+  test analysts and UX/UI at the plan stage. No dates and no "within
   days": a public document ages. Then
   one short bullet: user extensions - one's own reviewer, say a
   challenger, kept and developed in one's personal repository (the
@@ -73,7 +75,8 @@ version: 0.7
   document; sharing across projects through libraries works. Long
   work ahead, said plainly.
 - Block 5, the ask: tell me whether this could be useful to you,
-  and if not, why. Then the link to the public repository and an
+  and if not, why. Then the link to the public repository, exactly
+  https://github.com/pche-broken-artist/forge-of-thought, and an
   invitation to read its README, where the forge is described more
   broadly and a first run is a matter of minutes - one or two
   sentences, never a how-to.
@@ -125,6 +128,7 @@ version: 0.7
     inputs:
       - projects/forge/10-intent.md v<version>
       - CLAUDE.md
+      - .claude/skills/forge/states/
     ---
 
     # Forge of Thought
@@ -149,9 +153,8 @@ version: 0.7
     handful, ten to twenty, about fifty>
 
     ## Where it honestly stands
-    - <done today>
-    - <next, not built yet>
-    - <planned>
+    - <how far the chain runs today>
+    - <planned: the variant for test analysts and UX/UI>
     - <user extensions: to finish before a wider rollout>
     - <the limitation>
 

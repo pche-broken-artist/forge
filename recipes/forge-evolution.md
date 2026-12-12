@@ -2,7 +2,7 @@
 project: forge
 purpose: the picture of the forge's parts in four steps
 audience: anyone the principal explains the plan of the forge to
-version: 0.7
+version: 0.8
 output: /docs/articles/forge-evolution.png
 ---
 
@@ -15,8 +15,7 @@ output: /docs/articles/forge-evolution.png
 One picture with its legend, nothing else: no introduction, no
 commentary. The names and the four steps are the thread's; where the
 thread and these Instructions differ, the picture follows these
-Instructions and the render says where they differ, under the link,
-instead of choosing.
+Instructions.
 
 The picture, white ground, one sans-serif font, drawn at twice its
 size and scaled down so that the edges are smooth:
@@ -63,9 +62,10 @@ size and scaled down so that the edges are smooth:
 
 ## Format
 - Format: png
-- Width: 3840 px; the height follows the content.
-- Made by `/render` as its step 3 has it (SOL.0940); no plain file
-  through a script, no published file.
+- Plain file, made by `/render`
+  (`.claude/skills/render/SKILL.md`, steps 3 and 7): reference none;
+  the width 3840 px, the height following the content.
+- Published file, made by `/publish` through a model: none.
 
 ## Template
 # From a monolith to a family of forges

@@ -2,7 +2,7 @@
 project: forge
 purpose: the infographic of the Forge of Thought, printed on A3
 audience: people who do not know the Forge of Thought or know it by name only; a first look from a distance, then a reading up close
-version: 0.6
+version: 0.7
 output: /docs/articles/forge-infographic.png
 ---
 
@@ -32,8 +32,7 @@ block that is then higher than its field is drawn smaller, the whole
 card by the same step, until it fits; nothing is cut, nothing
 overlaps and nothing is drawn outside its card. A line said to stand
 on one line is made smaller rather than wrapped. Every size below is
-the size to start from. The render says under the link which cards
-were made smaller and by how much.
+the size to start from.
 
 ### The page
 4961 × 3508 px, A3 in landscape at 300 dpi, drawn at that size. The
@@ -84,8 +83,8 @@ The ground is the night, with a soft glow of the accent rising from
 the lower left corner and a fainter one at the upper right; no other
 ornament. A glow fades into the night smoothly over its whole reach
 and to nothing: it ends nowhere in an edge, a seam or a visible
-step, across the band or along its height. The left part runs from x 106 to x 2900, the numbers stand
-from x 3010 to x 4855.
+step, across the band or along its height. The left part runs from
+x 106 to x 2900, the numbers stand from x 3010 to x 4855.
 - At y 71 a square of 38 px in the accent turned by 45°, then on one
   line "FORGE OF THOUGHT" in white, the sans bold, 36 px,
   letter-spaced 12 px, and after it in the dim, regular,
@@ -407,9 +406,10 @@ page, no word that is not written above.
 
 ## Format
 - Format: png
-- Width: 4961 px; the height 3508 px, A3 in landscape at 300 dpi.
-- Made by `/render` as its step 3 has it (SOL.0940); no plain file
-  through a script, no published file.
+- Plain file, made by `/render`
+  (`.claude/skills/render/SKILL.md`, steps 3 and 7): reference none;
+  the width 4961 px, the height 3508 px, A3 in landscape at 300 dpi.
+- Published file, made by `/publish` through a model: none.
 
 ## Template
 # Forge of Thought — the infographic

@@ -1009,3 +1009,14 @@ verdict on the whole ID, the rest a `changed` record of the history
   The principal's word of 2026-12-12.
 - **Verdict:** FND.5810 parked until THR.1140 is settled
 - **Date:** 2026-12-12
+
+## DEC.0630 — The infographic recipe keeps Inputs none
+- **Decision:** The recipe forge-infographic declares no input by path:
+  everything it draws stands in its Instructions and is corrected there
+  by hand when the engine moves.
+- **Reason:** The recipe reads no file by design; an input the renderer
+  does not read would make the render's provenance claim a source it was
+  not made from, and would invite the renderer to correct the facts
+  outside the Instructions.
+- **Verdict:** FND.6130 rejected
+- **Date:** 2026-12-12

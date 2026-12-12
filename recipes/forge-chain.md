@@ -2,7 +2,7 @@
 project: forge
 purpose: the picture of the document chain in the shape of the forge's logo
 audience: a reader of the README on GitHub who meets the chain for the first time
-version: 0.3
+version: 0.4
 output: /docs/articles/forge-chain.png
 ---
 
@@ -122,10 +122,11 @@ word that is not written above or read from the inputs.
 
 ## Format
 - Format: png
-- Width: 1760 px; the height 740 px. Shown on a web page at half that
-  size.
-- Made by `/render` as its step 3 has it (SOL.0940); no plain file
-  through a script, no published file.
+- Plain file, made by `/render`
+  (`.claude/skills/render/SKILL.md`, steps 3 and 7): reference none;
+  the width 1760 px, the height 740 px, shown on a web page at half
+  that size.
+- Published file, made by `/publish` through a model: none.
 
 ## Template
 # Forge of Thought — the document chain

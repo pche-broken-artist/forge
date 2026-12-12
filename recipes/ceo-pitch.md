@@ -2,7 +2,7 @@
 project: forge
 purpose: A short public pitch of Forge of Thought to a CEO - what it can mean for a company, not how it works
 audience: a CEO or another C-level executive whose experience of AI is chatting with it, arriving at the repository or handed the document by their technology lead
-version: 0.6
+version: 0.7
 ---
 
 # Recipe — CEO pitch (public)
@@ -10,6 +10,8 @@ version: 0.6
 ## Inputs
 - projects/forge/10-intent.md
 - CLAUDE.md
+- .claude/skills/forge/states/   # the definitions of the artefacts:
+                                 # how far the chain runs today
 
 ## Instructions
 - The render is a short document the reader reads alone: about one
@@ -79,17 +81,17 @@ version: 0.6
 - Nothing hidden. Block 4, in a CEO's terms: it is not a product and
   there is nothing to buy - it is a published way of working that
   runs on an AI coding assistant a company already licenses or can
-  license; today it carries an idea from what is wanted, through the
-  assignment handed to a team, to the design of the solution, and a
-  requirements layer between them is still to come; one person works
-  one document
-  at a time; it is young, the work of one author, and there is long
-  work ahead. Four or five short bullets, said plainly.
+  license; how far it carries an idea today, read from the listing of
+  the definitions of the artefacts and said in business words, never
+  by a file name or a forge term; one person works one document at a
+  time; it is young, the work of one author, and there is long work
+  ahead. Four or five short bullets, said plainly.
 - Block 5, the suggestion: if this speaks to you, hand it to your
   technology lead - the public repository carries a note written for
   them and a README that describes the forge more broadly; and tell
   me whether this could be useful to you, and if not, why. The link
-  to the repository is given once. One short paragraph, never a
+  to the repository is given once, exactly
+  https://github.com/pche-broken-artist/forge-of-thought. One short paragraph, never a
   how-to.
 - Block 6, headed "About me", as facts of the author, who appears
   under his full identity (his own public profile, in his words,
@@ -143,6 +145,7 @@ version: 0.6
     inputs:
       - projects/forge/10-intent.md v<version>
       - CLAUDE.md
+      - .claude/skills/forge/states/
     ---
 
     # Forge of Thought
@@ -169,7 +172,7 @@ version: 0.6
 
     ## Where it honestly stands
     - <not a product, nothing to buy>
-    - <how far it carries an idea today, and what is still to come>
+    - <how far it carries an idea today>
     - <one person, one document>
     - <young, one author, long work ahead>
 

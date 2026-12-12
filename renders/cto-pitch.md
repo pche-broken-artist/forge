@@ -1,11 +1,12 @@
 ---
 project: forge
 render: cto-pitch
-generated: 2026-10-04
-recipe: recipes/cto-pitch.md v0.6
+generated: 2026-12-12
+recipe: recipes/cto-pitch.md v0.8
 inputs:
-  - projects/forge/10-intent.md v4.58
+  - projects/forge/10-intent.md v7.41
   - CLAUDE.md
+  - .claude/skills/forge/states/
 ---
 
 # Forge of Thought
@@ -13,35 +14,33 @@ inputs:
 
 ## What it is
 Forge of Thought is a framework for structured, versioned documents
-that take an idea from a rough brief to a worked-out intent and on to
-what is handed to other people. The AI draws out what I have not yet
-put into words, criticises it through isolated reviewers that never
-see our conversation, and holds the structure and the order. The
-person decides: every decision about content is his, and he answers
-for what goes out.
+that carry an idea from its first rough shape to a precise assignment
+and, where a project needs it, further down to requirements and
+solution design. The AI elicits what has not yet been put into words,
+criticises the documents and the thinking, and holds the structure
+and the record of every change. The person decides every point of
+content and stays responsible for what goes out.
 
 ## What it changes in daily work
-- Whoever formulates an assignment is interviewed instead of facing
-  an empty page: the AI asks, says at once what does not fit, and
-  never fills a gap by assumption.
-- Whoever receives an assignment gets it complete and precise, with
-  nothing left out in silence, so that he can act without the author
-  in the room and knows the reason well enough to act rightly where
-  the plan no longer fits.
-- The thinking is challenged before it is handed over, while a change
-  is still cheap, and nothing lives only in a chat: the current state
-  and every decision with its reason are in files, so work is picked
-  up after weeks without digging through old conversations.
-- Productivity and quality rise together because the AI is a
-  cognitive extension, an amplifier of thinking and never its
-  substitute: a human stays the author, fully responsible for the
-  output. As the chain grows, the same reaches business analysts,
-  UX/UI and test analysts.
-- Common standards not only of the output but of its quality: for
-  example an assignment analysed against shared security
-  requirements, so that every project gets a consistent result.
-  Shared material through libraries is there today; shared reviewers
-  come with the user extensions named below.
+- Those who formulate assignments today spend their time on the
+  thinking rather than on the document: the AI asks the questions
+  that draw out what is still only in their head, and raises gaps and
+  contradictions as questions instead of filling them by assumption.
+- Those who receive an assignment get one that is complete and
+  precise, carrying the full substance of what was wanted with
+  nothing left out in silence, so less time goes into guessing what
+  was meant.
+- As the chain grows, business analysts, UX/UI and test analysts work
+  from the same traceable items: requirements, user stories and
+  solution design lead back to what was wanted and why.
+- Productivity and quality together: the AI is a cognitive extension
+  that proposes, criticises and keeps the discipline, while a human
+  is fully responsible for the output and nothing ships without him.
+- Common standards not only of the output but of its quality: an
+  assignment can be analysed against shared security requirements, so
+  that every project gets a consistent result. Shared material
+  travels across projects through libraries today; shared reviewers
+  come with the user extensions below.
 
 ## Where it works today, and where it goes
 Two pieces of work in one company were written with the forge: the
@@ -49,49 +48,49 @@ building of an agentic platform, the company's one governed way to
 run AI and automation in production, and the transformation of an IT
 department into one that works with AI by design. Both are already
 handed over to the people who take them further, and on both, teams
-work with the forge themselves. I use it daily for further work of my
-own, an AI strategy among it.
+now work with the forge themselves. Beside them I use it daily for
+further work of my own, an AI strategy among it.
 
-In that company the forge is to be a foundational building block of a
-large part of the IT transformation ahead. Today a handful of people
-work with it; after the next feature, described below, it should be
-ten to twenty, and the end game is about fifty people who will use it
-daily as their main tool.
+In that company the forge is to become a foundational building block
+of a large part of the IT transformation ahead. Today a handful of
+people work with it; after the next feature it is to be ten to
+twenty, and the end game is about fifty people who will use it daily
+as their main tool.
 
 ## Where it honestly stands
-- Today the chain runs from the brief and the intent to an assignment
-  and a solution design.
-- A BRD layer is next and is not built yet.
-- A modified variant of the forge for test analysts and UX/UI is at
-  the plan stage.
-- User extensions - one's own reviewer, say a challenger, kept and
-  developed in one's personal repository - are what has to be
-  finished before a wider rollout.
+- The chain today carries a brief of the idea, the intent, the
+  assignment, business requirements, user stories, a solution design
+  and a solution architecture document; a project takes only the
+  layers it needs, and many end at the intent.
+- Planned: a modified variant of the forge for test analysts and
+  UX/UI at the plan stage.
+- User extensions, one's own reviewer, say a challenger, kept and
+  developed in one's personal repository, are what has to be finished
+  before a wider rollout.
 - The main limitation today: one person works one document; sharing
-  across projects through libraries works. There is long work ahead.
+  across projects through libraries works. There is long work ahead,
+  and I say so plainly.
 
 ## What I am asking of you
-Have a look and tell me whether this could be useful to you, and if
-not, why. Nothing is sold: the forge is published openly under an
-attribution licence at
-https://github.com/pche-broken-artist/forge-of-thought. Its README
-describes the forge more broadly, and a first run is a matter of
-minutes.
+Tell me whether this could be useful to you, and if not, why. The
+forge is published openly under an attribution licence at
+https://github.com/pche-broken-artist/forge-of-thought, and its README
+describes it more broadly; a first run is a matter of minutes.
 
 ## About me
-I am Petr Chlumský: CTO by profession, builder by nature. I have been
-programming since the 8-bit era and have spent two decades as a CTO,
+I am Petr Chlumský, CTO by profession and builder by nature,
+programming since the 8-bit era. For two decades I have been a CTO,
 first of some of the largest Czech online companies, today within a
 global group that is the second largest in the world in its field,
 and I never stopped writing code. What draws me to AI is not
-automation but cognition, AI as a cognitive extension of the human:
+automation but cognition: AI as a cognitive extension of the human,
 the old arts of knowing, scholastic disputation and the Socratic
-method, reforged with AI - a machine that interviews you like
-Socrates and keeps every decision on the record.
+method, reforged with AI. A machine that interviews you like Socrates
+and keeps every decision on the record.
 
 I built the forge myself. I share it openly, collecting feedback and
-inspiration, and the feedback so far is very positive. Yours would
-move it further, and I will gladly work on it with whoever finds it
-useful.
+inspiration, and the feedback so far has been very positive. Yours
+would move it further, and I will gladly work on it with whoever
+finds it useful.
 
 petr.chlumsky@gmail.com - https://www.linkedin.com/in/petrchlumsky/ - https://github.com/pche-broken-artist

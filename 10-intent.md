@@ -2878,10 +2878,11 @@ position that already stands elsewhere.
   repository by an `output:` path, a recipe the file it makes and a
   work specification its file: a video's file into `docs/videos/`,
   any other into `docs/articles/`. Without an `output:` the file
-  stays in the project. The engine, public on GitHub and served by GitHub Pages from `docs/`,
-  is the one public place of the principal's instance, while the project
-  that made the file stays where its sources require — a private
-  repository, the company's GitLab. The engine carries the file only;
+  stays in the project. The engine, public on GitHub and served by
+  GitHub Pages from `docs/`, is the one public place of the
+  principal's instance, while the project that made the file stays
+  where its sources require — a private repository, the company's
+  GitLab. The engine carries the file only;
   its recipe or its specification, its render, its provenance and its
   history stay in the project, and whoever has the project makes it
   again. A video kept for the company names no `output:` and stays in

@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.89
+version: 0.91
 output: /README.md
 ---
 
@@ -29,13 +29,6 @@ output: /README.md
                                  # cited as a picture source
 
 ## Instructions
-- A note of the recipe, never rendered: version 0.89 was composed by
-  Claude on a hand-over of 2026-12-12 and is not yet judged by the
-  principal: the bridge of the masthead, the infographic in the
-  "Short on time?" paragraph, the three added bullets of Section 4,
-  the part "Since <major>" of Section 5, the two pictures linked into
-  `docs/articles/`, and the counts taken from the lists. The picture
-  of the chain in Section 7 is the principal's word of the same day.
 - The README orients and points. It presents what Forge of Thought
   is, why, what one gets, how to start and where the documentation
   is, to a human meeting the repository for the first time. It
@@ -62,15 +55,17 @@ output: /README.md
   State each thing once: no sentence appears in two sections.
 - Portability is said as the inputs say it (POS.0830, POS.1960):
   developed on Windows; the tests run in CI on Linux and Windows at
-  every push, said in one sentence where the engine's shape is told,
-  no badge; the conversions and the hooks are written to run
-  unchanged on Linux and macOS, never said as having run there; macOS
-  never said as having run.
+  every push, said in one sentence in the Quickstart, under the
+  common head, no badge; the conversions and the hooks are written to
+  run unchanged on Linux and macOS, never said as having run there;
+  macOS never said as having run.
 - Tone: plain, direct, no marketing. UK English. No long dash
   anywhere: a colon, a full stop or a spaced hyphen where one would
-  stand. Every core term (principal, brief, intent, render, recipe)
-  is set in bold at its first definition, and "principal" is defined
-  at its first use.
+  stand. The dashes of these Instructions are the recipe's own
+  punctuation and never reach the README; the fixed blocks are
+  carried word for word. Every core term (principal, brief, intent,
+  render, recipe) is set in bold at its first definition, and
+  "principal" is defined at its first use.
 - The title is `# Forge of Thought <version>` — the current version
   of the forge intent (its front-matter version), no status
   annotations. Below it one line: the subtitle fixed by POS.0620,
@@ -79,8 +74,9 @@ output: /README.md
   [Release notes](RELEASE-NOTES.md)`, the two links a reader looks
   for first, on the first line. The name
   appears large exactly once; there is no separate version line, and
-  the intent version in the title is the only version that appears
-  in the README's own words.
+  the intent version in the title is the only version the README
+  gives as the forge's own; the major of Section 5 and the version of
+  the documentation are named as theirs.
 - Directly below the title line, before the masthead, stands one line
   for the reader who has never seen the forge: bold-led "**New here?
   Watch first.**", then one sentence: the videos and the short clips
@@ -203,10 +199,7 @@ output: /README.md
   `docs/articles/behind-the-forge.md`), a figure with the reservation
   and the reference the article gives it; it takes longer, so it is
   a switch and not the default; it is the way to check what one
-  heard about the forge in a talk. Nothing else in this section. A
-  note of the recipe, never rendered: this section was composed by
-  Claude on a hand-over of 2026-12-05, and its place, heading and
-  wording are not yet judged by the principal.
+  heard about the forge in a talk. Nothing else in this section.
 - Section 4 is "What you get": a strictly concrete capability list —
   one bullet per capability named here, no philosophy (that is the
   masthead's job): a
