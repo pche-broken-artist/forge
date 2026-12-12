@@ -81,7 +81,8 @@ the automatic permission mode put the dialog before the principal, on a
 fresh command the harness had never been asked about; a command
 confirmed once is remembered and asks no more, which spoilt the first
 run. The hook composes an ask over the whole command since that test
-(saved at 2c7d723 and written into POS.1200 at 5.28). What the gate still owes: `pandoc`,
+(saved at 2c7d723 and written into POS.1200 at 5.28). What the gate
+still owes: `pandoc`,
 `markitdown`, and the ask on writes into the repository.
 State 2026-11-29: the ask on writes is still owed, and a case for it.
 In one session Claude changed the intent, CLAUDE.md, three skills, four

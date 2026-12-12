@@ -2,7 +2,7 @@
 project: forge
 title: Work of several people, branches and windows on one project
 author: PCHe
-version: 0.9
+version: 0.10
 status: draft
 ---
 
@@ -321,7 +321,8 @@ intent's history records it as today. Value: two people on different
 threads never conflict, Claude reads only the threads he needs, and
 the driver need not handle blocks with an inner state. Migration: M.
 
-*Built in the first release with `ours` and `binary` and the registration; way 2 let go 2026-10-23, see Principle.*
+*Built in the first release with `ours` and `binary` and the
+registration; way 2 let go 2026-10-23, see Principle.*
 
 **D. `.gitattributes`, registration and where things are made.** A
 template `templates/gitattributes`: `text=auto` unchanged, way 2 on

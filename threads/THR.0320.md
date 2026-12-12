@@ -20,7 +20,8 @@ the ledger, settled by walkthrough like every lens (POS.0400,
 POS.0410). The trial of the same day is the evidence that the
 shape fits a foreign agent (`reviews/2026-09-05-critique-harness.md`,
 FND.0190–0280, filed under THR.0290). Open: the mechanism by which
-`/critique harness` reaches the plugin — a mapping in `.claude/skills/critique/SKILL.md`
+`/critique harness` reaches the plugin — a mapping in
+`.claude/skills/critique/SKILL.md`
 from the lens to the plugin agent with the skeleton's Output section
 carried in the prompt, or an own `critic-harness` agent naming the
 critic contract and the plugin's skills alike in its front-matter

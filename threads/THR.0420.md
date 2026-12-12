@@ -29,7 +29,8 @@ Markdown or otherwise — or handing them on through MCP;
 verification of an implementation against its assignment; a
 high-level idea. The two outlined ones were held in THR.0230 until
 the tasks parted; that thread's boundary analysis rests on their
-outlines, which is why they are described here in full. A derivation needs no engine — a fork
+outlines, which is why they are described here in full. A derivation
+needs no engine — a fork
 carries the whole forge and is cut down — so the connection to
 THR.0230 is one-way and conditional: if the forge is split, the
 derivations can live on the engine instead of each carrying a copy

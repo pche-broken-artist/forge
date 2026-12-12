@@ -2,7 +2,7 @@
 project: forge
 purpose: Slide-by-slide source material for a five-slide executive pitch of Forge of Thought
 audience: C-level executives whose experience of AI is chatting with it
-version: 0.8
+version: 0.9
 ---
 
 # Recipe — Executive pitch
@@ -68,7 +68,8 @@ version: 0.8
 - Plain file, made by `/render` through pandoc: reference none.
 - Published file, made by `/publish` through a model: template
   none — the model designs the visual style itself: dark background,
-  one accent colour, generous whitespace; model opus. Never let text overflow: if a
+  one accent colour, generous whitespace; model opus. Never let text
+  overflow: if a
   slide's lines do not fit at the template's body size, shorten
   nothing — move the last line to the notes and say so in the build
   log. Redraw Mermaid diagrams as native shapes with the same node

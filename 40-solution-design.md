@@ -1,5 +1,5 @@
 ---
-version: 0.103
+version: 0.104
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -127,8 +127,8 @@ boundary kept by hand or an order of work.
 - **SOL.0030 The per-prompt hook.** The harness's `UserPromptSubmit`
   hook adds context at every prompt; the engine's
   `.claude/settings.json` carries one such hook. It prints two lines on
-  the walkthrough, the one-item rule itself, since 2026-09-27 with the
-  verdict line that closes a proposition, and a pointer to
+  the walkthrough, the one-item rule itself with the verdict line that
+  closes a proposition, and a pointer to
   `.claude/skills/walkthrough/SKILL.md` for the full shape when a
   walkthrough or an interview runs, and five lines of conduct, the
   principal's rules, worded in `scripts/hook-walkthrough.py`. The line
@@ -136,8 +136,8 @@ boundary kept by hand or an order of work.
   `.claude/reference/scripts.md`, to be read where it is not in the
   conversation yet, before anything else is done (SOL.1050). The line
   on git says that git goes through the Bash tool alone, never
-  PowerShell, read directly and written through the scripts (SOL.0520,
-  2026-12-06). The hook's
+  PowerShell, read directly and written through the scripts
+  (SOL.0520). The hook's
   command is anchored at the project root: `.claude/settings.json`
   invokes it in exec form, `python` with
   `${CLAUDE_PROJECT_DIR}/scripts/hook-walkthrough.py` as its one
@@ -557,8 +557,7 @@ boundary kept by hand or an order of work.
   handed over as JSON on standard input; SOL.0910 uses both. Tested
   with GitHub stood in for by a function of the test and, for the
   foreign origin, on the fixture; the posting itself was run against
-  the stand-in alone. Built 2026-11-26 before the positions
-  (POS.1780). `release <tag>` makes the release on GitHub of
+  the stand-in alone. `release <tag>` makes the release on GitHub of
   `v<version>`: its title the tag and what the release brings, read
   from the subject of the release commit or given by `--title`; its
   body the text of `-F`, the summary for people, above the sections of
@@ -575,11 +574,9 @@ boundary kept by hand or an order of work.
   through gh's REST API is `forge_repos.gh_rest_send`. What calls `gh`
   alone serves GitHub and is the forge's development, what calls `git`
   serves any remote and is the framework's
-  (`.claude/reference/development.md`, GitHub). Built 2026-12-06
-  (THR.1010), tested with GitHub stood in for. The reading of a pull
-  request built 2026-12-12 (THR.1110), tested with GitHub stood in
-  for and the fetch and the trial merge on the fixture's repository,
-  and run on the two pull requests that waited. Realises: POS.2060,
+  (`.claude/reference/development.md`, GitHub). The fetch and the
+  trial merge are tested on the fixture's repository. Built 2026-12-12
+  (THR.1010, THR.1110). Realises: POS.2060,
   POS.1070, POS.1460, POS.1100. Choice: a
   script of three operations against raw `gh` composed anew each time,
   and against a permission rule for `gh`, which cannot tell a reading
@@ -821,11 +818,11 @@ boundary kept by hand or an order of work.
   `.claude/skills/challenger-contract/SKILL.md`,
   `.claude/skills/check-contract/SKILL.md`,
   `.claude/skills/work/SKILL.md`, `.claude/skills/publish/SKILL.md`.
-- **SOL.0700 The header without changing fields.** `date` and
-  `last_change` leave the artefacts' and the work specifications'
-  headers, `updated` and `last_change` the recipes', `updated` the
-  indexes', `generated` and `previous` the map's; the templates lose the
-  lines, the write step of every artefact stops writing them,
+- **SOL.0700 The header without changing fields.** No header carries a
+  field that changes with an operation: no `date` or `last_change` in
+  an artefact or a work specification, no `updated` or `last_change`
+  in a recipe, no `updated` in an index, no `generated` or `previous`
+  in the map; no template has the lines and no write step writes them;
   `forge-history` and the ledger script compute the date and the last
   change from the records, the readme recipe reads them from the script,
   and the documentation run takes the previous map from git through
@@ -844,7 +841,7 @@ boundary kept by hand or an order of work.
 
 - **SOL.0720 Threads as files.** `threads/THR.NNNN.md` from
   `templates/thread.md` (`id`, `concerns`, `origin`, `owner`,
-  `priority`, `blocks`, `status`); `templates/threads.md` is dropped;
+  `priority`, `blocks`, `status`); there is no `templates/threads.md`;
   the skill `/thread` (SOL.0960) creates and closes threads as files,
   the walkthrough's write and `/end`, which
   saves an unfinished conversation into its thread, with it; the ledger
@@ -890,7 +887,7 @@ boundary kept by hand or an order of work.
   A long field comes from a file, `--was-file`, `--reason-file` and
   `--decision-file`, the lines of a paragraph joined by a space and
   the paragraphs of `Was` divided by `<br>`; a field given both ways,
-  or a file that is missing, is refused (2026-12-06, THR.1010).
+  or a file that is missing, is refused (THR.1010).
   Tested on a copy of the fixture (`tests/test_forge_record.py`).
   Realises: POS.0310, POS.0120, POS.1050. Choice: a script against
   conduct, since an editor that can place a line anywhere misplaced
@@ -988,26 +985,23 @@ boundary kept by hand or an order of work.
   in the shape of SOL.0120, one more definition the dispatcher reads
   from disk; its items BB and INT, the scripts' pattern of two or three
   letters taking them, the ledger's report of an ID defined twice
-  widened to an item whose bold carries its name (check engine of
-  2026-11-13); the recipe genre `sad-impact` with its skeleton
+  widened to an item whose bold carries its name; the recipe genre
+  `sad-impact` with its skeleton
   `templates/recipe-sad-impact.md`, which renders every building block
   and interface with its category and effect and marks what is missing;
   the critic's contract calibrated so that an element cited from above
   is no defect. Built 2026-11-13 by `/new-artefact`, handed over, from
-  the brief `sad` mined into the positions first; tried on a first SAD
-  on real work on 2026-11-25 (THR.1080). Realises: POS.2230, POS.2150,
-  POS.2160, POS.2170, POS.2180, POS.2190, POS.2200, POS.2210, POS.0230,
-  POS.0770. Choice: the SAD as an artefact against a category on SOL
+  the brief `sad` mined into the positions first. Realises: POS.2230,
+  POS.2150, POS.2160, POS.2170, POS.2180, POS.2190, POS.2200, POS.2210,
+  POS.0230, POS.0770. Choice: the SAD as an artefact against a category on SOL
   with a render (POS.2230); the cost the pair,
   the genre and the passes of POS.2180. A persona of its own,
   `architecture-board`, the board that approves a SAD, since the
-  architect persona challenges the choices a SAD only cites, and on the
-  first SAD on real work nothing tried its inventory, its categories or
-  the principles it answers to (POS.2190); no lens of its own, the
-  essence lens hunting its drift; the check `check-sad`, decided on the
-  first SAD on real
-  work, where every mechanical slip of the draft was found by hand and
-  the light check saw none (THR.1070). The impact as
+  architect persona challenges the choices a SAD only cites, and
+  nothing else tries its inventory, its categories or the principles
+  it answers to (POS.2190); no lens of its own, the essence lens
+  hunting its drift; the check `check-sad`, since the light check sees
+  none of the mechanical slips of a SAD (THR.1070). The impact as
   a genre against a recipe each project composes, so that the first view
   of every SAD keeps its guarantees; the cost is one more genre. Where:
   `.claude/skills/forge/states/sad.md`, `templates/sad.md`,
@@ -1085,8 +1079,8 @@ boundary kept by hand or an order of work.
   Realises: POS.1140, POS.0540, POS.0570, POS.1070, POS.1010, POS.1020,
   POS.1040, POS.1910. Choice: the session files the report, and not the
   agent, so that the IDs are given at one place and a check that every
-  save runs has no right to write, since 2026-10-17 the rule of every
-  reviewer (POS.1140, SOL.0300); whether a script takes the filing over
+  save runs has no right to write, the rule of every reviewer
+  (POS.1140, SOL.0300); whether a script takes the filing over
   is open, THR.0500. `context: fork` is set aside: the field fixes the
   agent type in a skill's front-matter, so it cannot serve a dispatcher
   that chooses an agent by argument; the isolation stays what
@@ -1387,8 +1381,7 @@ boundary kept by hand or an order of work.
   intent; a run's state is computed by `scripts/docs-state.py` from the
   content hashes of each entry's inputs, a part hashed as that part, and
   of the generator (the writer's definition and the contract) with its
-  whitespace normalised, so that a re-wrap regenerates nothing
-  (2026-11-01), through
+  whitespace normalised, so that a re-wrap regenerates nothing, through
   the one reader `scripts/docs_map.py`; the pages are scanned by
   `scripts/docs-check.py` for broken links, long dashes in prose and
   instance facts before they are kept. Pages, kind `page`, live in
@@ -1683,12 +1676,11 @@ boundary kept by hand or an order of work.
   PowerShell tool; in `settings.json` only the keys the forge sets,
   the two allow rules and no other, every hook `python
   ${CLAUDE_PROJECT_DIR}/scripts/hook-*.py` naming a file that exists.
-  Tried live on 2026-12-06: a changed script and a path out of the
-  folder were put to the principal. Built 2026-12-06 (THR.1010).
+  Built 2026-12-06 (THR.1010).
   Realises: POS.2140, POS.1100. Choice: the trust in what git has as
   committed against a list of hashes kept in a file, one more file to
-  keep and to review, and against no allow rule, the prompts the
-  release of 7.30 drew; ask against deny for a script not seen, since
+  keep and to review, and against no allow rule, which draws a prompt
+  for every script of a release; ask against deny for a script not seen, since
   a script being changed is the forge's own daily work; the cost, a
   changed script asked at every run until it is saved. The test a
   tripwire, not a wall: a change from outside can rewrite the test as
@@ -1714,9 +1706,8 @@ boundary kept by hand or an order of work.
   redirection to /dev/null excepted. A deny names the rule and the
   tool or the script to use instead. It never answers allow, so that
   the answers of the other two hooks stand. Its cases are
-  `tests/test_hook_shell.py`. Tried live 2026-12-06: a listing denied
-  without a prompt, a script run, the changed settings taken without a
-  restart. Not tried: the ask, the principal's own command from the
+  `tests/test_hook_shell.py`. Built 2026-12-06. Not tried: the ask,
+  the principal's own command from the
   prompt, an agent with a shell. Not covered: a write through Write
   and Edit (THR.0400). Realises: POS.2220. Choice: a list of what
   passes against a list of what is refused, which leaks by every
@@ -1840,12 +1831,8 @@ boundary kept by hand or an order of work.
   repository-local identity as a fact, never as a defect (THR.0720).
   Realises: POS.0950, POS.1050. Choice: git's per-host includes
   against an identity kept by the forge; the cost is the two-roles
-  case POS.0950 accepts. Reversed 2026-09-16: the identity had been
-  a property of the project, set locally in every repository and
-  proposed by the command layer from a roster in
-  `identities.local.md`, and the per-host include had been rejected
-  because a host is only a correlate of the identity and fails where
-  one host serves two roles. Where: `.claude/skills/setup/SKILL.md`,
+  case POS.0950 accepts. Decided 2026-09-16. Where:
+  `.claude/skills/setup/SKILL.md`,
   `scripts/forge-status.py` (the local identity); outside the engine,
   the user's global git configuration file, named by
   `scripts/forge-status.py`.
@@ -1857,8 +1844,8 @@ boundary kept by hand or an order of work.
   files carry no attribute and merge as text (POS.1560). The three root
   files are anchored with the leading slash: a bare name matches at
   every depth and, with `core.ignorecase`, the default on Windows and
-  macOS, in every case, so `recipes/readme.md` was taken as ours without
-  a conflict at the merge of pull request #8 (2026-11-08); a test in
+  macOS, in every case, so `recipes/readme.md` would be taken as ours
+  without a conflict; a test in
   `tests/test_git_scripts.py` holds the line. The engine's own
   `.gitattributes` is a list of its own: `merge=ours` on `README.md`,
   `RELEASE-NOTES.md`, `CONTRIBUTING.md` and `docs/**` at the root
@@ -2386,10 +2373,9 @@ boundary kept by hand or an order of work.
   words with their lines, GitHub's note before the log, the summary of
   pytest from a log, a status of another service, the waiting, its
   start and its limit with the test's own clock; and on the fixture,
-  whose origin no gh reads. Tried on the engine on 2026-11-26: failing
-  at `ef7aa36`, one of seven jobs, with GitHub's note. The reading of
-  a job's log ran against the stand-in alone, no test being red in CI
-  that day. Realises: POS.2070, POS.1070. Choice: everything GitHub ran
+  whose origin no gh reads. The reading of a job's log is tested
+  against the stand-in alone. Realises: POS.2070, POS.1070. Choice:
+  everything GitHub ran
   on the commit rather than the runs of one workflow, so that a
   deployment and a status of another service are read by the same
   request; GitHub's note before the log, so that a second request is

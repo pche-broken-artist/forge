@@ -2,7 +2,7 @@
 project: forge
 purpose: CONTRIBUTING.md of the engine's repository - how a visitor gives feedback, brings an idea or sends a change
 audience: a visitor of the repository on GitHub who has used the forge or read about it and wants to say, ask or change something; he arrives from the Contributing tab, the sidebar, or the page where an issue or a pull request is created
-version: 0.14
+version: 0.15
 output: /CONTRIBUTING.md
 ---
 
@@ -109,7 +109,8 @@ output: /CONTRIBUTING.md
   request, in plain words, of what it changes and why, item by item,
   and of what you ran, so that it can be judged without reading the
   change line by line; say that a pull request without it is sent
-  back to be described; two pull requests where the change touches both repositories, one on
+  back to be described; two pull requests where the change touches
+  both repositories, one on
   the engine with the change itself, one on the forge's own project
   with the position and the design item, each naming the other. Say
   how the two are merged, since git cannot merge two repositories as

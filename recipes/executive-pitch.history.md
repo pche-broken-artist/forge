@@ -41,3 +41,4 @@ word `<file> | changed | state: by hand`.
 
 - 2026-10-02 | 0.7 | PCHe | Format | changed | The date and origin of the style decision moved to the history; the archive's row 0.3 holds the decision too (FND.0530). | Was: (principal's decision of 2026-09-10; no `.potx`)
 - 2026-10-12 | 0.8 | PCHe | Template | changed | S02 and its diagram: the idea is approved on its owner's word, the locking of a brief being withdrawn (POS.0110; FND.1560 of the engine check of 2026-10-12). | Was: The idea enters as written and never changes. … idea (locked)
+- 2026-12-12 | 0.9 | PCHe | Format | changed | one prose line past the hard wrap re-wrapped, the wording unchanged (FND.5930)

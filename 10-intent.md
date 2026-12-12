@@ -1,5 +1,5 @@
 ---
-version: 7.39
+version: 7.40
 status: draft
 project: forge
 audience: principal + Claude only
@@ -140,8 +140,8 @@ position that already stands elsewhere.
   Claude's recommendation as what `accept` means; only a question for
   information Claude lacks ends with the question alone, so that every
   decision is answered in the same system. A message that says yes and
-  asks a question is `question`, since a yes with a question in it was
-  once read as consent. Present shape 2026-10-25. Verdicts are carried
+  asks a question is `question`, since a yes with a question in it can
+  be read as consent. Present shape 2026-10-25. Verdicts are carried
   in the conversation and written once at the round's end (POS.0190).
   Whatever produces a list ends by offering a walkthrough — `/critique`,
   `/challenge`, the `/forge` map, a comparison made on request — and the
@@ -1061,8 +1061,7 @@ position that already stands elsewhere.
   `states/user-stories.md` with `templates/user-stories.md` as its pair;
   what it is to achieve and why is this position, with POS.2000 to
   POS.2020. Present shape 2026-11-08, from `00-brief-user-stories.md`
-  0.4; built by a user of the forge in a clone of their own and accepted
-  into the engine from pull request #8.
+  0.4.
 - **POS.2000 How the stories are made.** Handed over by default: Claude
   walks the Map alone and returns first the cut — the name of every
   story with a short description of what it covers, in words, and the
@@ -1097,8 +1096,8 @@ position that already stands elsewhere.
   no section of notes, dependencies or introduction. A quality cutting
   across the whole is a story of its own, one concerning one function a
   criterion of its story. Reason: the shape of the instance's export,
-  kept by the render, and the principal's word at the brief of
-  2026-11-02; a question is an item with an ID because the export's
+  kept by the render, and the principal's word at the brief
+  `user-stories`; a question is an item with an ID because the export's
   shape binds the render, not the source, and a question without an ID
   could be neither cited by the item of the parent that takes its answer
   nor seen by the ledger; a section of dependencies was rejected since
@@ -1133,10 +1132,7 @@ position that already stands elsewhere.
   on the solution design's parts with the SAD as its render: a design
   classifies only what it builds, while the SAD holds elements no part
   holds, those used unchanged and the interfaces among them, and stands
-  where no design does yet; its views are renders from it. The kind was
-  tried once: a first SAD on real work, made on 2026-11-25 in a
-  contributor's instance and not held here (THR.1080); it changed
-  POS.2190, decided the check of POS.2210 and opened THR.1090. The order
+  where no design does yet; its views are renders from it. The order
   of POS.1780 was reversed by DEC.0590. Present shape 2026-12-12, from
   `00-brief-sad.md` 0.1.
 - **POS.2150 The categories of an element.** Every element of a SAD
@@ -1213,10 +1209,10 @@ position that already stands elsewhere.
   mechanics: the shape of an element and its one category, the ends
   of an interface among the building blocks, every citation existing,
   decisions citing decisions only, a replacement named both ways,
-  every TBC with an owner, no skeleton residue. Reason: on the first
-  SAD on real work the light check saw none of the mechanical slips
-  and nothing tried the inventory or the principles (THR.1070,
-  SOL.1100). Decided 2026-11-25.
+  every TBC with an owner, no skeleton residue. Reason: the light
+  check sees none of the mechanical slips of a SAD, and no other
+  reviewer tries its inventory or the principles it is held to
+  (THR.1070). Decided 2026-11-25.
 
 ### Structure and style of an assignment
 - **POS.0200** Structured items with stable IDs beat prose, even at very
@@ -1236,8 +1232,8 @@ position that already stands elsewhere.
   hundred. IDs are global and stable, never renumbered, with one
   exception, written here as such: two items with one number in one
   project, however they came to it — a merge of two branches, a hand's
-  edit, two windows, documents born apart as three work specifications
-  of one project were on 2026-10-19 (DEC.0270) — are settled the same
+  edit, two windows, documents born apart (DEC.0270) — are settled the
+  same
   way: the older keeps its number, the younger takes a new one, with a
   `changed` record whose reason names the clash and `Was` the old
   number, its citations corrected, and for a thread the file renamed
@@ -1266,7 +1262,8 @@ position that already stands elsewhere.
   prefix has 99 hundreds, numbered in tens with a new group at each
   hundred, so a prefix may outgrow four digits on use alone, and the
   widening costs nothing kept. Two letters are allowed: BR and UC of the
-  BRD had two (POS.1830), US joined them. Present shape 2026-11-29
+  BRD (POS.1830) and US of the user stories have two. Present shape
+  2026-11-29
   (REJ.0370, DEC.0430).
 - **POS.0230** Prefix vocabulary, aligned with the group BRD standard
   where an equivalent exists: REQ, OOS, CON, ASM, DEL, TBC, SCR in the
@@ -1831,8 +1828,8 @@ position that already stands elsewhere.
   git: nothing of Claude's own commits, pushes, pulls, merges, rebases,
   branches, tags, stashes, resets or touches a remote or a configuration
   except through a script, the one exception the few commands that
-  finish the step of a conflict, which run on the hook's ask and the
-  principal's yes (POS.1710, POS.1200); reading git directly is open to
+  finish the step of a conflict, which run on the principal's yes
+  (POS.1710, POS.1200); reading git directly is open to
   Claude, since reading changes nothing and the scripts had to copy git
   verb by verb to serve it (THR.0710); the line between the two and its
   enforcement is POS.1200's; how many scripts there are is whatever the
@@ -1886,9 +1883,9 @@ position that already stands elsewhere.
   what it is told. Why: the limits of the harness, the folders a
   session may read and the paths it may not, hold for its own tools
   and not for a shell; and every command of a shell that is not a
-  script of the forge puts a prompt to the principal, which a release
-  of 7.34 showed nine times over. A hook holds it for the session's
-  own shell as POS.1200 holds the door of git: what is not a script of
+  script of the forge puts a prompt to the principal. A hook holds it
+  for the session's own shell as POS.1200 holds the door of git: what
+  is not a script of
   the forge, a reading of git or the tests is refused with the tool to
   use instead; the removing, moving and copying of a file, which no
   tool of the harness does, and code run from the working folder, the
@@ -1952,15 +1949,17 @@ position that already stands elsewhere.
   POS.0810); the release commit "release <intent version>" and the tag
   `v<intent version>`, at every release, a major alike (`v8.0`), so
   that every release can be found by its tag, the comparison with the
-  release before and the release on GitHub among what hangs on it.
+  release before and the release on GitHub among what hangs on it. A
+  pull brings every tag of the origin to the clone, also one set late
+  on a commit the clone already has, and moves no tag the clone has.
   The release number is
   the intent's version (POS.0730). Any other tag on request, `/save
   --tag` or `/release --tag`, on a branch as well. The release's tag
   has a fixed name, so `/check` and the release notes can rely on it:
   a version with a zero after the dot is a released major, any other a
   release between, and a tag of another name a snapshot. Why two: the
-  renders cost minutes and tokens beyond reason at every save, and the
-  two-speed save had existed in practice for weeks; with the renders at
+  renders cost minutes and tokens beyond reason at every save; with
+  the renders at
   the release only, the README on `main` is current at every release and
   stale in between visibly (the `/forge` map), never silently (REJ.0160,
   REJ.0170). A release of the engine runs the tests (POS.1930); a red
@@ -2108,8 +2107,8 @@ position that already stands elsewhere.
   published file is made to be handed over now, its binary conflicts
   aloud and is never merged silently, and a file made from an older
   render is shown as stale once the origin is seen again. Present shape
-  2026-11-18 (brief `collaboration` 0.9, THR.0900), in place of `/merge`
-  (REJ.0350) and of the abort (THR.0700).
+  2026-11-18 (brief `collaboration` 0.9, THR.0900). Shapes rejected:
+  REJ.0350.
 - **POS.1740** A release that changes the shape of files comes with a
   migration, run always on the user's word: `/migrate [slug]`, one
   command, a script for every deterministic step and Claude within the
@@ -2178,19 +2177,18 @@ position that already stands elsewhere.
   built around the principal and removes every need to write to main
   from a branch; the forge itself is the one project where several hands
   will meet, and there they meet as on any open-source repository (brief
-  0.9). Present shape 2026-10-23 (CHL.0260,
-  `sources/architect-challenge-review.md`; brief 0.9).
+  `collaboration` 0.9). Present shape 2026-10-23 (CHL.0260,
+  `sources/architect-challenge-review.md`; brief `collaboration` 0.9).
 - **POS.1780** The order of a change of the operating layer that needs a
   test: the brief first, in the principal's words, then the build and
   its test on the fixture, then the rounds of the intent and the design
   right after it, never across a release; the plan of the work names its
-  rows in that order. Why: a mechanism's test can change its design, as
-  the test of the step of a conflict did, and a position written before
+  rows in that order. Why: a mechanism's test can change its design,
+  and a position written before
   the test would be rewritten after it; the intent is the source of
   truth of what holds, so it is brought to the built state before
   anything is released, and until then the brief and the plan are the
-  authority. Present shape 2026-10-23, the
-  principal confirming the order he had approved.
+  authority. Present shape 2026-10-23.
 - **POS.1790** IDs and versions after a merge. IDs stay one sequence per
   project, sequential, taken at the write as today, with no block and no
   reading over the branches; two branches that took the same number are
@@ -2205,7 +2203,7 @@ position that already stands elsewhere.
   two people and detection with the existing remedy costs nothing, where
   the blocks of IDs, the allocation over the local branches and the
   version as a landing (REJ.0330, REJ.0370) cost the most code of the
-  plan. Decided 2026-10-23 (brief 0.9).
+  plan. Decided 2026-10-23 (brief `collaboration` 0.9).
 - **POS.0580** Work on the chain is invoked by target state, never by
   verb: `/forge <state>` (`/forge intent`, `/forge assignment`) —
   knowing the name of the target artefact is knowing the command, with
@@ -2332,14 +2330,15 @@ position that already stands elsewhere.
   notes' Action required lines say what to do, and Claude migrates on
   the user's word for an upgrade of a few lines; a release that changes
   the shape of files comes with a migration run on his word (POS.1740).
-  The engine's own project was the one exception to this, tracked by the
-  engine; it is one repository among the others since POS.1980. Shapes
+  The engine's own project is one repository among the others
+  (POS.1980). Shapes
   rejected: REJ.0150. Present shape 2026-11-08.
 - **POS.1980 The forge's own project is a repository of its own.**
   `projects/forge` is one project among the others, under git like them,
   public under the same account as the engine, its repository named
   `forge` so that `/import-project` brings it into `projects/forge`
-  without a rename; the last exception to POS.0940 goes with it; a clone
+  without a rename; it stands under the engine's licence (POS.0990); a
+  clone
   of the engine has the directory `projects/` and a line on what belongs
   in it, and no project. A user clones the engine alone and nothing he
   runs reads the project. A contributor, and the principal on another
@@ -2362,9 +2361,9 @@ position that already stands elsewhere.
   commands over documents `forge` is the project. Present shape
   2026-11-24.
 - **POS.1490** The forge looks at the remote and offers, it never pulls
-  or merges on its own. The `/forge` map and `/pull` ask `forge-status
-  --remote` for the state of the engine and of the project against its
-  origin and say it as a fact: up to date, behind, ahead, diverged, no
+  or merges on its own. The `/forge` map and `/pull` look at the origin
+  of the engine and of the project and say the state of each against it
+  as a fact: up to date, behind, ahead, diverged, no
   upstream, unreachable, no origin, and beside it what waits on GitHub
   outside git (POS.1970). A state is said only of an origin the forge
   has just seen: where git could not reach it, the state is unreachable,
@@ -2516,10 +2515,10 @@ position that already stands elsewhere.
   invokes it by slash, or asks in words and Claude invokes the skill
   itself, never its steps replayed by hand; the guard is conduct, Step
   by step (POS.1460), and the wall on git (POS.1200). The harness field
-  that once blocked the model from these commands is dropped: it did not
-  make Claude wait for the word, it made him mimic the command outside
-  the skill where the principal could not see it, and the mimicry became
-  his standard. What separates them: a guarded command changes files the
+  that blocks the model from a command is not used: it does not make
+  Claude wait for the word, it makes him mimic the command outside the
+  skill where the principal cannot see it. What separates them: a
+  guarded command changes files the
   moment it runs, with no round and no `write` in between; a command
   that writes only at the end of a round on the principal's word, or
   files the immutable record of a run he asked for, needs no guard,
@@ -2604,7 +2603,7 @@ position that already stands elsewhere.
   the engine never runs them and installs nothing for them. In
   proportion: enough to catch what a change of a script breaks, never a
   suite for its own sake, no coverage figure as a target (kind, not
-  count). What is tested, in the order it was built: the deterministic
+  count). What is tested: the deterministic
   cores, the front-matter, the records of a history, the reader of the
   documentation map, the git hook's judgement over a command, the ledger
   made from the documents, the light check as a program; then the git
@@ -2624,8 +2623,8 @@ position that already stands elsewhere.
   kind of document the scripts read, a brief, an intent of two
   versions, a thread open and one closed, a decision, a critique and
   a challenge, a source with its index, a recipe and its render;
-  `fixture: true` in its project file; never a copy of a real project
-  and never under `projects/`. A test works on a copy of it in a
+  never a copy of a real project and never under `projects/`. A test
+  works on a copy of it in a
   temporary directory, as a repository with a bare origin beside it
   where the test needs git, and the fixture itself is never changed
   by a test; it conforms to the light check, so a template it no
@@ -2900,8 +2899,7 @@ position that already stands elsewhere.
   on `main` and `/docs`, the files served as they lie; the
   documentation keeps being read in
   the repository view as today. Sections and the order of a course:
-  THR.0660. The principal's word of 2026-10-14; articles: his word of
-  2026-11-29.
+  THR.0660. Present shape 2026-11-29, the principal's word.
 - **POS.0990** The public face. The engine lives at a public repository
   of the principal's, named `forge-of-thought` — the bare word "forge"
   is overloaded on every code host and says nothing in a search — under
@@ -3082,8 +3080,8 @@ position that already stands elsewhere.
 - **POS.1040** A source has one form. A file in `sources/` is either
   text or a functional binary, never both by default. At `/ingest` every
   binary file — isolated or inside a bundle — gets one question: convert
-  to Markdown? Yes: `doc2md` writes `sources/<slug>.md`, and that
-  extract is the source; the original is not copied into the project.
+  to Markdown? Yes: the extract is written as `sources/<slug>.md` and
+  is the source; the original is not copied into the project.
   No: the binary is the source as a functional thing — a deck template,
   a graphic, a logo. Keeping both is the exception, on the principal's
   explicit word. Reason: the repository carries what the forge works
@@ -3126,13 +3124,10 @@ position that already stands elsewhere.
   first minute is no place for a model decision. `/setup` never
   overwrites. The interview closes with the git identity, which is git's
   (POS.0950): `/setup` offers to write the user's git configuration and
-  its guard, on his word and never overwriting (SOL.0150). `/setup`
-  writes the user's global git configuration only through
-  `scripts/forge-config.py`, which goes through `git config --global`
-  and so lands in the file git itself reads, wherever HOME puts it: the
-  forge names no path to that file, and an identity stanza points to its
-  file by a path relative to it, since a user may keep his profile
-  anywhere and the global file moves with HOME (THR.0720). On a
+  its guard, on his word and never overwriting (SOL.0150). The forge
+  names no path to the user's global git configuration: what `/setup`
+  writes lands in the file git itself reads, wherever the user keeps
+  his profile (THR.0720). On a
   machine whose home differs by
   place, `/setup` runs once in each. That configuration is the one thing
   `/setup` changes outside the engine, on the user's word. Named
@@ -3371,13 +3366,13 @@ position that already stands elsewhere.
   on the server and for a contributor without the registration, and is
   the most code of the plan for a case of a few times a year.
   `merge=union` stays rejected with it (REJ.0280), both proposals of the
-  day having asked for it. Brief 0.9; SOL.0750 removed.
+  day having asked for it. Brief `collaboration` 0.9; SOL.0750 removed.
 - **REJ.0350** `/merge` as a command of the forge with a script of its
   own, two directions, the driver and the walkthrough of conflicts
   (POS.1760, designed 2026-10-17). Rejected 2026-10-23: the same help
   without a new mechanism is the step of a conflict in `/save` and on
-  the hook's ask (POS.1710); the merge stays git's. Brief 0.9; SOL.0820
-  removed; THR.0700 closed by it.
+  the hook's ask (POS.1710); the merge stays git's. Brief
+  `collaboration` 0.9; SOL.0820 removed; THR.0700 closed by it.
 - **REJ.0360** The worktree of a branch at `projects/<slug>@<branch>/`
   and `<slug>@<branch>` as a slug, for two windows of one person
   (POS.1700 as decided 2026-10-17). Rejected 2026-10-23: two windows on
