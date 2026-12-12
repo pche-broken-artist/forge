@@ -1,5 +1,5 @@
 ---
-version: 7.40
+version: 7.41
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2875,9 +2875,10 @@ position that already stands elsewhere.
   `00-brief-public-engine.md`).
 - **POS.1540 The engine hosts what a project shows in public.** A
   project may send a file out of the project into the engine's
-  repository by an `output:` path: a recipe its format file, into
-  `docs/videos/`; a work specification its file, into `docs/articles/`.
-  The engine, public on GitHub and served by GitHub Pages from `docs/`,
+  repository by an `output:` path, a recipe the file it makes and a
+  work specification its file: a video's file into `docs/videos/`,
+  any other into `docs/articles/`. Without an `output:` the file
+  stays in the project. The engine, public on GitHub and served by GitHub Pages from `docs/`,
   is the one public place of the principal's instance, while the project
   that made the file stays where its sources require — a private
   repository, the company's GitLab. The engine carries the file only;

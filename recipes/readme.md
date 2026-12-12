@@ -2,15 +2,13 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.88
+version: 0.89
 output: /README.md
 ---
 
 # Recipe — readme
 
-<!-- A recipe: CLAUDE.md, Document chain, Renders (what it is) and
-Versioning & status (how it is versioned). This skeleton owns the
-shape only. -->
+<!-- Shape: templates/recipe-readme.md -->
 
 ## Inputs
 - CLAUDE.md
@@ -22,11 +20,22 @@ shape only. -->
                                  # the contents
 - RELEASE-NOTES.md               # the newest approved section: what
                                  # the major closed and what was added
-- projects/forge/renders/forge-evolution.png   # the picture of Planned
+- docs/articles/forge-evolution.png   # the picture of Planned
                                  # architecture, a render cited as a
                                  # picture source
+- docs/articles/forge-infographic.png   # the forge on one page, a
+                                 # render cited as a picture source
+- docs/articles/forge-chain.png  # the picture of the chain, a render
+                                 # cited as a picture source
 
 ## Instructions
+- A note of the recipe, never rendered: version 0.89 was composed by
+  Claude on a hand-over of 2026-12-12 and is not yet judged by the
+  principal: the bridge of the masthead, the infographic in the
+  "Short on time?" paragraph, the three added bullets of Section 4,
+  the part "Since <major>" of Section 5, the two pictures linked into
+  `docs/articles/`, and the counts taken from the lists. The picture
+  of the chain in Section 7 is the principal's word of the same day.
 - The README orients and points. It presents what Forge of Thought
   is, why, what one gets, how to start and where the documentation
   is, to a human meeting the repository for the first time. It
@@ -74,8 +83,9 @@ shape only. -->
   in the README's own words.
 - Directly below the title line, before the masthead, stands one line
   for the reader who has never seen the forge: bold-led "**New here?
-  Watch first.**", then one sentence: ten videos and eight short
-  clips of real sessions, in two languages, show
+  Watch first.**", then one sentence: the videos and the short clips
+  of real sessions, as many of each as the pinned list has, in two
+  languages, show
   the forge at work before a word of this README is read; the link
   named "Videos" to the pinned course address. Nothing else on that
   line.
@@ -89,13 +99,14 @@ shape only. -->
   example is fixed, it signals domain-agnosticism per POS.0780 —
   and tempers it into a precise, self-contained handover for whoever
   delivers it: a team, a colleague, your future self), and closes as
-  a bridge naming the working principle: it rests on one principle —
-  **the machine carries every part of the work that is not
-  deciding** — in three forms. The three forms follow as bullets with
+  a bridge saying what the reader gets and what stays his: the
+  thinking comes out whole, attacked before reality attacks it, and
+  kept, and every decision in it is his own — "**It proposes; you
+  decide.**" — in three forms. The three forms follow as bullets with
   fixed bold lead-ins: **It thinks with you.** — interviews and
   probes, criticises, challenges, inspires; extracts what the
   principal has not yet articulated; lays out options with their
-  trade-offs; the bullet ends "It proposes; you decide."; **It keeps
+  trade-offs; **It keeps
   the work consistent.** — nothing wanders off in forgotten chats:
   the thinking lives in versioned, templated artefacts, with
   decisions, state and history keeping themselves in order and
@@ -114,22 +125,29 @@ shape only. -->
 - Directly below the masthead and before Section 1 stands one short
   paragraph for the reader with little time, with no heading of its
   own and fixed in wording (the two files are renders of this
-  project, and the recipe carries their paths): "Short on time? Two
-  one-page notes say it briefly:
+  project, and the recipe carries their paths): "Short on time? One
+  picture shows the whole forge; open it for its full size." Then,
+  as a paragraph of its own, the infographic as a link to itself,
+  `[![Forge of Thought on one page](docs/articles/forge-infographic.png)](docs/articles/forge-infographic.png)`.
+  Then, as a paragraph of its own: "Two one-page notes say it in
+  words:
   [for a CTO](https://github.com/pche-broken-artist/forge/blob/main/renders/cto-pitch.md)
   and
   [for a CEO](https://github.com/pche-broken-artist/forge/blob/main/renders/ceo-pitch.md).
   Each has a Word
-  version beside it." Two sentences and the two links, nothing
-  added; the links exactly as given, into the project's repository
-  on GitHub (POS.1980).
+  version beside it." Nothing added; the picture's link relative,
+  into `docs/articles/` (POS.1540), the two notes' links exactly as
+  given, into the project's repository on GitHub (POS.1980). The
+  picture says in one page what the masthead, Section 1 and Section 7
+  say in words; the README keeps the words, since a picture is
+  neither searched nor read aloud.
 - Section 1 is the challenge, its heading the question — fixed
   wording "Better with AI, or replaced by it?" — and its body the
   pain the forge answers, scannable. The body opens with the fixed
   answer sentence "Forge of Thought is for those who chose to be
   better." followed in the same paragraph by the lead-in "The
-  failure modes it exists to remove:" — then five bullets, no
-  closing line: thinking scattered across chat sessions that die,
+  failure modes it exists to remove:" — then one bullet per failure
+  mode, no closing line: thinking scattered across chat sessions that die,
   taking their context with them; handovers whose completeness
   depends on the mood of the day they were written; the same
   thinking retold to every audience — a pitch, a deck, a mail — each
@@ -143,7 +161,7 @@ shape only. -->
   opening sentence: every video is a real session of the forge, cut
   to a few minutes and played in the browser as a simulated
   terminal with captions, in two languages, nothing staged. Then
-  the ten videos as ten bullets in the order of the pinned list,
+  the videos of the pinned list, one bullet each in its order,
   each bold-led by the video's name, one sentence on what it shows
   (taken from the pinned list), and two links at the end: "watch"
   to the course address with the video's anchor (the pinned
@@ -151,7 +169,7 @@ shape only. -->
   of `docs/` the pinned list pairs it with, as a relative link. A
   closing sentence: the whole course is at the course page, where
   each video has its scenes as chapters and the language is a
-  switch, and where the eight short clips of the pinned list stand
+  switch, and where the short clips of the pinned list stand
   in the order of a talk. No other content in this section.
 - Section 3 is "Ask the forge": the manual as the quickest way to
   get to know the forge once it runs, placed here because asking
@@ -190,7 +208,8 @@ shape only. -->
   Claude on a hand-over of 2026-12-05, and its place, heading and
   wording are not yet judged by the principal.
 - Section 4 is "What you get": a strictly concrete capability list —
-  six bullets, no philosophy (that is the masthead's job): a
+  one bullet per capability named here, no philosophy (that is the
+  masthead's job): a
   versioned document chain growing from a brief — your idea put
   together, yours by your approval — through the intent to the
   layers your project needs, an assignment to hand over and a
@@ -200,7 +219,13 @@ shape only. -->
   conventions — every verdict recorded; audience-specific renders
   generated from recipes, including an actual PowerPoint file
   through the user's own template; external sources registered
-  immutably and used only as the principal directs; everything in
+  immutably and used only as the principal directs; research from a
+  plan the principal confirms first, quick or deep, on a second model
+  family where he names one; work products — a model, an analysis, a
+  mail that needs work of its own — each made from a specification
+  that says the way and the why; a memory that outlives the chat —
+  the history of every item one command away, an unfinished matter
+  waiting in a thread, every verdict in the decisions; everything in
   files and git — nothing depends on a chat's memory. Each bullet
   ends with a relative link in parentheses to the page of `docs/`
   that explains it, taken from the index's own listing (the chain to
@@ -208,7 +233,10 @@ shape only. -->
   `docs/about/elicitation.md`, the reviewers to
   `docs/about/isolated-reviewers.md`, the renders to
   `docs/about/renders-and-recipes.md`, the sources to
-  `docs/about/sources-and-research.md`, git to
+  `docs/about/sources-and-research.md`, the research to
+  `docs/about/the-research.md`, the work products to
+  `docs/about/the-work-product.md`, the memory to
+  `docs/about/versioning-and-history.md`, git to
   `docs/about/persistence-in-git.md`).
 - Section 5 is "What is new in <major>", the major being the newest
   approved section of RELEASE-NOTES.md. One short bold-led paragraph
@@ -217,8 +245,15 @@ shape only. -->
   group of that section, the commands only), each paragraph saying
   what the reader can now do and why it matters, two or three
   sentences, ending with a relative link to the page of `docs/` the
-  index lists for it. A closing line points to RELEASE-NOTES.md for
-  the full account. Nothing older than the newest major.
+  index lists for it. Then, where RELEASE-NOTES.md has sections newer
+  than that major, one bold lead-in "Since <major>" and under it one
+  bullet per command, artefact and reviewer born in them (their Added
+  groups, these three kinds only), each one sentence on what the
+  reader can now do, ending with a relative link to the page of
+  `docs/` the index lists for it; a thing the index has no page for
+  yet is said without a link. A closing line points to
+  RELEASE-NOTES.md for the full account. Nothing older than the
+  newest major.
 - Section 6 is a Quickstart with a common head and two named paths.
   The head, "First, once per machine", is a short fenced block: a
   comment line that git, Python and Claude Code must be installed
@@ -248,37 +283,13 @@ shape only. -->
   whoever develops it; a user never needs it; the first sitting from
   nothing to a saved intent is
   `docs/start/first-result.md`.
-- Section 7 is "The document chain in one picture". It carries the
-  artefacts of the chain in one row and everything else branching
-  from it: the renders of each layer, a work product standing on its
-  own like a brief, and the growth. It is this mermaid block, pinned
-  verbatim (solid arrows = built today, dashed = illustrative growth):
-
-  ```mermaid
-  flowchart LR
-      B["00-brief"] --> I["10-intent"] --> A["20-assignment"] --> BRD["30-brd"] --> US["35-user-stories"] --> SD["40-solution-design"] --> SAD["50-sad"]
-      WP["any document (/work)"] --> RT(["renders: a translation, a summary, a video …"])
-      I --> RI(["renders: a pitch, a deck, a summary, a video, a README …"])
-      A --> RA(["renders: a mail, a handover deck, a video …"])
-      A -.-> RFP["an RFP"]
-      I -.-> ST["strategy"]
-      SD -.-> IMP["implementation deck"]
-      SAD --> RS(["renders: the impact …"])
-
-      classDef built fill:#1f6feb,stroke:#1158c7,color:#ffffff
-      classDef future fill:#c6dbfa,stroke:#1f6feb,color:#24292f
-      classDef render fill:#2da44e,stroke:#1a7f37,color:#ffffff
-      class B,I,A,BRD,US,SD,SAD,WP built
-      class RFP,ST,IMP future
-      class RI,RA,RT,RS render
-  ```
-
-  Directly under it one bold legend line: blue = chain artefacts and
-  a work product (light = not built yet), green = renders, the dots
-  saying the list is open; dashed arrows = growth that does not exist
-  yet. The dashed layers are a fixed illustrative set of this recipe
-  (an RFP, strategy, an implementation deck), never
-  presented as planned or existing. Below the legend: one line per
+- Section 7 is "The document chain in one picture". It opens with
+  the picture of the chain, a render of this project drawn in the
+  shape of the forge's logo from the definitions of the artefacts,
+  fixed in wording, its link relative into `docs/articles/`
+  (POS.1540):
+  `![The document chain](docs/articles/forge-chain.png)`. No legend
+  and no mermaid block. Below the picture: one line per
   artefact the forge has, one per definition in
   `.claude/skills/forge/states/`, in the order of their file numbers,
   the name in bold and one sentence from the definition's
@@ -290,8 +301,8 @@ shape only. -->
   iterated is its recipe. No other callout anywhere, and nothing
   else in this section: the chain is explained in `docs/`.
 - Section 8 is "Planned architecture", carried word for word as the
-  Template has it: the picture, its link absolute to the forge's own
-  project on GitHub so that GitHub shows it, the four steps and the
+  Template has it: the picture, its link relative into
+  `docs/articles/` (POS.1540), the four steps and the
   line on the working names. Nothing added, nothing taken from
   elsewhere.
 - Section 9 is "Documentation". It opens with one sentence: the
@@ -429,26 +440,28 @@ reach the reader. Update them here when they change.
 
 *<subtitle per POS.0620>* · [Documentation](docs/README.md) · [Videos](<the pinned course address>) · [Release notes](RELEASE-NOTES.md)
 
-**New here? Watch first.** <one sentence on the ten videos and the eight short clips, with the link "Videos" to the course address>
+**New here? Watch first.** <one sentence on the videos and the short clips, with the link "Videos" to the course address>
 
 <masthead per the instruction: identity paragraph — AI cognitive
 extension of a thinking human, the principal; what it does; the
-principle as bridge — then the three bold-led bullets (It thinks
+bridge on what the reader gets and what stays his — then the three
+bold-led bullets (It thinks
 with you / It keeps the work consistent / It carries the tedious
 work); closing paragraph with the ontological sentence (a git
 repository: slash commands, isolated agents — challenger personas,
 critic lenses and checks — templates, conventions), where the chain
 ends today as fact — no mention of who the current principal is>
 
-<the fixed "Short on time?" paragraph with the two links to the CTO
-and the CEO note, exactly as the instruction gives it>
+<the fixed "Short on time?" sentence, the infographic as a link to
+itself, and the fixed sentence with the two links to the CTO and the
+CEO note, exactly as the instruction gives them>
 
 ## 1. Better with AI, or replaced by it?
-<the fixed answer sentence and lead-in, then the five pain bullets
-per the instruction; no closing line>
+<the fixed answer sentence and lead-in, then the pain bullets per
+the instruction; no closing line>
 
 ## 2. Watch it work
-<the opening sentence; the ten videos as bold-led bullets in the
+<the opening sentence; the videos as bold-led bullets in the
 pinned order, one sentence each and the two links watch / read; the
 closing sentence on the course page>
 
@@ -459,14 +472,16 @@ with its link into docs/, and the switch --deep, with its link to
 the article>
 
 ## 4. What you get
-<the six concrete capability bullets per the instruction, each
-ending with its link into docs/>
+<the concrete capability bullets per the instruction, each ending
+with its link into docs/>
 
 ## 5. What is new in <major>
 <one bold-led paragraph per thing the newest approved section of
 RELEASE-NOTES.md says the major closed, and per command born in the
-span, each ending with its link into docs/; a closing line pointing
-to RELEASE-NOTES.md>
+span, each ending with its link into docs/; where the notes have
+newer sections, "Since <major>" with one bullet per command, artefact
+and reviewer born in them; a closing line pointing to
+RELEASE-NOTES.md>
 
 ## 6. Quickstart
 <common head "First, once per machine" as a fenced block: git,
@@ -485,14 +500,15 @@ one sentence on projects/forge, the forge's own project a user never
 opens; the first sitting is docs/start/first-result.md>
 
 ## 7. The document chain in one picture
-<the pinned star chain diagram (mermaid) with its legend line; one
-line per artefact from the definitions, each linked to its docs
+![The document chain](docs/articles/forge-chain.png)
+
+<one line per artefact from the definitions, each linked to its docs
 page; the one sentence on layers taken as needed; the
 render-never-hand-edited callout>
 
 ## 8. Planned architecture
 
-![From a monolith to a family of forges](https://raw.githubusercontent.com/pche-broken-artist/forge/main/renders/forge-evolution.png)
+![From a monolith to a family of forges](docs/articles/forge-evolution.png)
 
 Forge of Thought grows in four steps.
 

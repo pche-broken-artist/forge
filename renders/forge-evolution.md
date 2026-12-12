@@ -2,14 +2,14 @@
 project: forge
 render: forge-evolution
 generated: 2026-11-10
-recipe: recipes/forge-evolution.md v0.6
+recipe: recipes/forge-evolution.md v0.7
 inputs:
   - threads/THR.0850.md
 ---
 
 # From a monolith to a family of forges
 
-![From a monolith to a family of forges](forge-evolution.png)
+![From a monolith to a family of forges](https://raw.githubusercontent.com/pche-broken-artist/forge-of-thought/main/docs/articles/forge-evolution.png)
 
 Where the thread and the recipe's Instructions differ:
 

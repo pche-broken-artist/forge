@@ -1,5 +1,5 @@
 ---
-version: 0.104
+version: 0.105
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -1235,7 +1235,8 @@ boundary kept by hand or an order of work.
   `scripts/md2video.py` already needs, into `tmp/`, and the session
   runs it; the code is left there, the recipe the one source of the
   picture. The picture lands beside the render as
-  `renders/<recipe>.png`; the Markdown render carries the provenance
+  `renders/<recipe>.png`, or at the recipe's `output:` where it names
+  one (POS.1540); the Markdown render carries the provenance
   and a link to the picture, nothing else, so that the ledger reads it
   as any render and GitHub shows the picture. The picture is drawn anew
   at every render, as a Markdown render is written anew; `/publish` has

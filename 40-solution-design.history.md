@@ -457,3 +457,4 @@ word `<file> | changed | state: by hand`.
 - 2026-12-12 | 0.104 | PCHe | SOL.0720 | changed | The item says the state; the dropping moved to the history (FND.5940). | Was: `templates/threads.md` is dropped;
 - 2026-12-12 | 0.104 | PCHe | FND.5940 | closed | resolved: SOL.0700 and SOL.0720 say the state (design 0.104)
 - 2026-12-12 | 0.104 | PCHe | FND.5960 | closed | resolved: SOL.1000, SOL.1100, SOL.1080, SOL.1090, SOL.1010, SOL.0730 and SOL.0550 carry one date and no trial, each in its record (design 0.104)
+- 2026-12-12 | 0.105 | PCHe | SOL.0940 | changed | the picture lands at the recipe's output where it names one (POS.1540) | Was: The picture lands beside the render as `renders/<recipe>.png`;

@@ -2,7 +2,8 @@
 project: forge
 purpose: the picture of the forge's parts in four steps
 audience: anyone the principal explains the plan of the forge to
-version: 0.6
+version: 0.7
+output: /docs/articles/forge-evolution.png
 ---
 
 # Recipe — the picture of the forge's parts in four steps
@@ -63,10 +64,10 @@ size and scaled down so that the edges are smooth:
 ## Format
 - Format: png
 - Width: 3840 px; the height follows the content.
-- Drawn by the renderer itself in the render's run (SOL.0940); no
-  plain file through a script, no published file.
+- Made by `/render` as its step 3 has it (SOL.0940); no plain file
+  through a script, no published file.
 
 ## Template
 # From a monolith to a family of forges
 
-![From a monolith to a family of forges](forge-evolution.png)
+![From a monolith to a family of forges](https://raw.githubusercontent.com/pche-broken-artist/forge-of-thought/main/docs/articles/forge-evolution.png)
