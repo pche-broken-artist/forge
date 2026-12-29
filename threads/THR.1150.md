@@ -4,7 +4,7 @@ concerns: intent, solution-design
 origin: the principal
 owner: PCHe
 priority: high
-status: open
+status: closed
 ---
 
 The setup of an instance, the login to a git server and the import of
@@ -143,5 +143,19 @@ memory; the principal's own server set up through `/setup`. Not yet
 saved to git; the documentation and the README follow at the
 release. A guide for one maker of servers, a Synology among them, is
 left out on the principal's word.
+
+2026-12-29, closed: The principal went through `/setup` twice and it
+answers what was agreed; the thread closes on his word. One of the
+runs, on a new Linux machine, tried what stands above as not tried:
+the account and the credential line of `--account` before and after
+the login, the right to write read from GitHub, `--forge`, and the
+guide for GitHub and for a company GitLab through glab; git resolved
+the right identity in the clones from both servers. Not tried in that
+run: `--list`, `--from-account`, a login over SSH and a private
+server; what fails there is a new thread. What was decided stands in
+POS.0950, POS.1050, POS.1060, POS.1980 and POS.2240, in DEC.0640 and
+in SOL.0150, SOL.0160, SOL.1060, SOL.1110 and SOL.1120; it is saved
+to git, and the pages of the documentation follow at the next
+release.
 
 <!-- Shape: templates/thread.md -->

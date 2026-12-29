@@ -1,5 +1,5 @@
 ---
-version: 0.107
+version: 0.108
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -455,9 +455,10 @@ boundary kept by hand or an order of work.
   demand against the steps repeated in four skills; GraphQL against
   `gh repo list`, which lists owned repositories only; a helper that
   is not gh reported and left, against making gh the helper for
-  everyone. Not tried: the three queries against GitHub and the
-  credential line on a machine where `gh auth setup-git` ran; they
-  are tried at the first `/setup` after the write. Built 2026-12-29.
+  everyone. Tried at a `/setup` on a new machine 2026-12-29: the
+  account, the right to write and the credential line after
+  `gh auth setup-git`; the list of repositories not yet. Built
+  2026-12-29.
   Where: `.claude/reference/git-login.md`, `scripts/forge_repos.py`,
   `scripts/forge-config.py`, `scripts/forge-clone.py`,
   `tests/test_forge_config.py`.
