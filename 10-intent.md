@@ -1,5 +1,5 @@
 ---
-version: 7.41
+version: 7.42
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2341,7 +2341,14 @@ position that already stands elsewhere.
   clone
   of the engine has the directory `projects/` and a line on what belongs
   in it, and no project. A user clones the engine alone and nothing he
-  runs reads the project. A contributor, and the principal on another
+  runs reads the project. Whether an instance develops the forge is
+  known by the project being there, with no flag kept anywhere:
+  `/setup` asks once and offers the clone to whoever will develop it
+  (POS.1050). On an instance without it, a command that needs the
+  project says that this cannot be done here, only by a developer of
+  the forge, stops at the step that needs it and does what it can
+  without it; Claude never offers the clone on his own judgement. A
+  contributor, and the principal on another
   machine, clone the project beside the engine, since the author's
   commands read it: `/check engine`, `/document`, `/release forge`,
   `/new-artefact` and the renders of the README, the release notes and
@@ -2410,15 +2417,18 @@ position that already stands elsewhere.
   only as things that exist, never by value; the document language is
   the project's own (POS.0060). The scripts carry no URL and no identity
   (POS.0830). The commit identity is git's business, not the forge's: it
-  is resolved per git host by the user's own configuration, and the
-  forge sets no identity anywhere. Reversed 2026-09-16, written
+  is resolved per git server by the user's own configuration, by the
+  address a repository carries for its origin exactly as it is written,
+  and the forge sets no identity anywhere. Reversed 2026-09-16, written
   2026-09-18: an identity kept by the forge duplicated what the user's
   own configuration already resolved, every repository carried the same
   identity twice, and the forge had gained a file, a template and three
   identity steps for a case that had not occurred. The two-roles case,
   one host serving two identities, is accepted as a risk the user
   resolves by hand. What the forge keeps: `/setup` (POS.1050) offers to
-  write that configuration and the one global guard, so that a commit in
+  write that configuration and the one global guard, and
+  `/import-project` (POS.1060) offers the identity of a server at the
+  first clone git resolves none for, so that a commit in
   a repository on a host with no identity fails aloud instead of
   silently taking a default, and a save commits nothing until git
   resolves an identity for the repository. A subagent receives what
@@ -3116,7 +3126,11 @@ position that already stands elsewhere.
   every citation of the intent keeps pointing at the text it was made
   from. Present shape 2026-11-30.
 - **POS.1050** First run is one command. After cloning the engine,
-  `/setup` prepares the instance: it fills the facts of the instance in
+  `/setup` prepares the instance: it says first what of the forge's
+  prerequisites is on the machine and what is missing, each with what
+  it serves, as a notice: it installs nothing and nothing missing stops
+  it, and the same is said at any later moment the user asks; it fills
+  the facts of the instance in
   an elicitation interview — the conversation language first, then who
   the principal is by role, since a newcomer must understand the first
   question (`sources/forge-run-record-health.md`, P.15, G.13) — and
@@ -3124,9 +3138,21 @@ position that already stands elsewhere.
   available model is the forge's default (POS.0530), the whole forge
   including the blind reviewers runs on it (POS.0930), and a newcomer's
   first minute is no place for a model decision. `/setup` never
-  overwrites. The interview closes with the git identity, which is git's
-  (POS.0950): `/setup` offers to write the user's git configuration and
-  its guard, on his word and never overwriting (SOL.0150). The forge
+  overwrites. The role and the handle are asked with an example of each
+  and with what each is not, since the one was given for the other
+  (`sources/2026-12-29-setup-github-import-recommendations.md`, 7).
+  Then the git servers, one at a time: does the user keep repositories
+  on GitHub, on GitLab, on a private git server. Each yes goes at once
+  into the login of that server (POS.2240) and then into its identity,
+  which is git's (POS.0950) and is asked anew for each server, since a
+  user may sign differently on each; for GitHub the forge offers the
+  account's own name with GitHub's noreply address, read from the
+  login, so that no e-mail has to be typed into a command or shown in a
+  public commit. `/setup` writes that configuration on his word and
+  never overwriting, and offers the guard with the registration of the
+  merge driver as one step, which only adds (SOL.0150). It asks once
+  whether the instance is to develop the forge as well, and offers the
+  forge's own project to one that is (POS.1980). The forge
   names no path to the user's global git configuration: what `/setup`
   writes lands in the file git itself reads, wherever the user keeps
   his profile (THR.0720). On a
@@ -3137,6 +3163,25 @@ position that already stands elsewhere.
   `/init` generates a CLAUDE.md, and the collision would send a newcomer
   to exactly the wrong action at the most sensitive moment. Decided
   2026-09-01.
+- **POS.2240 The forge leads a login and never makes one.** Before
+  the first clone or save a user must be let in by his git server,
+  and a newcomer does not know how. The forge has one guide for it,
+  by server: GitHub through `gh`, GitLab, another server over https,
+  a server over SSH. Claude says each step with its exact command and
+  the user runs it. The forge reads and writes nothing in the user's
+  SSH directory, keeps no password, token or key, and none of them
+  passes through the conversation. A command that asks questions or
+  shows a one-time code runs in a terminal of the user's own, never
+  inside the session, where such a prompt did not show
+  (`sources/2026-12-29-setup-github-import-recommendations.md`, 4).
+  `/setup`, `/import-project`, `/save` and `/github` cite the guide
+  where a login is missing or fails. Why: on two new machines in one
+  day the login was the step nobody had written down; a private git
+  server is used by more people than the principal; and the keys are
+  the most sensitive files of a user's machine, which the forge has
+  no business reading. The steps are the vendors' own, read in
+  `research/2026-12-29-logging-in-to-a-git-server.md`. Decided
+  2026-12-29 (THR.1150).
 - **POS.2090 The forge offers a status line; nobody is given one.**
   A status line is each user's own: whoever has one keeps it, and
   whoever wants none has none. The forge offers its own as a default
@@ -3156,12 +3201,19 @@ position that already stands elsewhere.
   another, the tab titles being the terminal's (THR.0970). Decided
   2026-11-29.
 - **POS.1060** A project arrives through the scripts-only door.
-  `/import-project <git-url>` brings an existing project into the forge:
-  it brings the repository in through the scripts-only door (POS.0550)
-  under its own name as a project (SOL.0160). The script carries no
-  identity and sets none (POS.0830, POS.0950). Work then starts by
-  selecting the project — `/forge <slug>` — because the engine does not
-  track it and cannot guess it.
+  `/import-project` brings an existing project into the forge: given
+  an address it brings that repository in through the scripts-only
+  door (POS.0550) under its own name as a project (SOL.0160); given
+  none, it lists the repositories the user's GitHub account reaches
+  and brings in the ones he names. Nothing is checked before the
+  clone: a clone that fails on the login is led by the guide
+  (POS.2240) and run again. The script carries no identity and sets
+  none (POS.0830, POS.0950); where git resolves none for the fresh
+  clone the command asks for it and offers to write it for that
+  server, and of a repository on GitHub it says as a fact whether the
+  account may write there. Work then starts by selecting the project,
+  because the engine does not track it and cannot guess it: the
+  command offers `/forge <slug>` and runs it on the user's word.
 
 ## Facts
 

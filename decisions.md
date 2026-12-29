@@ -1020,3 +1020,19 @@ verdict on the whole ID, the rest a `changed` record of the history
   outside the Instructions.
 - **Verdict:** FND.6130 rejected
 - **Date:** 2026-12-12
+
+## DEC.0640 — The type of an instance, private against enterprise, waits for a case
+- **Decision:** The first recommendation of
+  `sources/2026-12-29-setup-github-import-recommendations.md`, a type of
+  the instance asked first in `/setup` and kept in the instance file, is
+  parked in its part `private` against `enterprise`. Its part `forge
+  development` is decided apart: an instance that develops the forge is
+  known by the forge's own project being cloned (POS.1980). An attribute
+  of a project for it, and projects that use only the base of the forge,
+  are not part of this decision and are not thought through.
+- **Reason:** Nothing the forge does today would differ by the type; the
+  source itself leaves open whether its test is enough and whether the
+  type belongs to the instance or to a project. It is taken up when a
+  case shows what the forge would do differently. The principal's word
+  of 2026-12-29 (THR.1150).
+- **Date:** 2026-12-29

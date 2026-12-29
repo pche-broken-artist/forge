@@ -1,5 +1,5 @@
 ---
-version: 0.105
+version: 0.106
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -172,10 +172,12 @@ boundary kept by hand or an order of work.
   the layout of the engine's root (`repository-layout.md`) and of a
   project (`project-layout.md`), the table of document kinds
   (`document-kinds.md`), what holds only while the forge is developed
-  (`development.md`) and the index of the scripts (`scripts.md`,
-  SOL.1050). Each is named by one sentence of `CLAUDE.md` with the
+  (`development.md`), the index of the scripts (`scripts.md`,
+  SOL.1050) and the guide to logging in (`git-login.md`, SOL.1110).
+  Each is named by one sentence of `CLAUDE.md` with the
   moment it is read at, but for the index of the scripts, which the
-  per-prompt hook names. The path is written as text and never as an
+  per-prompt hook names, and the guide to logging in, which the skills
+  that reach a login name. The path is written as text and never as an
   import, which would load the file with `CLAUDE.md`. A file moved
   there stands word for word as it stood, and whoever read it in
   `CLAUDE.md`, a check, the manual, a page of the documentation, is
@@ -338,34 +340,53 @@ boundary kept by hand or an order of work.
   `docs/articles/behind-the-forge.md`.
 - **SOL.0150 The first run.** `/setup` fills `CLAUDE.local.md` from its
   template and creates `.claude/settings.local.json` with the session
-  model, and offers the forge's status line once (SOL.1030). It closes
-  with the git identity: it asks for the hosts the user
-  pushes to and a name and an e-mail for each, and offers to write them
-  through `scripts/forge-config.py`: per host `--identity`, the two
-  `includeIf` stanzas written by `git config --global` into the file git
-  reads, each with `path = .gitconfig-<host>` relative to that file, the
-  identity file beside it created with its `[user]` when missing; then
-  `--guard`, the global `user.useConfigOnly = true`. An existing key is
-  reported and left; a stanza or an identity file that differs is
-  reported, and `--replace` offered apart. Where a global `user.name` or
-  `user.email` survives, `/setup` says the guard only bites once it is
-  removed and offers `--guard --unset-identity`, again only on the
-  user's word. Declined, the commands are printed for the user to run by
-  hand. The user's global git configuration is the one thing `/setup`
-  changes outside the engine, and only through the script. It also
-  registers the merge driver `ours` and the git settings it needs through the
-  same script (SOL.0740), and writes `author: <handle>` into
+  model, and offers the forge's status line once (SOL.1030). It opens
+  with the notice of the prerequisites (SOL.1120). Then the git
+  servers, one at a time, three questions: GitHub, GitLab, a private
+  server. Each yes is led through the login by
+  `.claude/reference/git-login.md` (SOL.1110) and then asked for its
+  identity, written through `scripts/forge-config.py --identity <host |
+  address> <name> <email>`: the two `includeIf` stanzas of the host,
+  `https://<host>/**` and `git@<host>:*/**`, and, where the address
+  given fits neither, a third in the address's own shape
+  (`<scheme>://<authority>/**`, `<host>:/**`, `<host>:*/**`,
+  `<host>:*`), since git compares a pattern with the address of a
+  remote as written and resolves no alias; all written by `git config
+  --global` into the file git reads, each with `path =
+  .gitconfig-<host>` relative to that file, the identity file beside it
+  created with its `[user]` when missing. For GitHub `--account` shows
+  the account gh is logged in to and `--from-account` writes its name
+  and its noreply address, composed from the account's number and
+  login. Then one step, `--guard --register --zdiff3`: the global
+  `user.useConfigOnly = true`, the merge driver `ours` with the
+  settings it needs (SOL.0740) and `merge.conflictStyle`; the call only
+  adds. An existing key is reported and left; a stanza or an identity
+  file that differs is reported, and `--replace` offered apart. Where a
+  global `user.name` or `user.email` survives, `/setup` says the guard
+  only bites once it is removed and offers `--guard --unset-identity`,
+  again only on the user's word. Declined, the commands are printed for
+  the user to run by hand; so is a call the harness refuses for the
+  e-mail it carries. The user's global git configuration is the one
+  thing `/setup` changes outside the engine, and only through the
+  script. It asks once whether the instance develops the forge and
+  offers `scripts/forge-clone.py --forge` (SOL.0160). It writes
+  `author: <handle>` into
   `CLAUDE.local.md`, the
   author of every record he decides (templates/history.md). On an
   instance made before the `Author` line existed `/setup` offers the
   lines the template has and the file lacks, written on the user's word,
-  never touching what is there. Realises: POS.1050, POS.0950. Choice:
+  never touching what is there. Tests: `tests/test_forge_config.py`.
+  Realises: POS.1050, POS.0950, POS.2240, POS.1980. Choice:
   through `git config --global` against a path named by the forge, which
   moves with HOME on a domain machine; against `GIT_CONFIG_GLOBAL` set by
   `/setup` (a change to the user's system) and the registration per
-  repository (it reverses SOL.0740) (THR.0720). Built 2026-10-23.
+  repository (it reverses SOL.0740) (THR.0720); the third stanza
+  derived from the address given, covering the whole server as written,
+  against a pattern typed by the user and against resolving the alias,
+  which git does not do (THR.1150). Built 2026-10-23.
   Where: `.claude/skills/setup/SKILL.md`,
-  `scripts/forge-config.py`, `templates/CLAUDE.local.md`,
+  `scripts/forge-config.py`, `tests/test_forge_config.py`,
+  `.claude/reference/git-login.md`, `templates/CLAUDE.local.md`,
   `.claude/settings.local.json`, `scripts/forge-status.py`.
 - **SOL.1030 The status line.** `scripts/forge-statusline.py` is run
   by Claude Code at every refresh with the session's JSON on stdin and
@@ -394,16 +415,72 @@ boundary kept by hand or an order of work.
   and hands it to the procedure of `/forge brief`, which creates
   `00-brief.md`. `/import-project` calls `scripts/forge-clone.py`, which
   clones into `projects/<repository name>`; a nonconforming name is
-  fixed by renaming the directory afterwards. `/spinoff` creates files
+  fixed by renaming the directory afterwards. Bare, the command shows
+  `forge-clone.py --list`, the repositories the account gh is logged in
+  to reaches, read in one GraphQL query through
+  `forge_repos.github_repositories`, the hundred pushed to last. After
+  a clone the script reports the identity git resolves and, of a
+  GitHub origin, the account's right to write
+  (`forge_repos.github_permission`); where git resolves no identity the
+  command asks and writes it through `forge-config.py --identity` with
+  the origin as printed (SOL.0150). `--forge` clones the forge's own
+  project, its address the engine's origin with the last name replaced
+  by `forge` (POS.1980), so the script carries none. `/spinoff` creates files
   only. None of them touches git beyond the clone. `/new-project`
   validates the slug, and creates the project file, `.gitattributes` and
   `threads/` (SOL.0670, SOL.0730, SOL.0720); `forge-clone` reads the
   project file for the kind and the language. Realises: POS.0110,
-  POS.0610, POS.0940, POS.0960, POS.1060. Choice: no real alternative
-  recorded. Where: `.claude/skills/new-project/SKILL.md`,
+  POS.0610, POS.0940, POS.0960, POS.1060, POS.2240. Choice: no real
+  alternative recorded. Where: `.claude/skills/new-project/SKILL.md`,
   `.claude/skills/import-project/SKILL.md`,
   `.claude/skills/spinoff/SKILL.md`, `scripts/forge-clone.py`,
   `templates/`.
+- **SOL.1110 The login guide and what is read of the account.**
+  `.claude/reference/git-login.md` is the one guide to logging in
+  (POS.2240): what the forge leaves to the user, then a section per
+  server, GitHub, GitLab, another server over https, a server over
+  SSH, each ending in the call that writes the identity. It is read
+  on demand (SOL.1060), named by the skills that reach a login,
+  `/setup`, `/import-project`, `/save` and `/github`, and by the
+  messages of `forge-clone.py` and `forge-config.py`. Three reads of
+  GitHub through `forge_repos.gh_graphql` serve it:
+  `github_account` (login, name, noreply address), `github_permission`
+  (the account's right in one repository) and `github_repositories`.
+  The state of the login is what the first of them answers, in gh's
+  own words where it fails; `gh auth status` is not called, since it
+  refreshes a token and an interrupted refresh can lose it. Git's
+  credential helper for `https://github.com` is read by `git config
+  --get-urlmatch` and reported by `forge-config.py --account`.
+  Realises: POS.2240, POS.1050, POS.1060. Choice: one page read on
+  demand against the steps repeated in four skills; GraphQL against
+  `gh repo list`, which lists owned repositories only; a helper that
+  is not gh reported and left, against making gh the helper for
+  everyone. Not tried: the three queries against GitHub and the
+  credential line on a machine where `gh auth setup-git` ran; they
+  are tried at the first `/setup` after the write. Built 2026-12-29.
+  Where: `.claude/reference/git-login.md`, `scripts/forge_repos.py`,
+  `scripts/forge-config.py`, `scripts/forge-clone.py`,
+  `tests/test_forge_config.py`.
+- **SOL.1120 The prerequisites, said.**
+  `scripts/forge-prerequisites.py` prints one row per thing the forge
+  uses of the machine: git and Python, which every command needs, and
+  gh, glab, pandoc, markitdown, claude, ffmpeg, Pillow, agy and
+  pytest, each with the one purpose it serves. A row is found, with
+  the version and the path, old, or missing, with what does not work
+  without it and the header that says how it is installed. It writes
+  nothing, installs nothing, touches no network and always ends with
+  exit 0. `/setup` runs it first and shows the table; Claude runs it
+  whenever a tool is in doubt or the user asks. Realises: POS.1050.
+  Choice: one script against the commands typed by hand at each
+  setup, one of which failed; a notice against a gate, since all but
+  git and Python serve one purpose a user may not have; the
+  instruction of installing left with the script that uses the tool,
+  against a second copy here. The cost: the list of tools stands in
+  this script beside the scripts that use them, and a new tool is a
+  row added by hand. Tests: `tests/test_forge_prerequisites.py`.
+  Built 2026-12-29. Where: `scripts/forge-prerequisites.py`,
+  `tests/test_forge_prerequisites.py`,
+  `.claude/skills/setup/SKILL.md`.
 - **SOL.0170 A new kind of artefact.** `/new-artefact <name>` is a
   skill written in the seven blocks of a definition and guarded like
   every command that writes (SOL.0110). It makes no file by a

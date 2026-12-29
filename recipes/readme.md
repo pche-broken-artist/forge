@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.91
+version: 0.92
 output: /README.md
 ---
 
@@ -38,7 +38,8 @@ output: /README.md
   require opening CLAUDE.md or the intent.
 - Every claim must be derivable from the inputs (the only exceptions:
   the fixed Quickstart commands, the fixed commands of Ask the forge,
-  the fixed "Short on time?" paragraph,
+  the fixed "Short on time?" paragraph, the fixed "Where to run it"
+  paragraph,
   the fixed text of Planned architecture and the author-and-licence
   text this recipe itself carries). Invent
   nothing; omit rather than embellish. Anything superseded in the
@@ -248,6 +249,15 @@ output: /README.md
   RELEASE-NOTES.md for the full account. Nothing older than the
   newest major.
 - Section 6 is a Quickstart with a common head and two named paths.
+  It opens, before the head, with this paragraph, fixed in wording:
+
+  **Where to run it.** Run the forge in a virtual machine or a
+  container that carries your own rules for the network and the data,
+  one instance for private matters and another for work. Running it
+  from the desktop application outside such a machine is not
+  recommended. Why, and what else to set:
+  [the security policy](SECURITY.md).
+
   The head, "First, once per machine", is a short fenced block: a
   comment line that git, Python and Claude Code must be installed
   first (what and how is `docs/start/install.md`), clone this
@@ -477,7 +487,8 @@ and reviewer born in them; a closing line pointing to
 RELEASE-NOTES.md>
 
 ## 6. Quickstart
-<common head "First, once per machine" as a fenced block: git,
+<the fixed "Where to run it" paragraph, word for word; then the
+common head "First, once per machine" as a fenced block: git,
 Python and Claude Code installed first (docs/start/install.md) →
 clone this repository → claude from the engine root → /setup
 (docs/start/setup.md); one sentence on where it runs, as the

@@ -273,3 +273,11 @@ to its own 00-INDEX.md. -->
 - **Form:** extract of the web page
 - **Role:** a source on the optimisation of CLAUDE.md, to be used in the thread on making CLAUDE.md leaner (THR.0240)
 - **Use for:** what the field's CLAUDE.md files carry and lack, in figures; the checklist and the three ways of judging whether a rule still makes sense, when the size and the content of CLAUDE.md are worked
+
+### `2026-12-29-setup-github-import-recommendations.md`
+- **What:** Ten numbered recommendations from a first run of `/setup`, `/github` and `/import-project` on a new machine (Linux, Debian, engine 7.41), in three groups: the instance type (asked first by `/setup`, engine work offered only in an instance that develops the forge), the GitHub connection (the `gh` login as a step of `/setup`, the login sent to a separate terminal, the identity prefilled from the account, fewer confirmations, role and handle asked more distinctly) and the import (a list of the account's repositories, a check of the login and the right to write before cloning, `/forge <slug>` offered after the clone). Several carry what was seen in the run; a suggested order closes it. Proposals only: nothing was changed in the engine.
+- **Origin:** Written in the session of that first run on the new machine, 2026-12-29; saved into `sources/` by the principal and registered on his command the same day.
+- **Date:** 2026-12-29, from the content
+- **Form:** text
+- **Role:** an analysis made while the forge was installed on a new machine: what could be improved in the process of the setup
+- **Use for:** the recommendations 1 to 10, each with what was seen, when `/setup`, the GitHub login and `/import-project` are worked
