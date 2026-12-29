@@ -218,6 +218,14 @@ step 1, then step 2.
 above was written, and it was released as 7.13 (THR.0240). Steps 2 to
 4 are not begun. Next by the plan: step 2.
 
+2026-12-29: step 2 of the plan is done since 2026-12-05, against the
+paragraph above: the parts are marked in the one CLAUDE.md (POS.2120,
+SOL.1070), merged into `main` and released as 7.33, and THR.0240,
+which carried it, is closed. Of step 4, what is read on demand already
+left CLAUDE.md for `.claude/reference/` (POS.2110). Open now: step 3,
+the AI engine exported by a script from the list into a repository of
+its own and tried on other projects; the rest of step 4.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
