@@ -1,5 +1,5 @@
 ---
-version: 0.106
+version: 0.107
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -470,7 +470,14 @@ boundary kept by hand or an order of work.
   without it and the header that says how it is installed. It writes
   nothing, installs nothing, touches no network and always ends with
   exit 0. `/setup` runs it first and shows the table; Claude runs it
-  whenever a tool is in doubt or the user asks. Realises: POS.1050.
+  whenever a tool is in doubt or the user asks. The document skills
+  of `/publish`, for Word and PowerPoint, are skills of Claude Code
+  and lie on no PATH: the script says in its last line that it cannot
+  see them, and `/setup` says them from the session's own list of
+  skills, under either of the names `scripts/forge_tools.py` gives;
+  where one is missing it offers the two commands of Claude Code that
+  install the plugin, typed by the user himself, and looks again.
+  Realises: POS.1050.
   Choice: one script against the commands typed by hand at each
   setup, one of which failed; a notice against a gate, since all but
   git and Python serve one purpose a user may not have; the

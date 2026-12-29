@@ -463,3 +463,4 @@ word `<file> | changed | state: by hand`.
 - 2026-12-29 | 0.106 | PCHe | SOL.1110 | created
 - 2026-12-29 | 0.106 | PCHe | SOL.1120 | created
 - 2026-12-29 | 0.106 | PCHe | SOL.1060 | changed | the guide to logging in joins the files read on demand, named by the skills that reach a login (SOL.1110, THR.1150) | Was: (`development.md`) and the index of the scripts (`scripts.md`, SOL.1050). Each is named by one sentence of `CLAUDE.md` with the moment it is read at, but for the index of the scripts, which the per-prompt hook names.
+- 2026-12-29 | 0.107 | PCHe | SOL.1120 | changed | a passage added, nothing replaced: the document skills of /publish, which lie on no PATH, are said by the script as not seen and by /setup from the session's list of skills; where one is missing /setup offers the two commands that install the plugin, typed by the user (the principal's word of 2026-12-29)
