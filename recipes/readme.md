@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.92
+version: 0.93
 output: /README.md
 ---
 
@@ -38,8 +38,7 @@ output: /README.md
   require opening CLAUDE.md or the intent.
 - Every claim must be derivable from the inputs (the only exceptions:
   the fixed Quickstart commands, the fixed commands of Ask the forge,
-  the fixed "Short on time?" paragraph, the fixed "Where to run it"
-  paragraph,
+  the fixed "Short on time?" paragraph, the fixed text of Security,
   the fixed text of Planned architecture and the author-and-licence
   text this recipe itself carries). Invent
   nothing; omit rather than embellish. Anything superseded in the
@@ -135,7 +134,7 @@ output: /README.md
   version beside it." Nothing added; the picture's link relative,
   into `docs/articles/` (POS.1540), the two notes' links exactly as
   given, into the project's repository on GitHub (POS.1980). The
-  picture says in one page what the masthead, Section 1 and Section 7
+  picture says in one page what the masthead, Section 1 and Section 8
   say in words; the README keeps the words, since a picture is
   neither searched nor read aloud.
 - Section 1 is the challenge, its heading the question — fixed
@@ -248,16 +247,13 @@ output: /README.md
   yet is said without a link. A closing line points to
   RELEASE-NOTES.md for the full account. Nothing older than the
   newest major.
-- Section 6 is a Quickstart with a common head and two named paths.
-  It opens, before the head, with this paragraph, fixed in wording:
-
-  **Where to run it.** Run the forge in a virtual machine or a
-  container that carries your own rules for the network and the data,
-  one instance for private matters and another for work. Running it
-  from the desktop application outside such a machine is not
-  recommended. Why, and what else to set:
-  [the security policy](SECURITY.md).
-
+- Section 6 is "Security", carried word for word as the Template has
+  it: the opening paragraph, the five recommendations and the closing
+  line with the link to `SECURITY.md`. A chapter of its own before the
+  Quickstart, so that a reader meets it before he runs anything;
+  nothing added, nothing shortened, nothing moved into another
+  section.
+- Section 7 is a Quickstart with a common head and two named paths.
   The head, "First, once per machine", is a short fenced block: a
   comment line that git, Python and Claude Code must be installed
   first (what and how is `docs/start/install.md`), clone this
@@ -286,7 +282,7 @@ output: /README.md
   whoever develops it; a user never needs it; the first sitting from
   nothing to a saved intent is
   `docs/start/first-result.md`.
-- Section 7 is "The document chain in one picture". It opens with
+- Section 8 is "The document chain in one picture". It opens with
   the picture of the chain, a render of this project drawn in the
   shape of the forge's logo from the definitions of the artefacts,
   fixed in wording, its link relative into `docs/articles/`
@@ -303,12 +299,12 @@ output: /README.md
   callout block, one line: a render is never edited by hand — what is
   iterated is its recipe. No other callout anywhere, and nothing
   else in this section: the chain is explained in `docs/`.
-- Section 8 is "Planned architecture", carried word for word as the
+- Section 9 is "Planned architecture", carried word for word as the
   Template has it: the picture, its link relative into
   `docs/articles/` (POS.1540), the four steps and the
   line on the working names. Nothing added, nothing taken from
   elsewhere.
-- Section 9 is "Documentation". It opens with one sentence: the
+- Section 10 is "Documentation". It opens with one sentence: the
   documentation of the forge is in [`docs/`](docs/README.md), pages
   of one topic each, generated from the engine like this README.
   Then the three readers as three bullets, one line each, taken from
@@ -486,9 +482,33 @@ newer sections, "Since <major>" with one bullet per command, artefact
 and reviewer born in them; a closing line pointing to
 RELEASE-NOTES.md>
 
-## 6. Quickstart
-<the fixed "Where to run it" paragraph, word for word; then the
-common head "First, once per machine" as a fenced block: git,
+## 6. Security
+
+The forge reads what others wrote, a page from the web, a document
+you ingest, a pull request, and it runs scripts on your machine.
+Claude Code's permissions and the forge's own rules are a guard, not
+a sandbox. Set the limits outside the forge before you start.
+
+- **Run it in a virtual machine or a container** that carries your
+  own security rules: what it may reach on the network and which
+  data it sees.
+- **Do not run it from the desktop application outside such a
+  machine.** The author does not recommend it: he knows of no way to
+  set there the limits of network and data the forge needs.
+- **Keep more than one instance:** one for private matters, another
+  for work, never one for both. What an instance knows of you
+  reaches every agent it starts.
+- **Give each instance its own login to git,** with a right to the
+  repositories it works on and no more.
+- **Know what leaves your machine:** what you work on goes to the
+  model, a research goes to the web, a save goes to the remote you
+  set.
+
+How to report a security problem, and the rest of what the forge
+does on your machine: [the security policy](SECURITY.md).
+
+## 7. Quickstart
+<common head "First, once per machine" as a fenced block: git,
 Python and Claude Code installed first (docs/start/install.md) →
 clone this repository → claude from the engine root → /setup
 (docs/start/setup.md); one sentence on where it runs, as the
@@ -503,14 +523,14 @@ projects/, untracked by the engine — that is why you name it first;
 one sentence on projects/forge, the forge's own project a user never
 opens; the first sitting is docs/start/first-result.md>
 
-## 7. The document chain in one picture
+## 8. The document chain in one picture
 ![The document chain](docs/articles/forge-chain.png)
 
 <one line per artefact from the definitions, each linked to its docs
 page; the one sentence on layers taken as needed; the
 render-never-hand-edited callout>
 
-## 8. Planned architecture
+## 9. Planned architecture
 
 ![From a monolith to a family of forges](docs/articles/forge-evolution.png)
 
@@ -534,7 +554,7 @@ Forge of Thought grows in four steps.
 
 Anvil, Forge of Proof and Forge of Form are working names.
 
-## 9. Documentation
+## 10. Documentation
 <one sentence with the link to docs/README.md; the three readers as
 bullets, each opening with its video to watch and then where to
 begin reading; the version and date the documentation was generated
@@ -543,10 +563,10 @@ heading in the index with one sentence on what it holds; then the
 two sentences on how the videos are made, with the link to the page
 on making one>
 
-## 10. Author and licence
+## 11. Author and licence
 <the fixed author-and-licence text>
 
-## 11. About this README
+## 12. About this README
 <this file is a render of projects/forge — regenerated by
 /render readme, never edited by hand; fixes go into the recipe or the
 inputs; the documentation is generated the same way and its index
