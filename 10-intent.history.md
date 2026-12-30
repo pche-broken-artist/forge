@@ -1394,3 +1394,4 @@ word `<file> | changed | state: by hand`.
 - 2026-12-29 | 7.42 | PCHe | POS.1980 | changed | a passage added, nothing replaced: an instance that develops the forge is known by the project being there, /setup asks once, a command that needs the project says it cannot be done here and Claude never offers the clone; on an instance that only uses the forge /github led to a proposal to clone the project (the source, 2), accepted narrowed 2026-12-29 (THR.1150)
 - 2026-12-29 | 7.42 | PCHe | THR.1150 | closed | the principal went through /setup twice and it answers what was agreed; what was decided stands in the intent 7.42 and the solution design
 - 2026-12-29 | 7.42 | PCHe | THR.1160 | created
+- 2026-12-30 | 7.42 | PCHe | THR.1170 | created
