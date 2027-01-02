@@ -1,5 +1,5 @@
 ---
-version: 0.108
+version: 0.109
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -1180,9 +1180,15 @@ boundary kept by hand or an order of work.
   kind and name into `reviews/` or `challenges/` and
   `scripts/forge-report.py <path>` completes the name in place, the
   local time to the minute and the first four hex characters of the
-  SHA-256 of the file's bytes, and prints it; it refuses a name that
+  SHA-256 of the file's bytes, and prints it; before the hash it
+  replaces the path of the engine's root on this machine, written with
+  either slash, by the path from the root, and says how many places it
+  changed; it refuses a name that
   carries the tail already and a target that exists, and touches nothing
-  else, no helper directory, no git. Realises: POS.1720. Choice: time
+  else, no helper directory, no git. Realises: POS.1720, POS.0950.
+  Choice: the path taken out by the script every report passes against
+  a rule in the contracts alone, which did not hold for three months;
+  time
   and hash on every report against a counter or a suffix on the second
   report only, since two branches both make a first report of the day;
   the hash by a script against a one-liner at every filing or a model's
@@ -1859,8 +1865,20 @@ boundary kept by hand or an order of work.
   the tag, the push, the wait for the run on GitHub (`forge-ci.py
   forge --wait`) and, once that passed, the release on GitHub with its
   announcement (SOL.1000). A failed run stops it before the release on
-  GitHub, which then waits for the principal's word. Built 2026-12-06
-  (THR.1010). Realises: POS.1100, POS.0570,
+  GitHub, which then waits for the principal's word. With `--major`
+  three steps stand before the checks and take their place. The release
+  asks first what the major closes. It walks the parked findings and
+  challenges of the ledger: Claude proposes for each whether its
+  condition has come, since no script can judge it (POS.1620), and the
+  principal rules; an item that waits for no event is named by count.
+  It launches the test of a major at once: the checks `engine`,
+  `light`, `project`, `single-source-of-truth` and `boundary`, the
+  lenses `clarity` and `essence`, the challenge `cto`. One walkthrough
+  settles the findings and one write carries the approval: the intent
+  at the integer, `approved`, with what the major closes, what it
+  passed and what is carried on. The rest is every release's, and
+  `--auto` reaches that rest alone. Built 2027-01-02.
+  Realises: POS.1100, POS.0300, POS.0570,
   POS.0730, POS.0810, POS.1070, POS.1710, POS.1650, POS.1700,
   POS.2060. Choice: two commands against one,
   alternatives REJ.0160 and REJ.0170; the cost is a README stale between
@@ -1871,6 +1889,8 @@ boundary kept by hand or an order of work.
   after the one proposition nothing waits; the principal's word of
   2026-12-06. The scan since a ref matched by text against by line
   number, which moves with every edit above it, the judgement Claude's.
+  A flag of the release against a command of its own for a major, a
+  release being one mechanism.
   Where: `.claude/skills/save/SKILL.md`,
   `.claude/skills/release/SKILL.md`, `scripts/forge-save.py`,
   `scripts/docs-check.py`, `scripts/forge-ci.py`,

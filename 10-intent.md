@@ -1,5 +1,5 @@
 ---
-version: 7.42
+version: 7.43
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1942,7 +1942,13 @@ position that already stands elsewhere.
   the pushed commit and the release there (POS.2060), and nothing after
   his word asks again, so that the records say truly that he decided
   what was fixed and the one reading a release needs is kept
-  (CHL.0700). What is autonomous and what stops is the release
+  (CHL.0700). `/release --major` carries a major through what POS.0300
+  asks of it, so that the test of a major is not composed by hand from
+  memory: what the major closes is asked at the start, the parked items
+  whose condition has come are walked, the test is run and its findings
+  settled in one walkthrough, the approval is written, and then the
+  release runs as any other; `--auto` reaches only what follows the
+  approval. What is autonomous and what stops is the release
   skill's. `/release` runs on `main` only and refuses elsewhere,
   naming the branch: its checks, with their walkthrough (POS.0570); the
   README and release notes from the settled sources (POS.0730, POS.1000,
@@ -1965,7 +1971,7 @@ position that already stands elsewhere.
   REJ.0170). A release of the engine runs the tests (POS.1930); a red
   test stops it; where they cannot run it says so and goes on only on
   the principal's word. A save never runs them: every push runs them in CI
-  (POS.1960). Present shape 2026-12-06 (THR.1010).
+  (POS.1960). Present shape 2027-01-02.
 - **POS.2050 A commit message is a subject and a body.** The subject
   says the one thing the commit does, a short clause in the imperative
   that stands whole wherever commits are listed; whatever else the
@@ -2413,7 +2419,11 @@ position that already stands elsewhere.
   harmless in a public report lives there; the git identities — names,
   e-mail addresses, hosts — live in the user's own git configuration
   outside the engine, and instance facts are forbidden in a reviewer's
-  report. `CLAUDE.md` names the principal and the conversation language
+  report. A path of the machine is an instance fact as well: a file is
+  named by its path from the root of the engine, and the paths of a
+  report are brought to that form by a script at its filing, never left
+  to the reviewer's memory. `CLAUDE.md` names the principal and the
+  conversation language
   only as things that exist, never by value; the document language is
   the project's own (POS.0060). The scripts carry no URL and no identity
   (POS.0830). The commit identity is git's business, not the forge's: it

@@ -64,4 +64,12 @@ which the integrator did not say; the project is public. The places
 are his finding, not verified here. Open now: as above, with these
 places.
 
+2027-01-02: the rule names a path of the machine (POS.0950 at 7.43,
+CLAUDE.md), the check's contract says the form of a path, and
+`scripts/forge-report.py` takes the path of the engine's root out of
+every report at filing (SOL.0810). Open now: the reports already
+filed; instance facts other than that path, the places of THR.1060
+among them; the critic's and the challenger's reports and the other
+projects, not counted.
+
 <!-- Shape: templates/thread.md -->

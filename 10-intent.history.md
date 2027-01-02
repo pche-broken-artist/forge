@@ -1395,3 +1395,7 @@ word `<file> | changed | state: by hand`.
 - 2026-12-29 | 7.42 | PCHe | THR.1150 | closed | the principal went through /setup twice and it answers what was agreed; what was decided stands in the intent 7.42 and the solution design
 - 2026-12-29 | 7.42 | PCHe | THR.1160 | created
 - 2026-12-30 | 7.42 | PCHe | THR.1170 | created
+- 2027-01-02 | 7.43 | PCHe | POS.1100 | changed | the principal's word of 2027-01-02: a major carried through by the release itself, after its steps were composed wrongly from memory that day | Was: Present shape 2026-12-06 (THR.1010).
+- 2027-01-02 | 7.43 | PCHe | the operating layer | changed | CLAUDE.md, Isolated reviewers, says why no reviewer runs on Claude's own judgement and what counts as the principal's word, as POS.0400 has it since 6.5; the release skill and the table of commands carry --major (POS.1100)
+- 2027-01-02 | 7.43 | PCHe | POS.0950 | changed | the principal's word of 2027-01-02, on a light check report that carried the path of the machine again: the rule named no path, reports were filed word for word and nothing scanned them, so paths were taken out by hand since 2026-12-04 (THR.1000) | Was: no sentence on a path of the machine
+- 2027-01-02 | 7.43 | PCHe | the operating layer | changed | CLAUDE.md, the check's contract and /check say the form of a path and what the report script does to it (POS.0950)
